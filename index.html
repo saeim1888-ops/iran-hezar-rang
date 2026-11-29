@@ -415,12 +415,14 @@
     <picture class="bg-picture" aria-hidden="true">
       <source
         media="(max-width: 700px)"
-        srcset="./homepage-bg-mobile.png"
+        srcset="./homepage-bg-mobile.webp"
       >
       <img
         class="bg-fallback"
-        src="./homepage-bg-desktop.png"
+        src="./homepage-bg-desktop.webp"
         alt=""
+        fetchpriority="high"
+        decoding="async"
       >
     </picture>
 
