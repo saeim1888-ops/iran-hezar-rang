@@ -317,8 +317,9 @@ const $=id=>document.getElementById(id);
 const scene=new THREE.Scene();scene.background=new THREE.Color(0xe9e2d6);scene.fog=new THREE.Fog(0xe9e2d6,42,125);
 const camera=new THREE.PerspectiveCamera( sixty(),innerWidth/innerHeight,.1,250);camera.position.set(0,2.4,42);camera.lookAt(0,2,-5);
 function sixty(){return 62} // camera field of view
-const renderer=new THREE.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
-renderer.setPixelRatio(Math.min(devicePixelRatio,1.25));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=false;$('scene').appendChild(renderer.domElement);
+const isMobileDevice=matchMedia('(max-width:760px)').matches;
+const renderer=new THREE.WebGLRenderer({antialias:!isMobileDevice,powerPreference:'high-performance'});
+renderer.setPixelRatio(Math.min(devicePixelRatio,isMobileDevice?1:1.25));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=false;$('scene').appendChild(renderer.domElement);
 scene.add(new THREE.HemisphereLight(0xfff8e9,0x938a78,2.1));
 const key=new THREE.DirectionalLight(0xfff1d6,1.8);key.position.set(-8,13,22);scene.add(key);
 const warm=new THREE.PointLight(0xffe2ad,24,65);warm.position.set(0,7,4);scene.add(warm);
@@ -393,47 +394,90 @@ for(const side of [-1,1]){const pivot=new THREE.Group();pivot.position.set(side*
 const loader=new THREE.TextureLoader();
 function texture(path){return new Promise(resolve=>loader.load(path,t=>{t.colorSpace=THREE.SRGBColorSpace;resolve(t)},undefined,()=>resolve(null)))}
 const posterPositions=[],posterMaterials=[],posterLoaded=new Set(),posterGroups=[];
+const posterQueue=[];
+let posterLoadsInFlight=0;
+const MAX_POSTER_LOADS=isMobileDevice?1:2;
+
+function pumpPosterQueue(){
+ while(posterLoadsInFlight<MAX_POSTER_LOADS && posterQueue.length){
+  const job=posterQueue.shift();
+  posterLoadsInFlight++;
+  job();
+ }
+}
+function queuePosterJob(job){posterQueue.push(job);pumpPosterQueue();}
+
 function makePosterFallback(i){
- const c=cities[i],canvas=document.createElement('canvas');canvas.width=900;canvas.height=1280;
+ const c=cities[i],canvas=document.createElement('canvas');canvas.width=450;canvas.height=640;
  const ctx=canvas.getContext('2d');
- if(!c[2]){ctx.fillStyle='#f7f0e4';ctx.fillRect(0,0,900,1280);const blankTex=new THREE.CanvasTexture(canvas);blankTex.colorSpace=THREE.SRGBColorSpace;return blankTex;}
- const g=ctx.createLinearGradient(0,0,900,1280);g.addColorStop(0,'#f8efdc');g.addColorStop(.55,'#ead8b6');g.addColorStop(1,'#d9c49a');
- ctx.fillStyle=g;ctx.fillRect(0,0,900,1280);
- ctx.strokeStyle='#a47b42';ctx.lineWidth=7;ctx.strokeRect(38,38,824,1204);
- ctx.strokeStyle='rgba(164,123,66,.45)';ctx.lineWidth=3;ctx.strokeRect(65,65,770,1150);
- ctx.fillStyle='#24463f';ctx.textAlign='center';ctx.font='bold 76px serif';ctx.fillText(c[0],450,220);
- ctx.fillStyle='#8b6938';ctx.font='36px serif';ctx.fillText('ایران، هزار رنگ',450,292);
- ctx.beginPath();ctx.moveTo(190,350);ctx.lineTo(710,350);ctx.stroke();
- // abstract ornament / mountain silhouette, clearly a fallback not a fake photo
- ctx.fillStyle='#b99a68';ctx.beginPath();ctx.moveTo(120,900);ctx.lineTo(300,600);ctx.lineTo(410,760);ctx.lineTo(570,510);ctx.lineTo(780,900);ctx.closePath();ctx.fill();
- ctx.fillStyle='#31564b';ctx.beginPath();ctx.moveTo(130,920);ctx.quadraticCurveTo(450,820,770,920);ctx.lineTo(770,1030);ctx.lineTo(130,1030);ctx.closePath();ctx.fill();
- ctx.fillStyle='#514534';ctx.font='30px serif';ctx.fillText('روایت تصویری پوشش زنان ایران',450,1120);
+ if(!c[2]){ctx.fillStyle='#f7f0e4';ctx.fillRect(0,0,450,640);const blankTex=new THREE.CanvasTexture(canvas);blankTex.colorSpace=THREE.SRGBColorSpace;return blankTex;}
+ const g=ctx.createLinearGradient(0,0,450,640);g.addColorStop(0,'#f8efdc');g.addColorStop(.55,'#ead8b6');g.addColorStop(1,'#d9c49a');
+ ctx.fillStyle=g;ctx.fillRect(0,0,450,640);
+ ctx.strokeStyle='#a47b42';ctx.lineWidth=4;ctx.strokeRect(19,19,412,602);
+ ctx.strokeStyle='rgba(164,123,66,.45)';ctx.lineWidth=2;ctx.strokeRect(32,32,385,575);
+ ctx.fillStyle='#24463f';ctx.textAlign='center';ctx.font='bold 38px serif';ctx.fillText(c[0],225,110);
+ ctx.fillStyle='#8b6938';ctx.font='18px serif';ctx.fillText('ایران، هزار رنگ',225,146);
+ ctx.beginPath();ctx.moveTo(95,175);ctx.lineTo(355,175);ctx.stroke();
+ ctx.fillStyle='#b99a68';ctx.beginPath();ctx.moveTo(60,450);ctx.lineTo(150,300);ctx.lineTo(205,380);ctx.lineTo(285,255);ctx.lineTo(390,450);ctx.closePath();ctx.fill();
+ ctx.fillStyle='#31564b';ctx.beginPath();ctx.moveTo(65,460);ctx.quadraticCurveTo(225,410,385,460);ctx.lineTo(385,515);ctx.lineTo(65,515);ctx.closePath();ctx.fill();
+ ctx.fillStyle='#514534';ctx.font='15px serif';ctx.fillText('روایت تصویری پوشش زنان ایران',225,560);
  const tex=new THREE.CanvasTexture(canvas);tex.colorSpace=THREE.SRGBColorSpace;return tex;
 }
+
 function loadPosterTexture(i){
  const city=cities[i],material=posterMaterials[i];
  if(!city||!material||posterLoaded.has(i))return;
  posterLoaded.add(i);
  const file=city[2];
- // تا زمان بارگذاری عکس اصلی، سطح تابلو خالی نماند.
  material.map=makePosterFallback(i);material.color.set(0xffffff);material.needsUpdate=true;
- // برای استان‌هایی که هنوز فایل پوستر ندارند، درخواست بی‌مورد شبکه نفرست.
  if(!file)return;
- // فایل پوستر در ریشهٔ مخزن است؛ فقط دو نشانی واقعی امتحان می‌شوند.
- // مسیرهای تکراری و پوشه‌های احتمالی حذف شدند تا در خطاهای شبکه معطل نشویم.
+
  const candidates=[new URL(file,document.baseURI).href,`https://raw.githubusercontent.com/saeim1888-ops/iran-hezar-rang/main/${file}`];
- const tryNext=n=>{
-  if(n>=candidates.length){
-   material.map=makePosterFallback(i);material.color.set(0xffffff);material.needsUpdate=true;
-   return;
-  }
-  loader.load(candidates[n],tex=>{
-   tex.colorSpace=THREE.SRGBColorSpace;
-   tex.anisotropy=Math.min(2,renderer.capabilities.getMaxAnisotropy());
-   material.map=tex;material.color.set(0xffffff);material.needsUpdate=true;
-  },undefined,()=>tryNext(n+1));
- };
- tryNext(0);
+ queuePosterJob(()=>{
+  let n=0,finished=false;
+  const done=()=>{if(finished)return;finished=true;posterLoadsInFlight=Math.max(0,posterLoadsInFlight-1);pumpPosterQueue();};
+  const tryNext=()=>{
+   if(n>=candidates.length){done();return;}
+   const url=candidates[n++];
+   loader.load(url,loadedTexture=>{
+    // Resize the decoded image before sending it to the GPU.
+    // Phones use a smaller texture to reduce memory and rendering cost.
+    const image=loadedTexture.image;
+    const maxSide=isMobileDevice?720:1200;
+    const iw=image?.naturalWidth||image?.width||0;
+    const ih=image?.naturalHeight||image?.height||0;
+    if(iw&&ih&&Math.max(iw,ih)>maxSide){
+     const scale=maxSide/Math.max(iw,ih);
+     const canvas=document.createElement('canvas');
+     canvas.width=Math.max(1,Math.round(iw*scale));
+     canvas.height=Math.max(1,Math.round(ih*scale));
+     const ctx=canvas.getContext('2d',{alpha:false});
+     ctx.drawImage(image,0,0,canvas.width,canvas.height);
+     const optimizedTexture=new THREE.CanvasTexture(canvas);
+     optimizedTexture.colorSpace=THREE.SRGBColorSpace;
+     optimizedTexture.anisotropy=1;
+     material.map=optimizedTexture;
+     loadedTexture.dispose();
+    }else{
+     loadedTexture.colorSpace=THREE.SRGBColorSpace;
+     loadedTexture.anisotropy=1;
+     material.map=loadedTexture;
+    }
+    material.color.set(0xffffff);material.needsUpdate=true;
+    done();
+   },undefined,tryNext);
+  };
+  tryNext();
+ });
+}
+function preloadNearbyPosters(i){
+ loadPosterTexture(i);
+ if(isMobileDevice){
+  if(i<cities.length-1)loadPosterTexture(i+1);
+ }else{
+  if(i>0)loadPosterTexture(i-1);
+  if(i<cities.length-1)loadPosterTexture(i+1);
+ }
 }
 function addPoster(city,i){
  const side=i%2===0?-1:1,z=25-i*3.8;posterPositions[i]={side,z};
@@ -504,7 +548,7 @@ function showFocusArtwork(i){
  const tryNext=()=>{if(n>=candidates.length){img.hidden=true;fallback.hidden=false;return;}img.onerror=()=>{n++;tryNext();};img.onload=()=>{img.hidden=false;fallback.hidden=true;};img.src=candidates[n++];};
  img.alt=(lang==='fa'?'اثر هنری استان ':'Artwork of ')+cities[i][lang==='fa'?0:1];tryNext();
 }
-function focusSelectedPoster(){if($('focusInfoPanel'))$('focusInfoPanel').classList.remove('mobile-open');if($('mobileInfoToggle')){$('mobileInfoToggle').hidden=false;$('mobileInfoToggle').textContent=lang==='fa'?'اطلاعات استان':'Region information';}loadPosterTexture(selected);const p=posterPositions[selected];if(!p)return;mode='focus';if($('mobileFocusCity'))$('mobileFocusCity').textContent=cities[selected][lang==='fa'?0:1];wheelVelocity=0;if(matchMedia('(max-width:760px)').matches){
+function focusSelectedPoster(){if($('focusInfoPanel'))$('focusInfoPanel').classList.remove('mobile-open');if($('mobileInfoToggle')){$('mobileInfoToggle').hidden=false;$('mobileInfoToggle').textContent=lang==='fa'?'اطلاعات استان':'Region information';}preloadNearbyPosters(selected);const p=posterPositions[selected];if(!p)return;mode='focus';if($('mobileFocusCity'))$('mobileFocusCity').textContent=cities[selected][lang==='fa'?0:1];wheelVelocity=0;if(matchMedia('(max-width:760px)').matches){
   // موبایل: دوربین روبه‌روی تابلو و به‌اندازه‌ای دور قرار می‌گیرد که عرض کامل اثر دیده شود.
   targetX=p.side<0?-1.65:1.65;targetY=3.45;targetZ=p.z;
   lookX=p.side<0?-7.32:7.32;lookY=3.45;lookZ=p.z;
@@ -522,7 +566,7 @@ function openCityDetails(){const page=cities[selected][5];if(page){window.locati
 function setWalkProgress(value){
  if(value>cities.length-1+.04){mode='end';show('endOverlay');return}
  walkProgress=Math.max(0,Math.min(cities.length-1,value));
- selected=Math.round(walkProgress);loadPosterTexture(selected);if(selected>0)loadPosterTexture(selected-1);if(selected<cities.length-1)loadPosterTexture(selected+1);
+ selected=Math.round(walkProgress);preloadNearbyPosters(selected);
  $('cityName').textContent=cities[selected][lang==='fa'?0:1];
  $('hint').textContent=lang==='fa'?`ایستگاه ${selected+1} از ۲۹ · با اسکرول در سالن حرکت کنید`:`Stop ${selected+1} of 29 · Scroll to walk`;
  // اسکرول، دوربین را نرم و پیوسته در امتداد محور سالن حرکت می‌دهد؛ نه به سمت تابلوها
@@ -568,7 +612,7 @@ function enter(){mode='loading';show('loading');$('loadingDesc').textContent=lan
 function arriveHall(){mode='hall';show('');moveCamera(31);setTimeout(()=>{if(mode==='hall'){show('hallOverlay');$('hint').textContent=lang==='fa'?'مسیر بازدید خود را انتخاب کنید':'Choose your gallery route'}},1500)}
 function startWalk(){mode='walk';viewYaw=0;viewPitch=0;show('walk');goCity(0)}
 function goCity(i){
- selected=Math.max(0,Math.min(cities.length-1,i));loadPosterTexture(selected);if(selected>0)loadPosterTexture(selected-1);if(selected<cities.length-1)loadPosterTexture(selected+1);
+ selected=Math.max(0,Math.min(cities.length-1,i));preloadNearbyPosters(selected);
  walkProgress=selected;wheelVelocity=0;
  $('cityName').textContent=cities[selected][lang==='fa'?0:1];
  // دوربین در مرکز راهرو می‌ماند و با فاصلهٔ ثابت از قاب‌ها عبور می‌کند.
@@ -582,7 +626,7 @@ function renderMap(){loadProvinceMap();loadPosterTexture(selected);const pins=$(
 function openMap(){if(mode!=='map')mapReturnMode=mode;mode='map';renderMap();show('mapOverlay')}
 function backHall(){mode='hall';moveCamera(31);show('hallOverlay')}
 function closeMap(){if(mapReturnMode==='walk'){mode='walk';show('walk');moveCamera(32-selected*3.8,0);$('cityName').textContent=cities[selected][lang==='fa'?0:1]}else if(mapReturnMode==='focus'){focusSelectedPoster()}else{backHall()}}
-$('enterBtn').onclick=enter;$('continueHall').onclick=arriveHall;$('mapBtn').onclick=openMap;$('walkBtn').onclick=startWalk;$('mapGo').onclick=focusSelectedPoster;$('mapBack').onclick=closeMap;$('welcomeMapBtn').onclick=()=>{mapReturnMode='welcome';openMap()};$('detailBtn').onclick=openCityDetails;$('focusPrev').onclick=()=>{selected=(selected-1+cities.length)%cities.length;focusSelectedPoster()};$('focusNext').onclick=()=>{selected=(selected+1)%cities.length;focusSelectedPoster()};$('focusMapBtn').onclick=openMap;$('focusHallBtn').onclick=backHall;$('focusResumeBtn').onclick=()=>{mode='walk';show('walk');walkProgress=selected;loadPosterTexture(selected);if(selected>0)loadPosterTexture(selected-1);if(selected<cities.length-1)loadPosterTexture(selected+1);moveCamera(32-walkProgress*3.8,0);$('cityName').textContent=cities[selected][lang==='fa'?0:1];};$('prev').onclick=()=>{selected=(selected-1+cities.length)%cities.length;walkProgress=selected;focusSelectedPoster()};$('next').onclick=()=>{selected=(selected+1)%cities.length;walkProgress=selected;focusSelectedPoster()};$('endHall').onclick=backHall;$('galleryHomeBtn').onclick=()=>{mode='welcome';doors.forEach(d=>d.pivot.rotation.y=0);moveCamera(42);show('welcome')};$('contactBtn').onclick=()=>window.location.href='./index.html#contact';
+$('enterBtn').onclick=enter;$('continueHall').onclick=arriveHall;$('mapBtn').onclick=openMap;$('walkBtn').onclick=startWalk;$('mapGo').onclick=focusSelectedPoster;$('mapBack').onclick=closeMap;$('welcomeMapBtn').onclick=()=>{mapReturnMode='welcome';openMap()};$('detailBtn').onclick=openCityDetails;$('focusPrev').onclick=()=>{selected=(selected-1+cities.length)%cities.length;focusSelectedPoster()};$('focusNext').onclick=()=>{selected=(selected+1)%cities.length;focusSelectedPoster()};$('focusMapBtn').onclick=openMap;$('focusHallBtn').onclick=backHall;$('focusResumeBtn').onclick=()=>{mode='walk';show('walk');walkProgress=selected;preloadNearbyPosters(selected);moveCamera(32-walkProgress*3.8,0);$('cityName').textContent=cities[selected][lang==='fa'?0:1];};$('prev').onclick=()=>{selected=(selected-1+cities.length)%cities.length;walkProgress=selected;focusSelectedPoster()};$('next').onclick=()=>{selected=(selected+1)%cities.length;walkProgress=selected;focusSelectedPoster()};$('endHall').onclick=backHall;$('galleryHomeBtn').onclick=()=>{mode='welcome';doors.forEach(d=>d.pivot.rotation.y=0);moveCamera(42);show('welcome')};$('contactBtn').onclick=()=>window.location.href='./index.html#contact';
 $('openMapWalk').onclick=openMap;
  $('cityHotspotButton').onclick=()=>{$('cityHotspotCard').hidden=!$('cityHotspotCard').hidden;$('cityHotspotButton').setAttribute('aria-expanded',String(!$('cityHotspotCard').hidden));};
  $('cityHotspotClose').onclick=()=>{$('cityHotspotCard').hidden=true;$('cityHotspotButton').setAttribute('aria-expanded','false');};
