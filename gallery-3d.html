@@ -25,9 +25,9 @@ p{font-size:12px;line-height:1.9;margin:6px 0}.muted{color:#786b56;font-size:11p
 #mapOverlay{align-items:flex-start;padding-top:72px;background:#eee8dff2}#mapGo{display:inline-block}.mapbox{width:min(1050px,96vw);display:grid;grid-template-columns:minmax(0,1.6fr) minmax(210px,.7fr);gap:12px;align-items:start}
 .mapimage{position:relative;min-height:320px;background:linear-gradient(145deg,#f5eddd,#e6dac1);border-radius:12px;overflow:hidden;border:1px solid #cbb98f;box-shadow:0 8px 24px #473b2618}.provinceMapSvg{position:relative;z-index:1;width:100%;height:auto;display:block;background:#f2e8d5}.provinceMapSvg .province{fill:#d7c29b;stroke:#8b7047;stroke-width:1.25;stroke-linejoin:round;vector-effect:non-scaling-stroke}.provinceMapSvg .province:nth-child(3n){fill:#e2d1ae}.provinceMapSvg .province:nth-child(3n+1){fill:#cdb58a}.provinceMapSvg .waterLabels text{paint-order:stroke;stroke:#dce8e4;stroke-width:3px;stroke-linejoin:round}.mapCredit{position:absolute;z-index:3;bottom:5px;left:8px;background:#fffaf0dc;color:#75654b;font-size:8px;padding:3px 6px;border-radius:8px}.pins{position:absolute;inset:0;z-index:2}.pin{position:absolute;transform:translate(-50%,-50%);border:2px solid white;border-radius:50%;width:14px;height:14px;background:#a83e1d;box-shadow:0 0 8px #0009;padding:0}.pin.sel{width:21px;height:21px;background:#e0ad45;box-shadow:0 0 0 5px #e0ad4566;z-index:2}
 .citylist{max-height:64vh;overflow:auto;background:#fffdf8;color:#342d25;border-radius:12px;padding:9px;border:1px solid #d6c7a8}.citylist h3{text-align:center;color:var(--green);font-size:13px;margin:3px}.city{display:block;width:100%;padding:7px;border:0;border-bottom:1px solid #e9ddc9;background:none;color:#342d25;text-align:right;font-size:11px}.city.sel{background:#e9dfc9;color:var(--green);font-weight:bold;outline:1px solid #c99a42}
-#welcome{background:linear-gradient(90deg,rgba(24,25,19,.30),rgba(24,25,19,.06) 58%,rgba(24,25,19,.12)),url('assets/gallery-welcome.webp') center/cover no-repeat,url('assets/gallery-entrance-closed.png') center/cover no-repeat}
-#doorOverlay{background:linear-gradient(180deg,rgba(24,25,19,.10),rgba(24,25,19,.34)),url('assets/gallery-door.webp') center/cover no-repeat,url('assets/gallery-entrance-open.jpg') center/cover no-repeat}
-#hallOverlay{background:linear-gradient(180deg,rgba(28,25,18,.08),rgba(28,25,18,.20)),url('assets/gallery-hall.webp') center/cover no-repeat,url('assets/gallery-main-hall.jpg') center/cover no-repeat;flex-direction:column;gap:18px}
+#welcome{background:linear-gradient(90deg,rgba(24,25,19,.30),rgba(24,25,19,.06) 58%,rgba(24,25,19,.12)),url('assets/gallery-welcome.webp') center/cover no-repeat,url('assets/gallery-entrance-closed.webp') center/cover no-repeat}
+#doorOverlay{background:linear-gradient(180deg,rgba(24,25,19,.10),rgba(24,25,19,.34)),url('assets/gallery-door.webp') center/cover no-repeat,url('assets/gallery-entrance-open.webp') center/cover no-repeat}
+#hallOverlay{background:linear-gradient(180deg,rgba(28,25,18,.08),rgba(28,25,18,.20)),url('assets/gallery-hall.webp') center/cover no-repeat,url('assets/gallery-main-hall.webp') center/cover no-repeat;flex-direction:column;gap:18px}
 #welcome .panel,#doorOverlay .panel{width:min(560px,90vw);padding:25px 30px;background:rgba(255,250,238,.86);border:1px solid rgba(255,255,255,.82);box-shadow:0 18px 55px rgba(40,29,15,.22);backdrop-filter:blur(9px);border-radius:18px}
 #welcome .panel{margin-top:14vh}#welcome h1{font-size:clamp(25px,4vw,46px);line-height:1.5}#welcome p,#doorOverlay p{font-size:clamp(13px,1.2vw,16px);line-height:2}
 #doorOverlay .panel{background:rgba(255,250,238,.88);width:min(480px,90vw)}
@@ -432,7 +432,7 @@ function loadPosterTexture(i){
  material.map=makePosterFallback(i);material.color.set(0xffffff);material.needsUpdate=true;
  if(!file)return;
 
- const candidates=[new URL(file,document.baseURI).href,`https://raw.githubusercontent.com/saeim1888-ops/iran-hezar-rang/main/${file}`];
+ const candidates=[new URL(file,document.baseURI).href,`./${file}`,`https://raw.githubusercontent.com/saeim1888-ops/iran-hezar-rang/speed-optimization/${file}`,`https://raw.githubusercontent.com/saeim1888-ops/iran-hezar-rang/main/${file}`];
  queuePosterJob(()=>{
   let n=0,finished=false;
   const done=()=>{if(finished)return;finished=true;posterLoadsInFlight=Math.max(0,posterLoadsInFlight-1);pumpPosterQueue();};
@@ -443,7 +443,7 @@ function loadPosterTexture(i){
     // Resize the decoded image before sending it to the GPU.
     // Phones use a smaller texture to reduce memory and rendering cost.
     const image=loadedTexture.image;
-    const maxSide=isMobileDevice?720:1200;
+    const maxSide=isMobileDevice?1200:1600;
     const iw=image?.naturalWidth||image?.width||0;
     const ih=image?.naturalHeight||image?.height||0;
     if(iw&&ih&&Math.max(iw,ih)>maxSide){
@@ -1511,6 +1511,83 @@ fetch('https://api.counterapi.dev/v1/iran-hezar-rang/gallery/up').then(r=>r.json
   }
 }
 </style>
+
+
+<style id="final-mobile-gallery-layout-fix">
+/* Mobile poster view: one province title, compact previous/next controls. */
+@media (max-width:760px){
+  #posterFocusOverlay #focusTopNav{
+    position:fixed!important;top:112px!important;left:50%!important;transform:translateX(-50%)!important;
+    width:calc(100vw - 24px)!important;max-width:520px!important;min-height:48px!important;
+    display:flex!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:space-between!important;
+    gap:6px!important;padding:6px 9px!important;box-sizing:border-box!important;
+    border-radius:18px!important;background:rgba(255,249,235,.97)!important;
+    box-shadow:0 3px 12px rgba(45,31,17,.16)!important;overflow:hidden!important;
+  }
+  #posterFocusOverlay #focusTopCity{
+    display:block!important;flex:1 1 auto!important;min-width:0!important;text-align:center!important;
+    font-size:15px!important;line-height:1.35!important;padding:2px 3px!important;white-space:nowrap!important;
+  }
+  #posterFocusOverlay #focusTopNav button{
+    flex:0 0 auto!important;font-size:10px!important;line-height:1.2!important;
+    padding:7px 9px!important;min-height:32px!important;white-space:nowrap!important;
+  }
+  /* Do not show the old floating province chip or the duplicate info panel. */
+  #posterFocusOverlay #mobileFocusCity,
+  #posterFocusOverlay #cityHotspotButton,
+  #posterFocusOverlay #cityHotspotCard,
+  #posterFocusOverlay #focusInfoPanel,
+  body[data-active-screen="posterFocusOverlay"] #walkInfo,
+  body[data-active-screen="posterFocusOverlay"] #cityName,
+  body[data-active-screen="posterFocusOverlay"] #walkSlogans{display:none!important}
+  /* The description button was accidentally forced visible by an older patch. */
+  #posterFocusOverlay #detailBtn,
+  #posterFocusOverlay .focusControls .actions:first-child{display:none!important}
+  #posterFocusOverlay .focusControls{
+    position:fixed!important;left:50%!important;right:auto!important;top:auto!important;
+    bottom:calc(8px + env(safe-area-inset-bottom,0px))!important;transform:translateX(-50%)!important;
+    width:calc(100vw - 20px)!important;max-width:540px!important;padding:7px!important;
+    display:flex!important;align-items:center!important;justify-content:center!important;gap:4px!important;
+    border-radius:20px!important;background:rgba(255,249,235,.96)!important;
+    border:1px solid rgba(185,149,87,.72)!important;box-shadow:0 3px 14px rgba(45,31,17,.14)!important;
+  }
+  #posterFocusOverlay .focusControls .actions:last-child{
+    display:flex!important;flex-wrap:wrap!important;justify-content:center!important;gap:5px!important;width:100%!important;
+  }
+  #posterFocusOverlay .focusControls .actions:last-child button{
+    font-size:9px!important;line-height:1.25!important;padding:7px 9px!important;min-height:31px!important;
+    margin:0!important;white-space:nowrap!important;
+  }
+  #posterFocusOverlay .focusStage{padding-top:0!important}
+}
+@media (min-width:761px){
+  #posterFocusOverlay #focusTopNav{display:flex!important}
+}
+</style>
+<script id="final-mobile-gallery-nav-fix">
+(function(){
+ const root=document.getElementById('posterFocusOverlay');
+ if(!root) return;
+ const city=document.getElementById('focusCity');
+ const topCity=document.getElementById('focusTopCity');
+ const prev=document.getElementById('focusPrev');
+ const next=document.getElementById('focusNext');
+ const sync=()=>{
+   const name=city?.textContent?.trim()||'قزوین';
+   if(topCity) topCity.textContent=name;
+   const english=document.documentElement.lang==='en';
+   if(prev) prev.textContent=english?'Previous artwork':'تابلوی قبلی';
+   if(next) next.textContent=english?'Next artwork':'تابلوی بعدی';
+ };
+ sync();
+ if(city && !root.dataset.finalNavObserver){
+   new MutationObserver(sync).observe(city,{childList:true,subtree:true,characterData:true});
+   root.dataset.finalNavObserver='1';
+ }
+ const lang=document.getElementById('langBtn');
+ lang?.addEventListener('click',()=>setTimeout(sync,0));
+})();
+</script>
 
 </body>
 </html>
