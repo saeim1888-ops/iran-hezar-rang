@@ -293,9 +293,12 @@ const cities=[
 ["تبریز","Tabriz","gallery-posters/tabriz.webp",20,25,"tabriz.html"],
 ["اردبیل","Ardabil","gallery-posters/ardabil.webp",33,24,"ardabil.html"],
 ["زنجان","Zanjan","gallery-posters/zanjan.webp",31,34,"zanjan.html"],
-["تهران","Tehran","",51,36,"tehran.html"]
+["تهران","Tehran","",51,36,"tehran.html"],
+["البرز","Alborz","",50,34,"alborz.html"],
+["قم","Qom","",52,55,"qom.html"],
+["خراسان رضوی","Razavi Khorasan","",84,42,"khorasan-razavi.html"]
 ];
-const destinationCoords=[[50.00,36.27],[49.58,37.28],[53.06,36.56],[54.43,36.84],[53.39,35.58],[57.33,37.47],[59.22,32.86],[60.86,29.50],[56.27,27.18],[57.08,30.28],[54.37,31.90],[51.67,32.65],[52.53,29.59],[50.84,28.92],[51.59,30.67],[50.86,32.33],[48.67,31.32],[46.42,33.64],[48.35,33.49],[49.69,34.09],[51.44,33.98],[48.51,34.80],[47.07,34.31],[46.99,35.31],[45.07,37.55],[46.29,38.08],[48.29,38.25],[48.50,36.67],[51.389,35.689]];
+const destinationCoords=[[50.00,36.27],[49.58,37.28],[53.06,36.56],[54.43,36.84],[53.39,35.58],[57.33,37.47],[59.22,32.86],[60.86,29.50],[56.27,27.18],[57.08,30.28],[54.37,31.90],[51.67,32.65],[52.53,29.59],[50.84,28.92],[51.59,30.67],[50.86,32.33],[48.67,31.32],[46.42,33.64],[48.35,33.49],[49.69,34.09],[51.44,33.98],[48.51,34.80],[47.07,34.31],[46.99,35.31],[45.07,37.55],[46.29,38.08],[48.29,38.25],[48.50,36.67],[51.389,35.689],[50.98,35.84],[50.88,34.64],[59.61,36.30]];
 let provinceMapLoaded=false;
 async function loadProvinceMap(){
  const svg=$('provinceMapSvg');if(!svg||provinceMapLoaded)return;
@@ -409,7 +412,19 @@ function queuePosterJob(job){posterQueue.push(job);pumpPosterQueue();}
 function makePosterFallback(i){
  const c=cities[i],canvas=document.createElement('canvas');canvas.width=450;canvas.height=640;
  const ctx=canvas.getContext('2d');
- if(!c[2]){ctx.fillStyle='#f7f0e4';ctx.fillRect(0,0,450,640);const blankTex=new THREE.CanvasTexture(canvas);blankTex.colorSpace=THREE.SRGBColorSpace;return blankTex;}
+ if(!c[2]){
+  const g=ctx.createLinearGradient(0,0,450,640);g.addColorStop(0,'#fbf4e5');g.addColorStop(1,'#ead9b8');
+  ctx.fillStyle=g;ctx.fillRect(0,0,450,640);
+  ctx.strokeStyle='#b99558';ctx.lineWidth=7;ctx.strokeRect(18,18,414,604);
+  ctx.strokeStyle='rgba(164,123,66,.5)';ctx.lineWidth=2;ctx.strokeRect(34,34,382,572);
+  ctx.textAlign='center';ctx.fillStyle='#31564b';ctx.font='bold 34px serif';ctx.fillText(c[0],225,150);
+  ctx.fillStyle='#9a7540';ctx.font='20px serif';ctx.fillText('ایران، هزار رنگ',225,190);
+  ctx.beginPath();ctx.moveTo(95,225);ctx.lineTo(355,225);ctx.stroke();
+  ctx.fillStyle='#b99558';ctx.font='bold 46px serif';ctx.fillText('به‌زودی',225,365);
+  ctx.fillStyle='#78664b';ctx.font='17px serif';ctx.fillText('روایت این استان در حال آماده‌سازی است',225,410);
+  ctx.fillStyle='#31564b';ctx.font='16px serif';ctx.fillText('مریم ساعی',225,550);
+  const blankTex=new THREE.CanvasTexture(canvas);blankTex.colorSpace=THREE.SRGBColorSpace;return blankTex;
+ }
  const g=ctx.createLinearGradient(0,0,450,640);g.addColorStop(0,'#f8efdc');g.addColorStop(.55,'#ead8b6');g.addColorStop(1,'#d9c49a');
  ctx.fillStyle=g;ctx.fillRect(0,0,450,640);
  ctx.strokeStyle='#a47b42';ctx.lineWidth=4;ctx.strokeRect(19,19,412,602);
@@ -541,7 +556,10 @@ function showFocusArtwork(i){
  const img=$('focusArtwork'),fallback=$('focusArtworkFallback'),file=cities[i]?.[2]||'';
  if(!img||!fallback)return;
  img.hidden=true;fallback.hidden=true;img.removeAttribute('src');
- if(!file){fallback.hidden=false;return;}
+ if(!file){
+  fallback.innerHTML='<strong style="display:block;font-size:30px;color:#31564b;margin-bottom:14px">'+cities[i][0]+'</strong><span style="display:block;font-size:27px;color:#9a7540;font-weight:700">به‌زودی</span><small style="display:block;margin-top:12px;color:#78664b">روایت این استان در حال آماده‌سازی است</small>';
+  fallback.hidden=false;return;
+ }
  const candidates=[`https://saeim1888-ops.github.io/iran-hezar-rang/${file}`,'./'+file,'posters/'+file,'assets/'+file];
  let n=0;
  const tryNext=()=>{if(n>=candidates.length){img.hidden=true;fallback.hidden=false;return;}img.onerror=()=>{n++;tryNext();};img.onload=()=>{img.hidden=false;fallback.hidden=true;};img.src=candidates[n++];};
@@ -557,7 +575,7 @@ function focusSelectedPoster(){const shortPanel=document.getElementById('focusSh
   lookX=p.side<0?-7.10:7.10;lookY=3.25;lookZ=p.z;
   camera.fov=51;
  }
- camera.updateProjectionMatrix();moving=true;requestSceneRender();show('');$('hint').hidden=true;$('focusCity').textContent=cities[selected][lang==='fa'?0:1];$('focusOver').textContent=lang==='fa'?'تابلوی انتخاب‌شده':'Selected artwork';$('focusDesc').textContent=(lang==='fa'?(approvedSlogans[selected]?approvedSlogans[selected]+'\n\n':'')+(provinceStories[selected]||('این استان بخشی از تنوع فرهنگی و طبیعی ایران است و پوشش زنان آن، پیوندی با آداب و زندگی بومی منطقه دارد.'))+'\n\nبرای دیدن روایت کامل و جاذبه‌های منطقه، دکمهٔ «مشاهدهٔ توضیحات شهر» را بزنید.':'Explore '+cities[selected][1]+'. '+(provinceStories[selected]||'Discover the local culture, women’s clothing and traditions of this region.')+' Select “View city story” for the full regional guide.');$('detailBtn').textContent=lang==='fa'?'مشاهدهٔ توضیحات شهر':'View city story';$('focusPrev').textContent=lang==='fa'?'تابلوی قبلی':'Previous artwork';$('focusNext').textContent=lang==='fa'?'تابلوی بعدی':'Next artwork';$('focusMapBtn').textContent=lang==='fa'?'بازگشت به نقشهٔ سفر':'Back to travel map';$('focusHallBtn').textContent=lang==='fa'?'بازگشت به انتخاب مسیر':'Back to route selection';$('focusResumeBtn').textContent=lang==='fa'?'بازگشت به مسیر پیاده‌روی':'Return to gallery walk';setTimeout(()=>{if(mode==='focus')show('posterFocusOverlay')},1900)}
+ camera.updateProjectionMatrix();moving=true;requestSceneRender();show('');$('hint').hidden=true;$('focusCity').textContent=cities[selected][lang==='fa'?0:1];$('focusOver').textContent=lang==='fa'?'تابلوی انتخاب‌شده':'Selected artwork';if(!cities[selected][2]){showFocusArtwork(selected);$('focusDesc').textContent=lang==='fa'?'روایت تصویری این استان در حال آماده‌سازی است. به‌زودی با ما همراه باشید.':'The visual story of this province is being prepared. Coming soon.';}else{$('focusDesc').textContent=(lang==='fa'?(approvedSlogans[selected]?approvedSlogans[selected]+'\n\n':'')+(provinceStories[selected]||('این استان بخشی از تنوع فرهنگی و طبیعی ایران است و پوشش زنان آن، پیوندی با آداب و زندگی بومی منطقه دارد.'))+'\n\nبرای دیدن روایت کامل و جاذبه‌های منطقه، دکمهٔ «مشاهدهٔ توضیحات شهر» را بزنید.':'Explore '+cities[selected][1]+'. '+(provinceStories[selected]||'Discover the local culture, women’s clothing and traditions of this region.')+' Select “View city story” for the full regional guide.');}$('detailBtn').textContent=lang==='fa'?'مشاهدهٔ توضیحات شهر':'View city story';$('detailBtn').hidden=!cities[selected][2];$('focusPrev').textContent=lang==='fa'?'تابلوی قبلی':'Previous artwork';$('focusNext').textContent=lang==='fa'?'تابلوی بعدی':'Next artwork';$('focusMapBtn').textContent=lang==='fa'?'بازگشت به نقشهٔ سفر':'Back to travel map';$('focusHallBtn').textContent=lang==='fa'?'بازگشت به انتخاب مسیر':'Back to route selection';$('focusResumeBtn').textContent=lang==='fa'?'بازگشت به مسیر پیاده‌روی':'Return to gallery walk';setTimeout(()=>{if(mode==='focus')show('posterFocusOverlay')},1900)}
 const approvedSlogans={
 0:'نقش دیروز، رنگ امروز',1:'باران که می‌بارد، رنگ‌ها می‌رویند',2:'از جنگل تا دریا، ترانه‌ای رنگین',3:'هم‌نشینی قوم‌ها، شکوه نقش‌ها',4:'از کویر تا جنگل، روایت رنگ‌ها',5:'رنگ اقوام، نوای دوتار',6:'نقش‌های ماندگار، رنگ‌های کویر',7:'سوزن‌دوزی بلوچ، روایت صبر و شکوه',8:'رنگ دریا، نقش آفتاب',9:'از ارگ تا کویر، شکوه هنر',10:'بادگیرها و رنگ‌های ماندگار',11:'نقش جهان، نقش زندگی',12:'از ایل قشقایی تا باغ‌های شیراز',13:'آفتاب جنوب، رنگ دریا',14:'در پناه زاگرس، به رنگ زندگی',15:'شکوه کوچ، رنگ‌های زاگرس',16:'از رودهای کهن تا نخلستان‌های جنوب',17:'بلوط‌زاران زاگرس، نقش‌های ماندگار',18:'گلونی، رنگ سربلند زاگرس',19:'نقش دست‌ها، میراث خاک',20:'عطر گلاب، شکوه نقش و نگار',21:'از هگمتانه تا لالجین، رنگ تاریخ',22:'نغمه تنبور، شکوه نقش کردی',23:'اورامانات، آواز رنگ‌ها',24:'رنگ کوهستان، روایت دریاچه',25:'رنگِ کوهستان، نوای عاشیقی',26:'دامنه سبلان، ترانه رنگ‌ها',27:'درخشش نقره، شکوه نقش‌های ماندگار',28:'تهران، تلاقی تاریخ و زندگی امروز'
 };
