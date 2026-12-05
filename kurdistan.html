@@ -1,19 +1,15 @@
 <!DOCTYPE html>
-<!DOCTYPE html>
-
-<!DOCTYPE html>
-
-<!DOCTYPE html>
 
 <html dir="rtl" lang="fa">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="سمنان؛ روایت تصویری پوشش زنان، فرهنگ روستاها، تاریخ، طبیعت و خوراکی‌های محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
+<meta content="کردستان؛ روایت تصویری پوشش زنان، فرهنگ بومی، تاریخ، طبیعت و خوراک محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
 <title>کردستان | ایران، هزار رنگ</title>
 <style>
 :root{--cream:#f8f1e3;--paper:#fffaf0;--olive:#596447;--dark:#292b25;--gold:#b08b48;--rust:#b94e27;--teal:#245b60;--line:#dfd2b9}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{overflow-x:hidden}
 body{margin:0;background:var(--cream);color:var(--dark);font-family:Tahoma,Arial,sans-serif;line-height:1.95}
 a{color:inherit;text-decoration:none}
 
@@ -53,6 +49,31 @@ a{color:inherit;text-decoration:none}
   min-width:72px
 }
 .province-nav{background:#153f3b;color:#fff4df;padding:8px 16px}
+.map-shortcut{display:inline-flex;align-items:center;gap:7px;background:#b08b48;color:#fffaf0!important;padding:7px 14px!important;border-radius:20px;font-weight:700}
+.header-tools{display:flex;align-items:center;gap:10px;order:1}
+.visit-counter{display:inline-flex;align-items:center;gap:6px;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:30px;padding:7px 11px;font-size:11px;white-space:nowrap}
+.visit-counter strong{font-size:13px}
+.mobile-menu-button{display:none}
+.art-grid{grid-template-columns:minmax(0, .72fr) minmax(0,1.28fr);gap:26px}
+.art-grid>div:first-child{text-align:center}
+.art-grid img,.art-image{width:100%;max-width:330px;max-height:430px;object-fit:contain;margin-inline:auto;cursor:zoom-in}
+#art .art-image{max-width:330px;max-height:290px}
+#clothing .art-image{max-width:250px;max-height:340px}
+#art .art-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.closing-note{background:linear-gradient(135deg,#f7efdf,#fffaf0);border:1px solid #d8c6a5;border-right:4px solid #b08b48}
+.closing-note p{font-size:14px;line-height:2.2}
+.section-note{margin:18px 0 0;padding:10px 13px;border-right:3px solid #b08b48;background:#f7efdf;border-radius:8px;color:#756b58;font-size:11px;line-height:2.1}
+body.english .section-note{border-right:0;border-left:3px solid #b08b48}
+.map-return{display:flex;justify-content:center;margin:12px auto 28px}
+.map-return a{display:inline-flex;align-items:center;gap:9px;background:#153f3b;color:#fff4df;padding:12px 24px;border-radius:28px;font-weight:700;box-shadow:0 5px 15px #153f3b22}
+.footer-contact{margin:14px auto 8px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.footer-contact a{color:#245b60;text-decoration:underline;text-underline-offset:3px}
+.license-reserve{width:min(340px,90%);height:48px;margin:15px auto 8px;border:1px dashed #b9a783;border-radius:8px;background:#f2e9d8}
+.copyright-note{max-width:900px;margin:12px auto;padding:12px 16px;border-top:1px solid #d1c2a6;font-size:11px;line-height:2.1}
+.image-viewer{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);max-height:92vh}
+.image-viewer::backdrop{background:#17130fe8}
+.image-viewer img{display:block;max-width:90vw;max-height:88vh;object-fit:contain;border-radius:8px}
+.image-viewer button{position:absolute;top:8px;left:8px;border:0;border-radius:50%;width:38px;height:38px;background:#fff;color:#222;font-size:23px;cursor:pointer}
 .province-nav-inner{
   max-width:1200px;margin:auto;display:flex;align-items:center;
   justify-content:center;gap:20px;flex-wrap:wrap
@@ -93,26 +114,36 @@ footer{text-align:center;padding:25px 16px;background:#e9dec9;color:#5d584b;font
 body.english .quote{border-right:0;border-left:3px solid var(--gold)}body.english ul{padding-right:0;padding-left:22px}
 body.english .dropdown-content{right:auto;left:0}
 @media(max-width:850px){
+ .mobile-menu-button{display:block;flex:0 0 auto}
  .header-main{min-height:66px;padding:9px 14px;flex-wrap:wrap;gap:10px}
- .brand{font-size:14px;order:1}
+ .brand{font-size:14px;order:2}
  .brand-mark{width:35px;height:35px;font-size:17px}
- .lang-switch{order:3;margin-inline-start:0}
- .main-menu{display:none;order:3;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
+ .header-tools{order:1;margin-inline-start:auto;gap:6px}
+ .visit-counter{font-size:10px;padding:6px 8px}
+ .lang-switch{order:2;margin-inline-start:0;padding:8px 10px;min-width:65px}
+ .main-menu{display:none;order:4;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
  .main-menu.mobile-open{display:flex}
  .main-menu>a,.dropbtn{display:block;width:100%;padding:11px 12px;text-align:right;white-space:normal}
  html[dir="ltr"] .main-menu>a,html[dir="ltr"] .dropbtn{text-align:left}
  .dropdown-content{position:static;min-width:0;margin:0 10px 7px;box-shadow:none;background:#f0dfc1}
  .dropdown.open .dropdown-content{display:block}
- .hero{margin:18px 12px;padding:30px 17px}
+ .hero{margin:18px 12px;padding:26px 17px}
  .page-nav{padding:8px 12px}
  main{padding:0 12px 28px}
  section{padding:19px}
  .art-grid,.tiles{grid-template-columns:1fr}
- .province-nav-inner{gap:10px;font-size:11px}
+ .art-grid img,.art-image{max-width:min(78vw,300px);max-height:360px}
+ #art .art-image{max-height:250px}
+ #clothing .art-image{max-height:300px}
+ .province-nav-inner{gap:8px;font-size:11px}
+ .province-nav a,.province-nav span{font-size:11px}
+ .map-return a{width:100%;justify-content:center}
+ .footer-contact{gap:8px 16px}
 }
 @media(min-width:851px){
  .main-menu{display:flex!important}
 }
+.province-image-placeholder{width:100%;max-width:330px;min-height:250px;margin:0 auto 8px;padding:28px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px dashed #b9a783;border-radius:12px;background:linear-gradient(135deg,#f7efdf,#fffaf0);color:#756b58;font-size:14px}.province-image-placeholder small{display:block;margin-top:10px;font-size:10px;direction:ltr;color:#8a806e;overflow-wrap:anywhere}.tiles .tile{height:100%}@media(max-width:700px){.province-image-placeholder{min-height:190px}}
 </style>
 </head>
 <body>
@@ -137,407 +168,57 @@ body.english .dropdown-content{right:auto;left:0}
 <a href="regions.html#team"><span class="fa">عوامل پروژه</span><span class="en">Project Team</span></a>
 <a href="regions.html#contact"><span class="fa">تماس با ما</span><span class="en">Contact Us</span></a>
 </nav>
-<button class="lang-switch" id="langSwitch" type="button">FA | EN</button>
+<div class="header-tools"><span class="visit-counter" aria-label="شمارنده بازدیدکنندگان"><span class="fa">بازدید</span><span class="en">Visits</span><strong id="visitCount">—</strong></span><button class="lang-switch" id="langSwitch" type="button">FA | EN</button></div>
 </div>
-<div class="province-nav"><div class="province-nav-inner"><a href="kermanshah.html"><span class="fa">← کرمانشاه</span><span class="en">← Kermanshah</span></a><span><span class="fa">۲۳ از ۲۸ | کردستان</span><span class="en">23 of 28 | Kurdistan</span></span><a href="azarbaijan-gharb.html"><span class="fa">آذربایجان غربی →</span><span class="en">West Azerbaijan →</span></a></div></div>
+<div class="province-nav"><div class="province-nav-inner">
+<a href="kermanshah.html"><span class="fa">← استان قبلی</span><span class="en">← Previous Province</span></a>
+<span><span class="fa">۲۴ | کردستان</span><span class="en">24 | Kurdistan</span></span>
+<a href="urmia.html"><span class="fa">استان بعدی →</span><span class="en">Next Province →</span></a>
+<a class="map-shortcut" href="index.html"><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a>
+</div></div>
 </div>
 <header class="hero">
-<div class="eyebrow"><span class="fa">گالری حضوری و آنلاین | ایران، هزار رنگ</span><span class="en">In-person and online exhibition | Iran, a Thousand Colors</span></div>
-<h1><span class="fa">کردستان؛ رنگ کوهستان، نقش زندگی</span><span class="en">Kurdistan: Mountain Colors, Patterns of Life</span></h1>
-<div class="slogan"><span class="fa">سرزمین فرهنگ، رنگ و زندگی</span><span class="en">A Land of Culture, Color and Life</span></div>
-<p><span class="fa">سفری تصویری میان پوشش زنان کرد، روستاهای پلکانی، کوهستان‌های زاگرس، میراث فرهنگی، صنایع‌دستی و طعم‌های اصیل کردستان.</span><span class="en">A visual journey through Kurdish women's dress, stepped villages, the Zagros Mountains, cultural heritage, handicrafts and the traditional flavors of Kurdistan.</span></p>
-</header>
-<nav class="page-nav"><a href="#art"><span class="fa">اثر هنری</span><span class="en">Artwork</span></a><a href="#clothing"><span class="fa">پوشش زنان</span><span class="en">Women's clothing</span></a><a href="#villages"><span class="fa">روستاها</span><span class="en">Villages</span></a><a href="#history"><span class="fa">تاریخ و طبیعت</span><span class="en">History &amp; nature</span></a><a href="#food"><span class="fa">خوراکی‌ها</span><span class="en">Local food</span></a><a href="#products"><span class="fa">محصولات بومی</span><span class="en">Local products</span></a><a href="#sources"><span class="fa">منابع</span><span class="en">Sources</span></a></nav>
-<main>
-<section id="art"><h2><span class="fa">اثر هنری کردستان</span><span class="en">Kurdistan Artwork</span></h2><div class="art-grid"><div><img alt="اثر هنری پوشش زنان کردستان" class="art-image" src="kurdistan.png"/><p class="caption">
-<span class="fa">اثر هنری کردستان از مجموعه «ایران، هزار رنگ»</span>
-<span class="en">The Kurdistan artwork from “Iran, A Thousand Colors”</span>
-</p></div><div><p>
-<span class="fa">در این اثر، پوشش رنگارنگ زنان کرد در کنار نقش‌مایه‌های قالی و گلیم، ساز دف، خوراک‌های محلی و چشم‌انداز روستاهای کوهستانی قرار گرفته است. لایه‌های کاغذ پاره، گل‌های رنگین و بافت‌های سنتی، پیوند هنر، طبیعت و زندگی روزمره را روایت می‌کنند.</span>
-<span class="en">This artwork brings together colorful Kurdish women's dress, carpet and kilim patterns, the daf drum, local foods and mountain-village landscapes. Torn-paper layers, vivid flowers and traditional textures express the connection between art, nature and everyday life.</span>
-</p><p>
-<span class="fa">این تصویر، اثر هنری مجموعه است؛ توضیحات این صفحه برای آشنایی بیشتر با فرهنگ و میراث کردستان ارائه شده‌اند.</span>
-<span class="en">This image is the artwork created for the collection. The text on this page provides additional cultural and historical context about Kurdistan.</span>
-</p></div></div></section><section id="clothing"><h2><span class="fa">پوشش زنان کردستان</span><span class="en">Women’s Clothing in Kurdistan</span></h2><div class="art-grid"><div><img alt="لیبل تصویری معرفی پوشش زنان کردستان" class="label-art" src="province-labels/kurdistan-label.webp"/ loading="lazy decoding="async"<p class="caption">
-<span class="fa">لیبل اختصاصی کردستان؛ راهنمای تصویری پوشش و فرهنگ منطقه</span>
-<span class="en">Kurdistan exhibition label: a visual guide to regional dress and culture</span>
-</p></div><div>
-<p>
-<span class="fa">پوشش زنان کرد در همه مناطق یکسان نیست. نوع پارچه، رنگ، تزئینات، سربند و شیوه بستن پوشش می‌تواند با توجه به ناحیه، خانواده، نسل و مناسبت تفاوت داشته باشد. لباس‌های محلی، افزون بر زیبایی، بخشی از حافظه فرهنگی و مهارت‌های دوخت و تزئین هستند.</span>
-<span class="en">Kurdish women's clothing is not identical across all areas. Fabrics, colors, decorations, head coverings and the way garments are worn may vary by region, family, generation and occasion. Traditional dress is both an expression of beauty and part of cultural memory and textile skills.</span>
-</p>
-<h3>
-<span class="fa">اجزای شناخته‌شده پوشاک کردی</span>
-<span class="en">Recognizable Elements of Kurdish Dress</span>
-</h3>
-<div class="tiles">
-<article class="tile">
-<h3><span class="fa">کراس</span><span class="en">Kras</span></h3>
-<p>
-<span class="fa">پیراهن یا لباس اصلی که در نمونه‌های محلی می‌تواند بلند، رنگارنگ و دارای آستین‌های آزاد باشد.</span>
-<span class="en">A principal dress or gown that may be long, colorful and have loose sleeves in some regional styles.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">جافی یا دِرپه</span><span class="en">Jafi or Derpe</span></h3>
-<p>
-<span class="fa">نام‌هایی برای گونه‌هایی از شلوارهای محلی که شکل و کاربرد آن‌ها ممکن است میان نواحی متفاوت باشد.</span>
-<span class="en">Names associated with regional forms of traditional trousers; their cut and use may vary by area.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">سوخمه و کُلَنجه</span><span class="en">Sokhmeh and Kolanja</span></h3>
-<p>
-<span class="fa">نام‌هایی برای پوشش‌های رویی یا جلیقه‌مانند در برخی سنت‌های محلی؛ شکل دقیق آن‌ها نیازمند بررسی نمونه‌های منطقه‌ای است.</span>
-<span class="en">Names for outer garments or vest-like pieces in some local traditions; their precise forms require regional documentation.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">سَلته و کَوا</span><span class="en">Salteh and Kawa</span></h3>
-<p>
-<span class="fa">از نام‌هایی که در معرفی برخی پوشش‌های محلی به کار می‌روند؛ کاربرد و شکل آن‌ها باید با توجه به منبع محلی بررسی شود.</span>
-<span class="en">Terms used in descriptions of some traditional garments; their form and use should be checked against local sources.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">سربند و روسری</span><span class="en">Headscarves and Headwraps</span></h3>
-<p>
-<span class="fa">رنگ، نقش پارچه و شیوه بستن سربند از جلوه‌های قابل توجه پوشش زنان در برخی مناطق کردنشین است.</span>
-<span class="en">Fabric colors, patterns and wrapping techniques are notable features of women's dress in some Kurdish regions.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">زیورآلات</span><span class="en">Jewelry</span></h3>
-<p>
-<span class="fa">زیورهای فلزی، گردنبندها و تزئینات لباس می‌توانند در پوشش‌های مناسبتی و محلی دیده شوند.</span>
-<span class="en">Metal ornaments, necklaces and garment decorations may feature in regional and ceremonial dress.</span>
-</p>
-</article>
+<div class="eyebrow">
+<span class="fa">ایران، هزار رنگ | روایت تصویری پوشش زنان ایران</span>
+<span class="en">Iran, A Thousand Colors | A visual story of women's dress in Iran</span>
 </div>
-<h3>
-<span class="fa">پوشش زنان روستایی</span>
-<span class="en">Rural Women's Clothing</span>
-</h3>
-<p>
-<span class="fa">در بررسی پوشش زنان روستایی کردستان، باید به تنوع میان نواحی اورامان، اطراف مریوان، سروآباد، سنندج و دیگر مناطق توجه کرد. لباس روزمره، پوشش کار، لباس جشن و پوشاک نسل‌های مختلف ممکن است تفاوت داشته باشند. برای نسبت‌دادن یک لباس مشخص به روستایی معین، عکس مستند، روایت مردم محلی یا پژوهش مردم‌شناسی لازم است.</span>
-<span class="en">Research into rural women's clothing in Kurdistan should recognize differences among Hawraman, the areas around Marivan, Sarvabad, Sanandaj and other localities. Everyday, working and ceremonial clothing may differ, as can garments across generations. Assigning a specific outfit to a particular village requires documented photographs, local testimony or ethnographic research.</span>
+<h1>
+<span class="fa">کردستان؛ روایت تاریخ، هنر و زندگی</span><span class="en">Kurdistan: A Story of History, Art and Life</span>
+</h1>
+<p class="subtitle">
+<span class="fa">سفری تصویری میان پوشش زنان، فرهنگ بومی، بناهای تاریخی، طبیعت و طعم‌های محلی کردستان</span><span class="en">A visual journey through women’s dress, local culture, historic places, nature and local flavors of Kurdistan.</span>
 </p>
-</div></div></section><section id="villages">
-<h2><span class="fa">روستاها و زیست‌بوم‌های فرهنگی</span><span class="en">Villages and Cultural Landscapes</span></h2>
-<div class="tiles"><article class="tile"><p>
-<span class="fa">روستاها و نواحی کردستان با معماری سنگی، مسیرهای کوهستانی، رودخانه‌ها، باغ‌ها و شیوه‌های زندگی محلی شناخته می‌شوند. هر منطقه روایت ویژه‌ای دارد و شناخت دقیق پوشش زنان آن به ثبت و مستندسازی جداگانه نیازمند است.</span>
-<span class="en">Kurdistan's villages and regions are known for stone architecture, mountain paths, rivers, orchards and local ways of life. Each area has its own story, and documenting women's clothing requires focused local research.</span>
-</p></article>
-<article class="tile">
-<h3><span class="fa">بی‌ساران</span><span class="en">Besarān</span></h3>
-<p>
-<span class="fa">از روستاهای کوهستانی منطقهٔ سروآباد که می‌توان آن را در بررسی معماری، طبیعت و فرهنگ روستایی کردستان دنبال کرد.</span>
-<span class="en">A mountain village in the Sarvabad area worth exploring for its rural landscape, architecture and culture.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">اطراف سنندج</span><span class="en">Sanandaj Surroundings</span></h3>
-<p>
-<span class="fa">روستاهای پیرامون سنندج برای مطالعهٔ پیوند زندگی روستایی، هنرهای دستی و فرهنگ منطقه اهمیت دارند.</span>
-<span class="en">Villages around Sanandaj offer opportunities to explore rural life, handicrafts and regional culture.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">سروآباد و اورامان</span><span class="en">Sarvabad and Hawraman</span></h3>
-<p>
-<span class="fa">ناحیه‌ای کوهستانی با روستاهای تاریخی و میراث فرهنگی متنوع که برای پژوهش میدانی و ثبت پوشاک محلی اهمیت دارد.</span>
-<span class="en">A mountainous area with historic villages and diverse cultural heritage, valuable for field research and documenting local dress.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">بانه</span><span class="en">Baneh</span></h3>
-<p>
-<span class="fa">شهرستانی در شمال‌غرب کردستان با فرهنگ کُردی، طبیعت کوهستانی و سنت‌های محلی. پوشش زنان این ناحیه نیز می‌تواند بخشی از روایت تنوع لباس‌های محلی کردستان باشد.</span>
-<span class="en">A county in northwestern Kurdistan with Kurdish culture, mountain landscapes and local traditions. Women's dress in this area adds another perspective to the diversity of traditional Kurdish clothing.</span>
-</p>
-</article>
-</div></section><section id="history"><h2><span class="fa">تاریخ و طبیعت کردستان</span><span class="en">History and Nature of Kurdistan</span></h2><div class="tiles"><article class="tile"><p><span class="fa">چشم‌اندازهای تاریخی و طبیعی کردستان در پیوند با معماری پلکانی روستاها، خانه‌های سنگی، رودخانه‌ها، دریاچه زریوار و کوهستان زاگرس شکل گرفته‌اند. معرفی این مکان‌ها، بخشی از شناخت میراث فرهنگی و زیست‌بوم منطقه است.</span><span class="en">Kurdistan’s historic and natural landscapes are connected with stepped village architecture, stone houses, rivers, Lake Zarivar and the Zagros Mountains. These places are part of the region’s cultural heritage and natural environment.</span></p></article><article class="tile">
-<h3><span class="fa">اورامان تخت</span><span class="en">Hawraman Takht</span></h3>
-<p>
-<span class="fa">روستایی کوهستانی با معماری پلکانی و پیوند عمیق با فرهنگ اورامی و چشم‌انداز زاگرس.</span>
-<span class="en">A mountain village known for stepped architecture, Hawrami culture and its Zagros landscape.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">پالنگان</span><span class="en">Palangan</span></h3>
-<p>
-<span class="fa">روستایی پلکانی در دل دره که خانه‌های سنگی و رودخانه از ویژگی‌های چشم‌انداز آن هستند.</span>
-<span class="en">A stepped village in a valley, known for its stone houses and river landscape.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">نواحی مریوان</span><span class="en">Marivan Area</span></h3>
-<p>
-<span class="fa">منطقه‌ای با چشم‌اندازهای طبیعی، دریاچهٔ زریوار و روستاهایی که هرکدام ویژگی‌های محلی خود را دارند.</span>
-<span class="en">An area of natural landscapes, Zarivar Lake and villages with their own local characteristics.</span>
-</p>
-</article></div></section><section id="food">
-<h2><span class="fa">خوراکی‌ها و شیرینی‌های محلی</span><span class="en">Local Foods and Sweets</span></h2>
-<div class="tiles"><article class="tile"><p class="note">
-<span class="fa">برای نسخه نهایی نمایشگاه، نام و دستور شیرینی‌های اختصاصی هر شهر باید با منبع معتبر محلی تطبیق داده شود.</span>
-<span class="en">For the final exhibition, the names and recipes of town-specific sweets should be checked against reliable local sources.</span>
-</p></article><article class="tile"><p>
-<span class="fa">خوراک‌های کردی با محصولات فصلی، سبزی‌های محلی، نان، لبنیات و سنت مهمان‌نوازی پیوند دارند. دستورها و نام غذاها ممکن است میان شهرها و خانواده‌ها تفاوت داشته باشند.</span>
-<span class="en">Kurdish cuisine draws on seasonal produce, local herbs, bread, dairy and traditions of hospitality. Recipes and dish names may vary between towns and families.</span>
-</p></article>
-<article class="tile">
-<h3><span class="fa">کلانه</span><span class="en">Kalaneh</span></h3>
-<p>
-<span class="fa">نان محلی که در برخی شیوه‌های تهیه با گیاهان خوراکی فصلی مانند پیچک یا گیاهان مشابه پر می‌شود.</span>
-<span class="en">A local flatbread that may be filled with seasonal edible greens, depending on the recipe.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">شِلکینه</span><span class="en">Sholkineh</span></h3>
-<p>
-<span class="fa">نوعی نان یا خوراک خمیری محلی که شیوه تهیه آن در مناطق مختلف می‌تواند تفاوت داشته باشد.</span>
-<span class="en">A traditional bread or batter-based local food whose preparation may vary by area.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">ترخینه</span><span class="en">Tarkhineh</span></h3>
-<p>
-<span class="fa">خوراکی سنتی بر پایه غلات و فرآورده‌های تخمیری که در برخی مناطق برای تهیه آش و سوپ استفاده می‌شود.</span>
-<span class="en">A traditional fermented grain preparation used to make soups in some regions.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">آش‌های محلی</span><span class="en">Regional Soups</span></h3>
-<p>
-<span class="fa">آش‌ها و غذاهای آبکی با حبوبات، سبزی‌ها و مواد فصلی که دستورهای خانوادگی گوناگونی دارند.</span>
-<span class="en">Soups made with legumes, herbs and seasonal ingredients, with many family variations.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">نان ساجی</span><span class="en">Saji Bread</span></h3>
-<p>
-<span class="fa">نان نازکی که روی صفحه یا ساج داغ پخته می‌شود و در سنت‌های غذایی منطقه دیده می‌شود.</span>
-<span class="en">A thin bread cooked on a hot saj or griddle, found in regional food traditions.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">دلمه و کوفته</span><span class="en">Dolma and Kofta</span></h3>
-<p>
-<span class="fa">از خانواده غذاهایی که در شکل‌ها و دستورهای متفاوت در بخش‌های گوناگون منطقه تهیه می‌شوند.</span>
-<span class="en">Dishes prepared in different forms and recipes across various parts of the region.</span>
-</p>
-</article>
-<article class="tile"><h3>
-<span class="fa">شیرینی‌ها و خوراکی‌های شیرین</span>
-<span class="en">Sweets and Sweet Treats</span>
-</h3></article>
-<article class="tile">
-<h3><span class="fa">کِلِیچه</span><span class="en">Klicheh</span></h3>
-<p>
-<span class="fa">نامی برای گونه‌هایی از شیرینی یا نان شیرین محلی؛ شکل و مواد اولیه به دستور منطقه بستگی دارد.</span>
-<span class="en">A name used for some local sweet pastries or breads; shape and ingredients depend on the regional recipe.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">شیرینی‌های خانگی</span><span class="en">Homemade Sweets</span></h3>
-<p>
-<span class="fa">شیرینی‌های محلی که در خانواده‌ها و مناسبت‌های مختلف تهیه می‌شوند؛ برای معرفی نام‌های اختصاصی هر شهر باید منبع محلی بررسی شود.</span>
-<span class="en">Local sweets prepared in homes and for special occasions; specific town specialties should be verified through local sources.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">محصولات فصلی</span><span class="en">Seasonal Treats</span></h3>
-<p>
-<span class="fa">خشکبار، میوه‌های فصلی و فرآورده‌های محلی نیز ممکن است در پذیرایی و سوغات منطقه حضور داشته باشند.</span>
-<span class="en">Dried fruits, seasonal produce and local preparations may also feature in regional hospitality and souvenirs.</span>
-</p>
-</article>
-</div></section><section id="products">
-<h2><span class="fa">محصولات بومی و صنایع‌دستی</span><span class="en">Local Products and Handicrafts</span></h2>
-<div class="tiles"><article class="tile"><p>
-<span class="fa">صنایع‌دستی کردستان، از بافته‌های سنتی تا کارهای چوبی، سفال، رودوزی و سازسازی، بخشی از دانش و مهارت هنرمندان منطقه‌اند. فهرست زیر برای آشنایی با زمینه‌های صنایع‌دستی است؛ میزان رواج و محل تولید هر مورد ممکن است در نواحی مختلف تفاوت داشته باشد.</span>
-<span class="en">Kurdistan's handicrafts range from traditional textiles to woodwork, pottery, embroidery and instrument-making. The list below introduces these craft traditions; their prevalence and production locations may vary by area.</span>
-</p></article>
-<article class="tile">
-<h3><span class="fa">عسل کوهستان</span><span class="en">Mountain Honey</span></h3>
-<p>
-<span class="fa">عسل تولیدشده در نواحی کوهستانی، با ویژگی‌هایی که به پوشش گیاهی و شرایط هر منطقه وابسته است.</span>
-<span class="en">Honey from mountain areas, with characteristics influenced by local vegetation and conditions.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">گردو و خشکبار</span><span class="en">Walnuts and Dried Fruits</span></h3>
-<p>
-<span class="fa">محصولات باغی و خشکبار از اقلامی هستند که بسته به ناحیه و فصل در بازارهای محلی عرضه می‌شوند.</span>
-<span class="en">Orchard products and dried fruits are sold in local markets depending on area and season.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">لبنیات محلی</span><span class="en">Local Dairy</span></h3>
-<p>
-<span class="fa">فرآورده‌های لبنی بخشی از شیوه‌های غذایی و دامداری در برخی نواحی روستایی و کوهستانی هستند.</span>
-<span class="en">Dairy products are part of food and herding traditions in some rural and mountain areas.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">گیاهان خوراکی فصلی</span><span class="en">Seasonal Edible Greens</span></h3>
-<p>
-<span class="fa">برخی گیاهان خودرو در فصل مناسب برای خوراک‌های محلی استفاده می‌شوند؛ شناسایی و مصرف آن‌ها باید با دانش محلی معتبر انجام شود.</span>
-<span class="en">Some wild greens are used in seasonal dishes; identification and use should rely on reliable local knowledge.</span>
-</p>
-</article>
-<article class="tile"><h3><span class="fa">هنرهای دستی و مهارت‌های بومی</span><span class="en">Traditional Crafts and Local Skills</span></h3></article>
-<article class="tile">
-<h3><span class="fa">۱. انواع صنایع‌دستی کردستان</span><span class="en">1. Kurdistan Handicrafts</span></h3>
-<p>
-<span class="fa">مجموعه‌ای از هنرهای بافندگی، دوخت، چوب، سفال، فلز و ساخت ابزارهای سنتی که در زندگی و فرهنگ منطقه جای دارند.</span>
-<span class="en">A range of weaving, sewing, wood, pottery, metal and traditional tool-making crafts connected with regional life and culture.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">۲. قالی کردستان</span><span class="en">2. Kurdish Carpets</span></h3>
-<p>
-<span class="fa">قالی‌های دست‌باف با نقش‌ها و رنگ‌های متنوع که طرح آن‌ها می‌تواند از سنت‌های محلی و سلیقه بافندگان تأثیر بگیرد.</span>
-<span class="en">Handwoven carpets with varied patterns and colors influenced by local traditions and weavers' choices.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">۳. گلیم‌بافی</span><span class="en">3. Kilim Weaving</span></h3>
-<p>
-<span class="fa">بافت تخت و بدون پرز که با ترکیب رنگ‌ها و نقش‌های هندسی و محلی شناخته می‌شود.</span>
-<span class="en">Flat, pileless weaving known for its color combinations and geometric or regional patterns.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">۴. ارغوان‌بافی</span><span class="en">4. Arghavan Twig Weaving</span></h3>
-<p>
-<span class="fa">بافت محصولات کاربردی و تزئینی با شاخه‌های انعطاف‌پذیر؛ مواد و شیوه ساخت به سنت و دسترسی محلی بستگی دارد.</span>
-<span class="en">Making practical and decorative woven objects from flexible branches, depending on local materials and techniques.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">۵. جاجیم‌بافی</span><span class="en">5. Jajim Weaving</span></h3>
-<p>
-<span class="fa">بافت پارچه‌ای سنتی با نوارها و ترکیب رنگی مشخص که برای زیرانداز و دیگر کاربردهای خانگی استفاده می‌شود.</span>
-<span class="en">Traditional striped textile weaving used for floor coverings and other household purposes.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">۶. موج‌بافی</span><span class="en">6. Moj Weaving</span></h3>
-<p>
-<span class="fa">بافت سنتی پارچه‌های ضخیم و کاربردی که در برخی مناطق برای روانداز و وسایل خانگی به کار می‌رود.</span>
-<span class="en">A traditional technique for sturdy textiles used in some areas for coverings and household items.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">۷. شال‌بافی</span><span class="en">7. Shawl Weaving</span></h3>
-<p>
-<span class="fa">بافت شال و پارچه‌های پوشیدنی با الیاف و نقش‌های گوناگون، متناسب با سنت هر منطقه.</span>
-<span class="en">Weaving shawls and wearable textiles in varied fibers and patterns according to regional traditions.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">۸. جولایی‌بافی</span><span class="en">8. Julayi Weaving</span></h3>
-<p>
-<span class="fa">نام یکی از زمینه‌های بافندگی سنتی در فهرست صنایع‌دستی منطقه؛ جزئیات شیوه و محصولات آن نیازمند بررسی منبع تخصصی است.</span>
-<span class="en">A traditional weaving category listed among regional crafts; its precise techniques and products require specialist documentation.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">۹. رودوزی سنتی</span><span class="en">9. Traditional Embroidery</span></h3>
-<p>
-<span class="fa">تزئین پارچه با نخ و دوخت‌های نقش‌دار که می‌تواند در لباس، لوازم پارچه‌ای و تزئینات محلی دیده شود.</span>
-<span class="en">Decorating fabric with patterned stitching for garments, textiles and local decorative items.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">۱۰. نمدمالی</span><span class="en">10. Felt Making</span></h3>
-<p>
-<span class="fa">ساخت نمد با فشردن و درهم‌نشاندن الیاف پشم و استفاده از رطوبت و فشار.</span>
-<span class="en">Making felt by matting wool fibers together through moisture and pressure.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">۱۱. گیوه و کلاش</span><span class="en">11. Giveh and Klash Footwear</span></h3>
-<p>
-<span class="fa">گونه‌هایی از کفش‌های سنتی دست‌ساز که در ساخت آن‌ها از مواد و مهارت‌های بومی استفاده می‌شود؛ کلاش با فرهنگ مناطق کردنشین پیوند دارد.</span>
-<span class="en">Traditional handmade footwear made with local materials and skills; klash is closely associated with Kurdish regions.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">۱۲. کردی‌دوزی</span><span class="en">12. Kurdish Dressmaking</span></h3>
-<p>
-<span class="fa">دوخت و تزئین پوشاک محلی با برش‌ها، نوارها و جزئیات متناسب با سبک‌های منطقه‌ای.</span>
-<span class="en">Making and decorating traditional garments with cuts, trims and details shaped by regional styles.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">۱۳. نازک‌کاری سنندج</span><span class="en">13. Sanandaj Wood Inlay</span></h3>
-<p>
-<span class="fa">هنر ظریف کار با چوب و کنار هم نشاندن قطعات و نقش‌های کوچک برای ساخت اشیای تزئینی و کاربردی.</span>
-<span class="en">Fine woodwork involving small pieces and patterns to create decorative and practical objects.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">۱۴. سفالگری سنتی</span><span class="en">14. Traditional Pottery</span></h3>
-<p>
-<span class="fa">ساخت ظروف و اشیای سفالی با شکل‌ها و روش‌های مختلف؛ شیوه تزئین و تولید در هر کارگاه می‌تواند متفاوت باشد.</span>
-<span class="en">Making pottery vessels and objects in varied forms and techniques, with decoration differing between workshops.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">۱۵. زیورآلات سنتی</span><span class="en">15. Traditional Jewelry</span></h3>
-<p>
-<span class="fa">ساخت و تزئین زیورهایی که در برخی پوشش‌های محلی و مناسبت‌ها استفاده می‌شوند؛ مواد و طرح‌ها متنوع‌اند.</span>
-<span class="en">Making and decorating jewelry used in some regional garments and occasions, with varied materials and designs.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">۱۶. ساخت ابزارآلات موسیقی</span><span class="en">16. Musical Instrument Making</span></h3>
-<p>
-<span class="fa">ساخت و نگهداری سازهای مورد استفاده در موسیقی منطقه، با تکیه بر مهارت‌های فنی و شناخت صدا و مواد.</span>
-<span class="en">Making and maintaining instruments used in regional music, drawing on technical skill and knowledge of sound and materials.</span>
-</p>
-</article>
-</div></section><section id="sources">
-<h2><span class="fa">منابع و یادداشت پژوهش</span><span class="en">Sources and Research Note</span></h2>
-<ul class="source-list">
-<li>
-<a href="https://www.kojaro.com/shopping/198084-kurdistan-handicraft-souvenirs/" rel="noopener" target="_blank">کجارو — صنایع‌دستی و سوغات کردستان</a>
-<span class="fa">؛ منبع معرفی صنایع‌دستی</span>
-<span class="en"> — an introduction to regional handicrafts</span>
-</li>
-<li>
-<a href="https://whc.unesco.org/" rel="noopener" target="_blank">UNESCO World Heritage Centre</a>
-<span class="fa">؛ میراث جهانی و آثار تاریخی</span>
-<span class="en"> — World Heritage and historic sites</span>
-</li>
-<li>
-<a href="https://ich.unesco.org/" rel="noopener" target="_blank">UNESCO Intangible Cultural Heritage</a>
-<span class="fa">؛ میراث فرهنگی ناملموس</span>
-<span class="en"> — intangible cultural heritage</span>
-</li>
-<li>
-<a href="https://www.visitiran.ir/" rel="noopener" target="_blank">Visit Iran</a>
-<span class="fa">؛ معرفی جاذبه‌ها و مناطق ایران</span>
-<span class="en"> — destinations and regions of Iran</span>
-</li>
-<li>
-<a href="https://www.iranicaonline.org/" rel="noopener" target="_blank">Encyclopaedia Iranica</a>
-<span class="fa">؛ مرجع پژوهشی تاریخ و فرهنگ ایران</span>
-<span class="en"> — a research reference on Iranian history and culture</span>
-</li>
-</ul>
-<p class="caption">
-<span class="fa">پیوندهای زیر نقطه شروعی برای مطالعه تاریخ، میراث فرهنگی، صنایع‌دستی و فرهنگ کردستان هستند. برای اطلاعات دقیق درباره پوشاک روستایی و نام‌های محلی، منابع مردم‌شناسی و روایت‌های مستند منطقه‌ای نیز اهمیت دارند.</span>
-<span class="en">The links below provide starting points for researching Kurdistan's history, cultural heritage, handicrafts and culture. Ethnographic research and documented local accounts are also important for detailed information about rural clothing and local terminology.</span>
- 
-<span class="fa">ذکر یک منبع در این صفحه به معنی تأیید تک‌تک جزئیات از سوی آن منبع نیست. اطلاعات محلی، نام پوشاک و نسبت‌دادن یک هنر به منطقه‌ای مشخص باید با منبع مرتبط بررسی شوند.</span>
-<span class="en">Listing a source does not mean it verifies every detail on this page. Local information, clothing terminology and regional craft attributions should be checked against relevant references.</span>
-</p></section><div style="text-align:center"><a class="back" href="index.html"><span class="fa">بازگشت به صفحه اصلی</span><span class="en">Back to Home</span></a></div></main>
+<p><span class="fa">این صفحه نگاهی گزیده به پوشش زنان، فرهنگ بومی، تاریخ، طبیعت و خوراک محلی استان کردستان دارد. تنوع جغرافیایی و فرهنگی این سرزمین در شیوه زندگی و میراث مردم آن بازتاب یافته است.</span><span class="en">This page offers a selective look at women’s dress, local culture, history, nature and food in Kurdistan. Its geographic and cultural diversity is reflected in the lives and heritage of its communities.</span></p>
+</header>
+<nav class="page-nav">
+<a href="#art"><span class="fa">اثر هنری</span><span class="en">Artwork</span></a>
+<a href="#clothing"><span class="fa">پوشش زنان</span><span class="en">Women's clothing</span></a>
+<a href="#villages"><span class="fa">روستاها</span><span class="en">Villages</span></a>
+<a href="#history"><span class="fa">تاریخ و طبیعت</span><span class="en">History &amp; nature</span></a>
+<a href="#food"><span class="fa">خوراکی‌ها</span><span class="en">Local food</span></a>
+<a href="#products"><span class="fa">محصولات بومی</span><span class="en">Local products</span></a>
+<a href="#sources"><span class="fa">منابع</span><span class="en">Sources</span></a>
+</nav>
+<main>
+<section id="art"><h2><span class="fa">۱. تصویر کردستان؛ روایت یک سرزمین</span><span class="en">1. Kurdistan in Art: A Land’s Story</span></h2><div class="art-grid"><div><div class="province-image-placeholder">جایگاه پوستر اختصاصی استان<small>مسیر پیشنهادی تصویر: gallery-posters/kurdistan.webp</small></div><p class="caption"><span class="fa">اثر تصویری استان از مجموعه «ایران، هزار رنگ»</span><span class="en">Artwork for this province from “Iran, A Thousand Colors”</span></p></div><div><p><span class="fa">در تصویر فرهنگی کردستان، پوشاک زنان با پارچه‌های رنگین، دست‌بافته‌ها، زیورآلات، معماری پلکانی هورامان و چشم‌اندازهای کوهستانی پیوند می‌خورد. هیچ نمونه‌ای به‌تنهایی نماینده همه شهرها و روستاهای استان نیست.</span><span class="en">در تصویر فرهنگی کردستان، پوشاک زنان با پارچه‌های رنگین، دست‌بافته‌ها، زیورآلات، معماری پلکانی هورامان و چشم‌اندازهای کوهستانی پیوند می‌خورد. هیچ نمونه‌ای به‌تنهایی نماینده همه شهرها و روستاهای استان نیست.</span></p><div class="quote"><span class="fa">هر نقش، هر رنگ و هر روایت محلی، بخشی از حافظه زنده این سرزمین است.</span><span class="en">Every pattern, color and local story is part of this land’s living memory.</span></div><p class="small"><span class="fa">این جایگاه برای پوستر اختصاصی استان در نظر گرفته شده است؛ تصویر پس از آماده‌شدن اضافه می‌شود.</span><span class="en">This space is reserved for the province artwork and will be filled when the image is ready.</span></p></div></div><p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از روایت تصویری استان است و همه جلوه‌های فرهنگی آن را دربرنمی‌گیرد.</span><span class="en">This section is only a glimpse of the province’s visual story and does not represent every cultural expression.</span></p></section>
+<section id="clothing"><h2><span class="fa">۲. پوشش زنان کردستان</span><span class="en">2. Women’s Dress in Kurdistan</span></h2><div class="art-grid"><div><div class="province-image-placeholder">جایگاه لیبل اختصاصی استان<small>مسیر پیشنهادی تصویر: province-labels/kurdistan-label.webp</small></div><p class="caption"><span class="fa">لیبل اختصاصی پوشش و فرهنگ استان</span><span class="en">Province clothing and culture label</span></p></div><div><p><span class="fa">پوشاک زنان در کردستان یکدست و ثابت نیست. شکل لباس، پارچه، رنگ، آرایه‌ها و شیوه پوشش سر با توجه به منطقه، جامعه محلی، سن و مناسبت تفاوت دارد. معرفی زیر گزیده‌ای از نمونه‌هاست و برای ثبت نام‌های بومی و جزئیات دقیق، بررسی منابع تخصصی و گفت‌وگو با زنان هر منطقه ضروری است.</span><span class="en">Women’s clothing in Kurdistan is not uniform. Garment forms, fabrics, colors, ornaments and head coverings vary by locality, community, age and occasion. The examples below are selective; documenting local names and details requires specialist sources and conversations with women in each area.</span></p><div class="tiles"><article class="tile"><h3><span class="fa">پوشاک زنان سنندج و اردلان</span><span class="en">پوشاک زنان سنندج و اردلان</span></h3><p><span class="fa">در برخی نمونه‌ها پیراهن بلند، شلوار گشاد، نیم‌تنه و سربند یا کلاه آراسته در کنار هم قرار می‌گیرند. نوع پارچه، رنگ و تزیینات می‌تواند با سن و موقعیت اجتماعی تفاوت داشته باشد.</span><span class="en">در برخی نمونه‌ها پیراهن بلند، شلوار گشاد، نیم‌تنه و سربند یا کلاه آراسته در کنار هم قرار می‌گیرند. نوع پارچه، رنگ و تزیینات می‌تواند با سن و موقعیت اجتماعی تفاوت داشته باشد.</span></p></article><article class="tile"><h3><span class="fa">سقز، بانه و مکریان</span><span class="en">سقز، بانه و مکریان</span></h3><p><span class="fa">در نواحی شمالی استان نیز پوشاک کردی با نام‌ها و جزئیات محلی خود شناخته می‌شود. نام اجزایی مانند کولنجه و شیوه استفاده از سربندها در منابع منطقه‌ای ثبت شده است.</span><span class="en">در نواحی شمالی استان نیز پوشاک کردی با نام‌ها و جزئیات محلی خود شناخته می‌شود. نام اجزایی مانند کولنجه و شیوه استفاده از سربندها در منابع منطقه‌ای ثبت شده است.</span></p></article><article class="tile"><h3><span class="fa">هورامان و مریوان</span><span class="en">هورامان و مریوان</span></h3><p><span class="fa">پوشاک و آرایه‌های محلی در نواحی هورامی و مریوانی ویژگی‌های خاص خود را دارند. برای ثبت دقیق نام‌ها و تفاوت‌ها باید به روایت زنان و پژوهشگران همان ناحیه رجوع کرد.</span><span class="en">پوشاک و آرایه‌های محلی در نواحی هورامی و مریوانی ویژگی‌های خاص خود را دارند. برای ثبت دقیق نام‌ها و تفاوت‌ها باید به روایت زنان و پژوهشگران همان ناحیه رجوع کرد.</span></p></article></div></div></div><p class="section-note"><span class="fa">مطالب این بخش جزئی از پوشاک استان است؛ از تعمیم یک نمونه به همه شهرها و گروه‌های محلی خودداری شود.</span><span class="en">This is only part of the province’s clothing heritage; no single example should be generalized to all towns and communities.</span></p></section>
+<section id="villages"><h2><span class="fa">۳. روستاها و فرهنگ بومی کردستان</span><span class="en">3. Villages and Local Culture of Kurdistan</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">اورامان تخت و هورامان</span><span class="en">اورامان تخت و هورامان</span></h3><p><span class="fa">معماری پلکانی، پیوند خانه‌ها با شیب کوهستان، باغداری و آیین‌های جمعی از جلوه‌های شناخته‌شده این ناحیه‌اند.</span><span class="en">معماری پلکانی، پیوند خانه‌ها با شیب کوهستان، باغداری و آیین‌های جمعی از جلوه‌های شناخته‌شده این ناحیه‌اند.</span></p></article><article class="tile"><h3><span class="fa">منطقه مریوان و زریوار</span><span class="en">منطقه مریوان و زریوار</span></h3><p><span class="fa">دریاچه زریوار، روستاهای پیرامون و فعالیت‌های مرتبط با آب و کشاورزی بخشی از زیست فرهنگی این منطقه را شکل می‌دهند.</span><span class="en">دریاچه زریوار، روستاهای پیرامون و فعالیت‌های مرتبط با آب و کشاورزی بخشی از زیست فرهنگی این منطقه را شکل می‌دهند.</span></p></article><article class="tile"><h3><span class="fa">بانه و سقز</span><span class="en">بانه و سقز</span></h3><p><span class="fa">بازارها، مهارت‌های بافندگی و دوخت، موسیقی و روایت‌های شفاهی در معرفی فرهنگ شهری و روستایی این بخش‌ها اهمیت دارند.</span><span class="en">بازارها، مهارت‌های بافندگی و دوخت، موسیقی و روایت‌های شفاهی در معرفی فرهنگ شهری و روستایی این بخش‌ها اهمیت دارند.</span></p></article></div><p class="section-note"><span class="fa">این معرفی گزیده‌ای از فرهنگ بومی استان است و برای تکمیل آن به روایت ساکنان و پژوهش محلی نیاز است.</span><span class="en">This is a selective introduction and should be expanded through local research and residents’ accounts.</span></p></section>
+<section id="history"><h2><span class="fa">۴. تاریخ، معماری و طبیعت</span><span class="en">4. History, Architecture and Nature</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">عمارت خسروآباد سنندج</span><span class="en">عمارت خسروآباد سنندج</span></h3><p><span class="fa">این عمارت از بناهای شاخص تاریخی سنندج و یادگاری از دوره‌های متأخر تاریخ منطقه است.</span><span class="en">این عمارت از بناهای شاخص تاریخی سنندج و یادگاری از دوره‌های متأخر تاریخ منطقه است.</span></p></article><article class="tile"><h3><span class="fa">غار کرفتو</span><span class="en">غار کرفتو</span></h3><p><span class="fa">غار کرفتو مجموعه‌ای طبیعی و تاریخی است که آثار معماری و کتیبه‌هایی از دوره‌های مختلف در آن شناخته شده‌اند.</span><span class="en">غار کرفتو مجموعه‌ای طبیعی و تاریخی است که آثار معماری و کتیبه‌هایی از دوره‌های مختلف در آن شناخته شده‌اند.</span></p></article><article class="tile"><h3><span class="fa">هورامان؛ منظر فرهنگی</span><span class="en">هورامان؛ منظر فرهنگی</span></h3><p><span class="fa">منظر فرهنگی هورامان/اورامانات با سکونتگاه‌های کوهستانی و شیوه‌های سازگاری انسان با محیط در فهرست میراث جهانی یونسکو ثبت شده است.</span><span class="en">منظر فرهنگی هورامان/اورامانات با سکونتگاه‌های کوهستانی و شیوه‌های سازگاری انسان با محیط در فهرست میراث جهانی یونسکو ثبت شده است.</span></p></article></div><p class="section-note"><span class="fa">آثار و چشم‌اندازهای معرفی‌شده تنها نمونه‌هایی از میراث استان هستند.</span><span class="en">The sites and landscapes mentioned are only examples of the province’s heritage.</span></p></section>
+<section id="food"><h2><span class="fa">۵. خوراک و طعم‌های محلی</span><span class="en">5. Local Food and Flavors</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">کلانه</span><span class="en">کلانه</span></h3><p><span class="fa">نان محلی نازکی که معمولاً با گیاهان کوهی مانند پیچک یا پیازچه محلی و روغن یا کره آماده می‌شود.</span><span class="en">نان محلی نازکی که معمولاً با گیاهان کوهی مانند پیچک یا پیازچه محلی و روغن یا کره آماده می‌شود.</span></p></article><article class="tile"><h3><span class="fa">آش دوغ</span><span class="en">آش دوغ</span></h3><p><span class="fa">در برخی شهرها و روستاهای استان با دستورهای متفاوت تهیه می‌شود و مواد آن با فصل و دسترسی محلی تغییر می‌کند.</span><span class="en">در برخی شهرها و روستاهای استان با دستورهای متفاوت تهیه می‌شود و مواد آن با فصل و دسترسی محلی تغییر می‌کند.</span></p></article><article class="tile"><h3><span class="fa">نان برساق و خوراک‌های محلی</span><span class="en">نان برساق و خوراک‌های محلی</span></h3><p><span class="fa">شیرینی‌ها و نان‌های محلی در خانواده‌ها و نواحی مختلف دستورهای متنوعی دارند و بخشی از فرهنگ مهمان‌نوازی‌اند.</span><span class="en">شیرینی‌ها و نان‌های محلی در خانواده‌ها و نواحی مختلف دستورهای متنوعی دارند و بخشی از فرهنگ مهمان‌نوازی‌اند.</span></p></article></div><p class="section-note"><span class="fa">دستورها و نام خوراک‌ها ممکن است در شهرها، روستاها و خانواده‌های مختلف تفاوت داشته باشد.</span><span class="en">Recipes and food names may vary between towns, villages and families.</span></p></section>
+<section id="products"><h2><span class="fa">۶. محصولات بومی و هنرهای دستی</span><span class="en">6. Local Products and Handicrafts</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">گلیم و قالی</span><span class="en">گلیم و قالی</span></h3><p><span class="fa">بافته‌های کردی با نقش‌ها و ترکیب‌رنگ‌های متنوع، بخشی از هنرهای کاربردی و اقتصاد خانوار در نواحی مختلف استان‌اند.</span><span class="en">بافته‌های کردی با نقش‌ها و ترکیب‌رنگ‌های متنوع، بخشی از هنرهای کاربردی و اقتصاد خانوار در نواحی مختلف استان‌اند.</span></p></article><article class="tile"><h3><span class="fa">کلاش هورامان</span><span class="en">کلاش هورامان</span></h3><p><span class="fa">دوخت کلاش و مهارت‌های وابسته به آن در هورامان شناخته شده است و با مواد و روش‌های سنتی انجام می‌شود.</span><span class="en">دوخت کلاش و مهارت‌های وابسته به آن در هورامان شناخته شده است و با مواد و روش‌های سنتی انجام می‌شود.</span></p></article><article class="tile"><h3><span class="fa">محصولات باغی و گیاهان کوهی</span><span class="en">محصولات باغی و گیاهان کوهی</span></h3><p><span class="fa">گردو، توت، انگور و گیاهان خوراکی کوهی در برخی نواحی اهمیت دارند؛ میزان و نوع محصول به اقلیم و ارتفاع وابسته است.</span><span class="en">گردو، توت، انگور و گیاهان خوراکی کوهی در برخی نواحی اهمیت دارند؛ میزان و نوع محصول به اقلیم و ارتفاع وابسته است.</span></p></article></div><p class="section-note"><span class="fa">این موارد نمونه‌هایی از ظرفیت‌های بومی استان‌اند و فهرست کامل تولیدات آن نیستند.</span><span class="en">These are examples of local strengths, not a complete inventory of the province’s production.</span></p></section>
+<section id="sources"><h2><span class="fa">۷. منابع و مطالعه بیشتر</span><span class="en">7. Sources and Further Reading</span></h2><p><span class="fa">منابع زیر نقطه شروعی برای بررسی بیشتر هستند. برای نسخه نهایی، بهتر است منابع مردم‌شناختی، پژوهش‌های دانشگاهی و مستندات محلی اختصاصی هر موضوع نیز افزوده شوند.</span><span class="en">The following sources are starting points. The final version should also include ethnographic sources, academic research and local documentation for each topic.</span></p><ul class="source-list"><li><a href="https://kurdipedia.org/default.aspx?amplng=4&q=20230719212613508456" target="_blank" rel="noopener">کوردیپدیا؛ لباس کردی و تنوع منطقه‌ای</a></li><li><a href="https://edumedia-depot.gei.de/server/api/core/bitstreams/90822d09-f6df-42fa-895b-9754fb443ce1/content" target="_blank" rel="noopener">پژوهش ویژگی‌های فرهنگی استان کردستان</a></li><li><a href="https://whc.unesco.org/" target="_blank" rel="noopener">مرکز میراث جهانی یونسکو</a></li><li><a href="https://ich.unesco.org/" target="_blank" rel="noopener">UNESCO Intangible Cultural Heritage</a></li><li><a href="https://visitiran.ir/" target="_blank" rel="noopener">Visit Iran</a></li></ul><p class="small"><span class="fa">ذکر نام یک وب‌سایت به معنی تأیید تک‌تک جزئیات این صفحه از سوی آن وب‌سایت نیست. نسبت‌دادن یک نوع پوشش به روستا یا گروه مشخص، به منبع تخصصی یا تأیید محلی نیاز دارد.</span><span class="en">Listing a website does not mean it verifies every detail on this page. Linking a clothing style to a specific village or community requires specialist evidence or local confirmation.</span></p></section>
+<section id="continuing-research" class="closing-note"><h2><span class="fa">ادامه روایت این سرزمین</span><span class="en">The Story Continues</span></h2><p><span class="fa">مطالب ارائه‌شده در این صفحه بخشی از روایت فرهنگی و تصویری استان کردستان است و همه ظرفیت‌ها و روایت‌های این سرزمین را دربرنمی‌گیرد. حتی در محدوده یک استان نیز میان شهرها و روستاها تفاوت‌های مهمی وجود دارد. تکمیل این روایت نیازمند پژوهش میدانی، مراجعه به منابع معتبر و گفت‌وگو با آگاهان و ساکنان هر منطقه است.</span><span class="en">This page presents only part of the cultural and visual story of Kurdistan. It does not cover every aspect of the region, and important differences exist between towns and villages. A fuller account requires field research, reliable sources and conversations with knowledgeable local residents.</span></p></section>
+<div class="map-return"><a href="index.html"><span aria-hidden="true">⌖</span><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a></div>
+</main>
 <footer>
 <div><span class="fa">هنرمند و خالق آثار: مریم ساعی</span><span class="en">Artist and creator: Maryam Saei</span></div>
 <div><span class="fa">طراحی وب‌سایت و پژوهش فرهنگی: مرجان ساعی</span><span class="en">Website design and cultural research: Marjan Saei</span></div>
+<div class="footer-contact"><a href="tel:09109572003"><span class="fa">تماس: ۰۹۱۰۹۵۷۲۰۰۳</span><span class="en">Phone: 09109572003</span></a><span><span class="fa">اینستاگرام: به‌زودی</span><span class="en">Instagram: Coming soon</span></span></div>
+<div class="license-reserve" aria-label="فضای رزرو شده برای مشخصات مجوز"></div>
+<div class="copyright-note"><span class="fa">تمامی حقوق مادی و معنوی آثار هنری، تصاویر و محتوای اختصاصی نمایشگاه «ایران، هزار رنگ» محفوظ است. هرگونه کپی‌برداری، بازنشر، انتشار، اقتباس یا استفاده بدون اجازه کتبی صاحبان حقوق اثر ممنوع است.</span><span class="en">All material and intellectual rights to the original artworks, images, and exhibition content of “Iran, A Thousand Colors” are reserved. Copying, republication, distribution, adaptation, or use without written permission from the rights holders is prohibited.</span></div>
 <div style="margin-top:8px">© Iran, a Thousand Colors</div>
 </footer>
+<dialog class="image-viewer" id="imageViewer"><button type="button" id="closeViewer" aria-label="Close">×</button><img id="viewerImage" alt="نمایش بزرگ تصویر"/></dialog>
 <script>
 const langSwitch = document.getElementById("langSwitch");
 langSwitch.addEventListener("click", () => {
@@ -547,6 +228,21 @@ langSwitch.addEventListener("click", () => {
   document.documentElement.dir = english ? "ltr" : "rtl";
   langSwitch.textContent = english ? "FA | EN" : "FA | EN";
 });
+
+// بزرگ‌نمایی تصویر پوستر و لیبل با کلیک؛ فایل اصلی دست‌نخورده می‌ماند.
+const imageViewer = document.getElementById("imageViewer");
+const viewerImage = document.getElementById("viewerImage");
+document.querySelectorAll(".zoomable").forEach((img) => {
+  img.addEventListener("click", () => {
+    viewerImage.src = img.currentSrc || img.src;
+    viewerImage.alt = img.alt;
+    imageViewer.showModal();
+  });
+});
+document.getElementById("closeViewer").addEventListener("click", () => imageViewer.close());
+imageViewer.addEventListener("click", (event) => { if (event.target === imageViewer) imageViewer.close(); });
+
+// شمارنده مشترک بازدید پس از اتصال سرویس شمارش سایت فعال می‌شود؛ عدد ساختگی نمایش داده نمی‌شود.
 
 const homeDropdown = document.getElementById("homeDropdown");
 const homeButton = homeDropdown.querySelector(".dropbtn");
@@ -568,7 +264,7 @@ if (window.matchMedia("(max-width:850px)").matches) {
   const menuButton = document.createElement("button");
   menuButton.type = "button";
   menuButton.className = "mobile-menu-button";
-  menuButton.setAttribute("aria-label", "Open menu");
+  menuButton.setAttribute("aria-label", "باز و بسته کردن منو");
   menuButton.innerHTML = "☰";
   menuButton.style.cssText = "order:2;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:9px;width:40px;height:38px;font-size:20px";
   document.querySelector(".header-main").insertBefore(menuButton, menu);
