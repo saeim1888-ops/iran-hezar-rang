@@ -4,11 +4,12 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="سمنان؛ روایت تصویری پوشش زنان، فرهنگ روستاها، تاریخ، طبیعت و خوراکی‌های محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
-<title>هرمزگان | ایران، هزار رنگ</title>
+<meta content="قزوین؛ روایت تصویری پوشش زنان، روستاها، تاریخ، طبیعت و خوراک محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
+<title>سیستان و بلوچستان | ایران، هزار رنگ</title>
 <style>
 :root{--cream:#f8f1e3;--paper:#fffaf0;--olive:#596447;--dark:#292b25;--gold:#b08b48;--rust:#b94e27;--teal:#245b60;--line:#dfd2b9}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{overflow-x:hidden}
 body{margin:0;background:var(--cream);color:var(--dark);font-family:Tahoma,Arial,sans-serif;line-height:1.95}
 a{color:inherit;text-decoration:none}
 
@@ -48,6 +49,31 @@ a{color:inherit;text-decoration:none}
   min-width:72px
 }
 .province-nav{background:#153f3b;color:#fff4df;padding:8px 16px}
+.map-shortcut{display:inline-flex;align-items:center;gap:7px;background:#b08b48;color:#fffaf0!important;padding:7px 14px!important;border-radius:20px;font-weight:700}
+.header-tools{display:flex;align-items:center;gap:10px;order:1}
+.visit-counter{display:inline-flex;align-items:center;gap:6px;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:30px;padding:7px 11px;font-size:11px;white-space:nowrap}
+.visit-counter strong{font-size:13px}
+.mobile-menu-button{display:none}
+.art-grid{grid-template-columns:minmax(0, .72fr) minmax(0,1.28fr);gap:26px}
+.art-grid>div:first-child{text-align:center}
+.art-grid img,.art-image{width:100%;max-width:330px;max-height:430px;object-fit:contain;margin-inline:auto;cursor:zoom-in}
+#art .art-image{max-width:330px;max-height:290px}
+#clothing .art-image{max-width:250px;max-height:340px}
+#art .art-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.closing-note{background:linear-gradient(135deg,#f7efdf,#fffaf0);border:1px solid #d8c6a5;border-right:4px solid #b08b48}
+.closing-note p{font-size:14px;line-height:2.2}
+.section-note{margin:18px 0 0;padding:10px 13px;border-right:3px solid #b08b48;background:#f7efdf;border-radius:8px;color:#756b58;font-size:11px;line-height:2.1}
+body.english .section-note{border-right:0;border-left:3px solid #b08b48}
+.map-return{display:flex;justify-content:center;margin:12px auto 28px}
+.map-return a{display:inline-flex;align-items:center;gap:9px;background:#153f3b;color:#fff4df;padding:12px 24px;border-radius:28px;font-weight:700;box-shadow:0 5px 15px #153f3b22}
+.footer-contact{margin:14px auto 8px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.footer-contact a{color:#245b60;text-decoration:underline;text-underline-offset:3px}
+.license-reserve{width:min(340px,90%);height:48px;margin:15px auto 8px;border:1px dashed #b9a783;border-radius:8px;background:#f2e9d8}
+.copyright-note{max-width:900px;margin:12px auto;padding:12px 16px;border-top:1px solid #d1c2a6;font-size:11px;line-height:2.1}
+.image-viewer{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);max-height:92vh}
+.image-viewer::backdrop{background:#17130fe8}
+.image-viewer img{display:block;max-width:90vw;max-height:88vh;object-fit:contain;border-radius:8px}
+.image-viewer button{position:absolute;top:8px;left:8px;border:0;border-radius:50%;width:38px;height:38px;background:#fff;color:#222;font-size:23px;cursor:pointer}
 .province-nav-inner{
   max-width:1200px;margin:auto;display:flex;align-items:center;
   justify-content:center;gap:20px;flex-wrap:wrap
@@ -88,22 +114,31 @@ footer{text-align:center;padding:25px 16px;background:#e9dec9;color:#5d584b;font
 body.english .quote{border-right:0;border-left:3px solid var(--gold)}body.english ul{padding-right:0;padding-left:22px}
 body.english .dropdown-content{right:auto;left:0}
 @media(max-width:850px){
+ .mobile-menu-button{display:block;flex:0 0 auto}
  .header-main{min-height:66px;padding:9px 14px;flex-wrap:wrap;gap:10px}
- .brand{font-size:14px;order:1}
+ .brand{font-size:14px;order:2}
  .brand-mark{width:35px;height:35px;font-size:17px}
- .lang-switch{order:3;margin-inline-start:0}
- .main-menu{display:none;order:3;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
+ .header-tools{order:1;margin-inline-start:auto;gap:6px}
+ .visit-counter{font-size:10px;padding:6px 8px}
+ .lang-switch{order:2;margin-inline-start:0;padding:8px 10px;min-width:65px}
+ .main-menu{display:none;order:4;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
  .main-menu.mobile-open{display:flex}
  .main-menu>a,.dropbtn{display:block;width:100%;padding:11px 12px;text-align:right;white-space:normal}
  html[dir="ltr"] .main-menu>a,html[dir="ltr"] .dropbtn{text-align:left}
  .dropdown-content{position:static;min-width:0;margin:0 10px 7px;box-shadow:none;background:#f0dfc1}
  .dropdown.open .dropdown-content{display:block}
- .hero{margin:18px 12px;padding:30px 17px}
+ .hero{margin:18px 12px;padding:26px 17px}
  .page-nav{padding:8px 12px}
  main{padding:0 12px 28px}
  section{padding:19px}
  .art-grid,.tiles{grid-template-columns:1fr}
- .province-nav-inner{gap:10px;font-size:11px}
+ .art-grid img,.art-image{max-width:min(78vw,300px);max-height:360px}
+ #art .art-image{max-height:250px}
+ #clothing .art-image{max-height:300px}
+ .province-nav-inner{gap:8px;font-size:11px}
+ .province-nav a,.province-nav span{font-size:11px}
+ .map-return a{width:100%;justify-content:center}
+ .footer-contact{gap:8px 16px}
 }
 @media(min-width:851px){
  .main-menu{display:flex!important}
@@ -132,19 +167,23 @@ body.english .dropdown-content{right:auto;left:0}
 <a href="regions.html#team"><span class="fa">عوامل پروژه</span><span class="en">Project Team</span></a>
 <a href="regions.html#contact"><span class="fa">تماس با ما</span><span class="en">Contact Us</span></a>
 </nav>
-<button class="lang-switch" id="langSwitch" type="button">FA | EN</button>
+<div class="header-tools"><span aria-label="شمارنده بازدیدکنندگان" class="visit-counter"><span class="fa">بازدید</span><span class="en">Visits</span><strong id="visitCount">—</strong></span><button class="lang-switch" id="langSwitch" type="button">FA | EN</button></div>
 </div>
 <div class="province-nav"><div class="province-nav-inner">
-<a href="khorasan-jonubi.html"><span class="fa">← خراسان جنوبی</span><span class="en">← South Khorasan</span></a>
-<span><span class="fa">۰۸ | هرمزگان</span><span class="en">08 | Hormozgan</span></span>
-<a href="kerman.html"><span class="fa">کرمان →</span><span class="en">Kerman →</span></a>
+<a href="zanjan.html"><span class="fa">← استان قبلی</span><span class="en">← Previous Province</span></a>
+<span><span class="fa">۰۸ | سیستان و بلوچستان</span><span class="en">01 | Qazvin</span></span>
+<a href="gilan.html"><span class="fa">استان بعدی →</span><span class="en">Next Province →</span></a>
+<a class="map-shortcut" href="index.html"><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a>
 </div></div>
 </div>
 <header class="hero">
-<div class="eyebrow"><span class="fa">گالری حضوری و آنلاین | ایران، هزار رنگ</span><span class="en">In-person and online exhibition | Iran, a Thousand Colors</span></div>
-<h1><span class="fa">هرمزگان؛ سرزمین دریا و آفتاب</span><span class="en">Hormozgan: Land of Sea and Sunshine</span></h1>
-<div class="slogan"><span class="fa">«هرمزگان | رنگِ دریا، نقشِ آفتاب»</span><span class="en">“Hormozgan | Colors of the Sea, Patterns of the Sun”</span></div>
-<p><span class="fa">سفری تصویری میان پوشش زنان جنوب، بندرهای تاریخی، هنرهای دستی و طعم‌های گرم ساحل خلیج فارس</span><span class="en">A visual journey through southern women's dress, historic ports, handicrafts, and the flavors of the Persian Gulf coast.</span></p>
+<div class="eyebrow">
+<span class="fa">ایران، هزار رنگ | روایت تصویری پوشش زنان ایران</span>
+<span class="en">Iran, A Thousand Colors | A visual story of women's dress in Iran</span>
+</div>
+<h1><span class="fa">سیستان و بلوچستان؛ روایت پوشش، فرهنگ و زندگی</span><span class="en">Sistan and Baluchestan: Clothing, Culture and Life</span></h1>
+<p class="subtitle"><span class="fa">سفری تصویری در پهنه سیستان و بلوچستان؛ از هامون و شهر سوخته تا سواحل مکران و هنر سوزن‌دوزی بلوچ</span><span class="en">A visual journey through the landscapes, clothing, heritage and everyday life of Sistan and Baluchestan.</span></p>
+<p><span class="fa">استان سیستان و بلوچستان گستره‌ای فرهنگی و جغرافیایی متنوع دارد؛ از دشت سیستان و پیرامون هامون تا نواحی بلوچستان و کرانه‌های دریای عمان. این صفحه بخشی از روایت پوشش، هنرهای دستی، سکونتگاه‌ها و زیست‌بوم این سرزمین است.</span><span class="en">This page presents selected aspects of the cultural diversity, traditional clothing, settlements and heritage of Sistan and Baluchestan.</span></p>
 </header>
 <nav class="page-nav">
 <a href="#art"><span class="fa">اثر هنری</span><span class="en">Artwork</span></a>
@@ -156,251 +195,36 @@ body.english .dropdown-content{right:auto;left:0}
 <a href="#sources"><span class="fa">منابع</span><span class="en">Sources</span></a>
 </nav>
 <main>
-<section id="art"><h2>
-<span class="fa">۱. تصویر هرمزگان؛ روایت یک سرزمین</span>
-<span class="en">1. Hormozgan in Art: A Land's Story</span>
-</h2><div class="art-grid"><div><img alt="اثر هنری پوشش زنان هرمزگان از مجموعه ایران، هزار رنگ" class="hero-art" src="hormozgan.png"/><p class="caption">
-<span class="fa">اثر تصویری هرمزگان از مجموعه «ایران، هزار رنگ»</span>
-<span class="en">The Hormozgan artwork from “Iran, A Thousand Colors”</span>
-</p></div><div><p>
-<span class="fa">در این اثر، پوشش رنگارنگ زن هرمزگانی در کنار دریا، لنج‌های سنتی، نخل‌ها و نشانه‌هایی از زندگی ساحلی قرار گرفته است. رنگ‌های زنده لباس و نقش‌های پارچه، در کنار آبی خلیج فارس، روایتی تصویری از فرهنگ و زندگی مردم جنوب می‌سازند.</span>
-<span class="en">This artwork brings together colorful women's dress, the sea, traditional lenj boats, palm trees, and details of coastal life. Vivid fabrics and the blue waters of the Persian Gulf tell a visual story of southern culture.</span>
-</p><div class="quote">
-<span class="fa">از نقش پارچه‌های رنگارنگ تا حرکت لنج‌ها بر آب، هرمزگان قصه‌ی زندگی در کنار دریاست.</span>
-<span class="en">From colorful fabrics to lenj boats moving across the water, Hormozgan tells a story of life beside the sea.</span>
-</div><p class="small">
-<span class="fa">این تصویر، اثر هنری مجموعه است؛ توضیحات این صفحه برای معرفی فرهنگی و تاریخی استان ارائه شده‌اند.</span>
-<span class="en">This is the original artwork created for the collection. The text provides cultural and historical context about the province.</span>
-</p></div></div></section>
-<section id="clothing"><h2>
-<span class="fa">۲. پوشش زنان هرمزگان؛ رنگ و هویت</span>
-<span class="en">2. Women's Dress in Hormozgan: Color and Identity</span>
-</h2><div class="art-grid"><div><img alt="لیبل اطلاعاتی پوشش و فرهنگ هرمزگان" class="label-art" src="province-labels/hormozgan-label.webp"/ loading="lazy decoding="async"<p class="caption">
-<span class="fa">لیبل اختصاصی هرمزگان؛ راهنمای تصویری پوشش، میراث و خوراک محلی</span>
-<span class="en">Hormozgan's exhibition label: a visual guide to dress, heritage, and local food</span>
-</p></div><div><p>
-<span class="fa">پوشاک سنتی زنان هرمزگان با توجه به شهر، روستا، شیوه زندگی و مناسبت‌ها تنوع زیادی دارد. لباس‌های رنگارنگ، شلوارهای تزئین‌شده، روسری‌ها و پوشش‌های سر و صورت از عناصر قابل توجه این فرهنگ پوششی هستند. نوع پارچه، نقش‌دوزی و شیوه پوشیدن لباس در نقاط مختلف استان یکسان نیست.</span>
-<span class="en">Traditional women's clothing in Hormozgan varies by town, village, lifestyle, and occasion. Colorful garments, decorated trousers, scarves, and different forms of head and face coverings are notable elements. Fabrics, embroidery, and clothing styles differ across the province.</span>
-</p><h3><span class="fa">لباس‌های رنگارنگ</span><span class="en">Colorful Garments</span></h3><p>
-<span class="fa">رنگ‌های پرنشاط و پارچه‌های طرح‌دار در بسیاری از نمونه‌های پوشاک محلی دیده می‌شوند. ترکیب لباس‌ها بسته به منطقه و موقعیت استفاده متفاوت است.</span>
-<span class="en">Bright colors and patterned fabrics appear in many examples of local clothing. Garment combinations vary by area and occasion.</span>
-</p><h3><span class="fa">گلابتون‌دوزی</span><span class="en">Golābatun Embroidery</span></h3><p>
-<span class="fa">در این هنر، نخ‌های فلزی براق برای ایجاد نقش‌های تزئینی روی پارچه به کار می‌روند. گلابتون‌دوزی در تزئین برخی لباس‌ها و پوشاک مجلسی جنوب جایگاه دارد.</span>
-<span class="en">This craft uses shiny metallic threads to create decorative patterns on fabric. Golābatun embroidery is used to embellish some southern garments and ceremonial clothing.</span>
-</p><h3><span class="fa">خوس‌دوزی و بادله‌دوزی</span><span class="en">Khos and Badleh Embroidery</span></h3><p>
-<span class="fa">این هنرهای رودوزی با نوارها و نقش‌های براق، به تزئین پارچه و لباس کمک می‌کنند. روش اجرا و کاربرد آن‌ها در جوامع محلی می‌تواند متفاوت باشد.</span>
-<span class="en">These embroidery traditions use shiny strips and patterns to decorate fabrics and clothing. Their techniques and uses may differ between local communities.</span>
-</p><h3><span class="fa">پوشش سر و صورت</span><span class="en">Head and Face Coverings</span></h3><p>
-<span class="fa">روسری و پوشش‌های مختلف سر در پوشاک زنان منطقه دیده می‌شوند. برقع نیز در برخی جوامع ساحلی و بخش‌هایی از استان کاربرد فرهنگی دارد؛ شکل و شیوه استفاده از آن یکسان نیست.</span>
-<span class="en">Scarves and different head coverings are part of women's dress in the region. The burqa is also used in some coastal communities, though its form and use are not uniform.</span>
-</p></div></div></section>
-<section id="villages"><h2>
-<span class="fa">۳. شهرها و روستاها؛ زندگی در کنار خلیج فارس</span>
-<span class="en">3. Towns and Villages: Life Beside the Persian Gulf</span>
-</h2><div class="tiles"><article class="tile"><p>
-<span class="fa">فرهنگ هرمزگان در بندرها، بازارها، روستاهای ساحلی و آبادی‌های کشاورزی شکل گرفته است. دریانوردی، ماهیگیری، نخلداری، سفالگری و بافت حصیر بخشی از تجربه زندگی در نقاط مختلف استان‌اند.</span>
-<span class="en">Hormozgan's culture has developed through its ports, markets, coastal villages, and agricultural settlements. Seafaring, fishing, date cultivation, pottery, and palm weaving are part of life in different areas of the province.</span>
-</p></article>
-<article class="tile">
-<h3><span class="fa">بندرعباس</span><span class="en">Bandar Abbas</span></h3>
-<p>
-<span class="fa">مرکز استان و بندری مهم در خلیج فارس که بازارهای محلی، خوراک دریایی و پوشاک رنگارنگ بخشی از سیمای فرهنگی آن هستند.</span>
-<span class="en">The provincial capital is an important Persian Gulf port, known for its local markets, seafood, and colorful clothing traditions.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">میناب</span><span class="en">Minab</span></h3>
-<p>
-<span class="fa">میناب به بازارهای محلی، کشاورزی گرمسیری، حصیربافی و سنت‌های صنایع‌دستی شناخته می‌شود.</span>
-<span class="en">Minab is known for its local markets, tropical agriculture, palm weaving, and handicraft traditions.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">بندر کنگ</span><span class="en">Bandar Kong</span></h3>
-<p>
-<span class="fa">این بندر تاریخی با خانه‌های بومی، بادگیرها و میراث دریانوردی، بخشی از تاریخ تجارت دریایی جنوب ایران را روایت می‌کند.</span>
-<span class="en">This historic port, with its traditional houses, windcatchers, and seafaring heritage, reflects the history of maritime trade in southern Iran.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">بستک و مناطق پیرامون</span><span class="en">Bastak and Surrounding Areas</span></h3>
-<p>
-<span class="fa">بافت‌های مسکونی و معماری بومی این منطقه، جلوه‌هایی از سازگاری زندگی با آب‌وهوای گرم و سنت‌های فرهنگی محلی را نشان می‌دهند.</span>
-<span class="en">Local settlements and architecture here reflect ways of adapting to the hot climate and preserving regional traditions.</span>
-</p>
-</article>
-<article class="tile"><p class="small">
-<span class="fa">یادداشت: جزیره قشم در این صفحه به‌صورت مستقل معرفی نمی‌شود تا اطلاعات آن با صفحه اختصاصی قشم تکرار نشود.</span>
-<span class="en">Note: Qeshm Island is not covered separately here, to avoid duplicating content on its dedicated page.</span>
-</p></article></div></section>
-<section id="history"><h2>
-<span class="fa">۴. تاریخ، معماری و طبیعت</span>
-<span class="en">4. History, Architecture, and Nature</span>
-</h2><div class="tiles"><article class="tile"><h3><span class="fa">قلعه پرتغالی‌های جزیره هرمز</span><span class="en">Portuguese Castle on Hormuz Island</span></h3><p>
-<span class="fa">این قلعه یادگاری از حضور پرتغالی‌ها در منطقه خلیج فارس در سده‌های گذشته است. موقعیت ساحلی و بقایای معماری آن، بخشی از تاریخ رقابت بر سر مسیرهای دریایی را بازگو می‌کند.</span>
-<span class="en">This castle dates from the Portuguese presence in the Persian Gulf centuries ago. Its coastal location and surviving structures reflect the history of competition over maritime routes.</span>
-</p></article><article class="tile"><h3><span class="fa">بافت تاریخی بندر کنگ</span><span class="en">Historic Urban Fabric of Bandar Kong</span></h3><p>
-<span class="fa">خانه‌های بومی و عناصر معماری سازگار با آب‌وهوای گرم، در کنار میراث دریانوردی، بندر کنگ را به یکی از مکان‌های مهم برای شناخت تاریخ ساحلی هرمزگان تبدیل کرده‌اند.</span>
-<span class="en">Traditional houses and climate-adapted architectural features, together with its seafaring heritage, make Bandar Kong an important place for understanding Hormozgan's coastal history.</span>
-</p></article><article class="tile"><h3><span class="fa">پل تاریخی لاتیدان</span><span class="en">Historic Latidan Bridge</span></h3><p>
-<span class="fa">پل لاتیدان از سازه‌های تاریخی مسیرهای ارتباطی جنوب ایران است و اهمیت راه‌ها و پیوندهای تجاری گذشته را یادآوری می‌کند.</span>
-<span class="en">Latidan Bridge is a historic structure along southern Iran's old routes, recalling the importance of transport and trade connections in the past.</span>
-</p></article><article class="tile"><h3><span class="fa">سواحل و نخلستان‌ها</span><span class="en">Coastlines and Palm Groves</span></h3><p>
-<span class="fa">دریا، نخلستان‌ها و آب‌وهوای گرم بر اقتصاد، خوراک، صنایع‌دستی و شیوه زندگی مردم استان تأثیر گذاشته‌اند. این پیوند در نقش پارچه‌ها، محصولات بومی و معماری محلی نیز بازتاب دارد.</span>
-<span class="en">The sea, palm groves, and hot climate influence the province's economy, cuisine, handicrafts, and everyday life. This relationship is also reflected in textiles, local products, and architecture.</span>
-</p></article></div></section>
-<section id="food"><h2>
-<span class="fa">۵. طعم‌های محلی هرمزگان</span>
-<span class="en">5. Local Flavors of Hormozgan</span>
-</h2><div class="tiles"><article class="tile"><p>
-<span class="fa">خوراک هرمزگان از ماهی و میگو، برنج، خرما، ادویه‌ها و محصولات محلی تأثیر گرفته است. دستور پخت‌ها و نام غذاها ممکن است از شهری به شهر دیگر و از خانواده‌ای به خانواده دیگر تفاوت داشته باشند.</span>
-<span class="en">Hormozgan's cuisine draws on fish, shrimp, rice, dates, spices, and local produce. Recipes and dish names may vary between towns and families.</span>
-</p></article>
-<article class="tile">
-<h3><span class="fa">هواری ماهی و میگو</span><span class="en">Fish and Shrimp Hovari</span></h3>
-<p>
-<span class="fa">غذایی بر پایه برنج که با ماهی یا میگو و ادویه‌های محلی آماده می‌شود. مواد و روش پخت آن در خانواده‌ها و مناطق مختلف می‌تواند تفاوت داشته باشد.</span>
-<span class="en">A rice-based dish prepared with fish or shrimp and local spices. Ingredients and methods can vary between families and areas.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">زیبون</span><span class="en">Ziboon</span></h3>
-<p>
-<span class="fa">از غذاهای شناخته‌شده جنوب که معمولاً با ماهی سرخ‌شده، سیب‌زمینی و برنج تهیه می‌شود.</span>
-<span class="en">A well-known southern dish commonly prepared with fried fish, potatoes, and rice.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">قلیه‌ماهی</span><span class="en">Fish Ghalieh</span></h3>
-<p>
-<span class="fa">خوراکی با ماهی، سبزی و چاشنی‌های ترش که در بخش‌هایی از جنوب ایران و هرمزگان رواج دارد.</span>
-<span class="en">A fish stew with herbs and tangy seasonings, popular in parts of southern Iran, including Hormozgan.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">سوراغ</span><span class="en">Sooragh</span></h3>
-<p>
-<span class="fa">چاشنی محلی تهیه‌شده از ماهی و ترکیبات نمکی و ادویه‌ای که در برخی سفره‌های بندرعباس و اطراف آن استفاده می‌شود.</span>
-<span class="en">A local condiment made from fish with salty and spiced ingredients, used in some households in and around Bandar Abbas.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">نان توموشی</span><span class="en">Tomoshi Bread</span></h3>
-<p>
-<span class="fa">نان نازک محلی که به روش سنتی پخته می‌شود و می‌تواند با مواد گوناگون مانند تخم‌مرغ، پنیر یا سس‌های محلی همراه باشد.</span>
-<span class="en">A thin local bread baked traditionally and served with different fillings or toppings, such as egg, cheese, or local sauces.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">رنگینک</span><span class="en">Ranginak</span></h3>
-<p>
-<span class="fa">شیرینی خرمایی جنوب ایران که معمولاً با آرد و روغن تهیه می‌شود و گاهی مغزهایی مانند گردو در آن قرار می‌گیرد.</span>
-<span class="en">A southern Iranian date dessert commonly made with flour and oil, sometimes with nuts such as walnuts.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">خرما و شیرینی‌های خرمایی</span><span class="en">Dates and Date Sweets</span></h3>
-<p>
-<span class="fa">خرما در خوراک روزانه و پذیرایی محلی جایگاه دارد و در تهیه انواع خوراکی‌ها و شیرینی‌های خانگی نیز استفاده می‌شود.</span>
-<span class="en">Dates are part of everyday food and hospitality and are also used in homemade sweets and other local treats.</span>
-</p>
-</article>
-</div></section>
-<section id="products">
-<h2>
-<span class="fa">۶. محصولات محلی، سوغات و صنایع‌دستی</span>
-<span class="en">6. Local Products, Souvenirs, and Handicrafts</span>
-</h2>
-<div class="tiles">
-<article class="tile">
-<h3><span class="fa">خرما و فرآورده‌های آن</span><span class="en">Dates and Date Products</span></h3>
-<p>
-<span class="fa">خرما از محصولات مهم نواحی گرم استان است و به شکل تازه یا در فرآورده‌های خوراکی محلی عرضه می‌شود.</span>
-<span class="en">Dates are an important crop in the province's warm areas and are sold fresh or as locally prepared food products.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">انبه و ترشی انبه</span><span class="en">Mango and Mango Pickle</span></h3>
-<p>
-<span class="fa">انبه در بخش‌هایی از جنوب استان کشت می‌شود و از آن برای تهیه ترشی و چاشنی‌های محلی نیز استفاده می‌کنند.</span>
-<span class="en">Mangoes are grown in parts of the southern province and are also used to make pickles and local condiments.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">گلابتون‌دوزی</span><span class="en">Golābatun Embroidery</span></h3>
-<p>
-<span class="fa">یکی از هنرهای رودوزی جنوب که با نخ‌های فلزی براق، نقش‌هایی تزئینی روی پارچه ایجاد می‌کند و در پوشاک و محصولات هنری کاربرد دارد.</span>
-<span class="en">A southern embroidery tradition using shiny metallic threads to create decorative fabric patterns for clothing and art objects.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">خوس‌دوزی و بادله‌دوزی</span><span class="en">Khos and Badleh Embroidery</span></h3>
-<p>
-<span class="fa">این هنرهای تزئینی در برخی پوشاک و پارچه‌های محلی دیده می‌شوند و بخشی از میراث هنری زنان منطقه‌اند.</span>
-<span class="en">These decorative techniques appear on some local garments and fabrics and form part of the region's textile heritage.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">حصیربافی</span><span class="en">Palm Weaving</span></h3>
-<p>
-<span class="fa">با استفاده از برگ درخت خرما، وسایلی مانند سبد، زیرانداز و ظروف کاربردی ساخته می‌شود. این هنر با محیط نخلستانی جنوب پیوند دارد.</span>
-<span class="en">Palm leaves are used to make baskets, mats, and useful household objects. This craft is closely linked to the southern palm-growing environment.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">سفالگری میناب</span><span class="en">Minab Pottery</span></h3>
-<p>
-<span class="fa">ظروف سفالی و کوزه‌های سنتی، از جمله جهله، نمونه‌هایی از هنر سفالگری و کاربرد روزمره سفال در منطقه هستند.</span>
-<span class="en">Traditional pottery, including the jahleh water vessel, reflects local pottery skills and the everyday use of clay objects.</span>
-</p>
-</article>
-<article class="tile">
-<h3><span class="fa">ماهی و میگو</span><span class="en">Fish and Shrimp</span></h3>
-<p>
-<span class="fa">محصولات دریایی از تولیدات مهم نواحی ساحلی‌اند و به صورت تازه یا فرآوری‌شده در بازارهای محلی عرضه می‌شوند.</span>
-<span class="en">Seafood is an important coastal product and is sold fresh or processed in local markets.</span>
-</p>
-</article>
-</div>
+<section id="art"><h2><span class="fa">۱. تصویر سیستان و بلوچستان؛ روایت یک سرزمین</span><span class="en">1. Sistan and Baluchestan in Art: A Land's Story</span></h2><div class="art-grid"><div><div class="art-image image-placeholder" role="img">جایگاه تصویر پوستر استان؛ به‌زودی</div><p class="caption"><span class="fa">جایگاه اثر تصویری سیستان و بلوچستان از مجموعه «ایران، هزار رنگ»</span><span class="en">Sistan and Baluchestan artwork placeholder from “Iran, A Thousand Colors”</span></p></div><div><p><span class="fa">این بخش برای معرفی تصویری بخشی از فرهنگ، پوشش زنان، طبیعت و میراث سیستان و بلوچستان در نظر گرفته شده است. پوستر اختصاصی استان در مرحله بعد به این جایگاه افزوده خواهد شد.</span><span class="en">This section is reserved for a visual introduction to the clothing, landscapes and heritage of Sistan and Baluchestan. The province artwork will be added here later.</span></p></div></div><p class="section-note"><span class="fa">استان سیستان و بلوچستان گستره‌ای فرهنگی و جغرافیایی متنوع دارد؛ از دشت سیستان و پیرامون هامون تا نواحی بلوچستان و کرانه‌های دریای عمان. این صفحه بخشی از روایت پوشش، هنرهای دستی، سکونتگاه‌ها و زیست‌بوم این سرزمین است.</span><span class="en">This artwork will introduce selected cultural and visual elements of Sistan and Baluchestan.</span></p>
 </section>
-<section id="sources"><h2>
-<span class="fa">۷. منابع و مطالعه بیشتر</span>
-<span class="en">7. Sources and Further Reading</span>
-</h2><ul class="source-list">
-<li>
-<a href="https://www.visitiran.ir/" rel="noopener" target="_blank">
-        Visit Iran — Iran's Cultural Heritage and Tourism
-      </a>
-</li>
-<li>
-<a href="https://ich.unesco.org/" rel="noopener" target="_blank">
-        UNESCO Intangible Cultural Heritage
-      </a>
-</li>
-<li>
-<a href="https://whc.unesco.org/" rel="noopener" target="_blank">
-        UNESCO World Heritage Centre
-      </a>
-</li>
-<li>
-<a href="https://www.britannica.com/place/Iran" rel="noopener" target="_blank">
-        Encyclopaedia Britannica — Iran
-      </a>
-</li>
-</ul><p class="caption">
-<span class="fa">برای آشنایی بیشتر با میراث فرهنگی، پوشاک، صنایع‌دستی و جاذبه‌های هرمزگان می‌توان از منابع گردشگری و فرهنگی زیر آغاز کرد. برای ثبت دقیق نام لباس‌ها و سنت‌های هر شهر یا روستا، منابع مردم‌شناختی و روایت افراد آگاه محلی نیز اهمیت دارند.</span>
-<span class="en">The following cultural and tourism resources are starting points for exploring Hormozgan's heritage, clothing, handicrafts, and attractions. Ethnographic sources and local knowledge are also valuable for documenting specific clothing traditions.</span>
-<span class="small">
-<span class="fa">این منابع برای شروع پژوهش هستند؛ جزئیات مربوط به هر اثر تاریخی یا هنر محلی باید با منبع اختصاصی همان موضوع بررسی شود.</span>
-<span class="en">These resources are starting points. Details about individual historic sites and local crafts should be checked against topic-specific sources.</span>
-</span></p></section>
-<div style="text-align:center"><a class="back" href="index.html"><span class="fa">بازگشت به صفحه اصلی</span><span class="en">Back to Home</span></a></div>
+<section id="clothing"><h2><span class="fa">۲. پوشش زنان سیستان و بلوچستان؛ تنوع در جزئیات</span><span class="en">2. Women's Dress in Sistan and Baluchestan: Diversity in Detail</span></h2><div class="art-grid"><div><div class="art-image image-placeholder" role="img">جایگاه تصویر لیبل استان؛ به‌زودی</div><p class="caption"><span class="fa">جایگاه لیبل معرفی پوشش و فرهنگ سیستان و بلوچستان؛ تصویر در نسخه بعدی افزوده می‌شود</span><span class="en">Exhibition label placeholder for Sistan and Baluchestan — image to be added later.</span></p></div><div><p><span class="fa">پوشش زنان در بخش‌های سیستان و بلوچستان یکسان نیست. در نواحی بلوچ، پیراهن و شلوار گشاد همراه با سوزن‌دوزی‌های ظریف و پرکار شناخته می‌شود؛ در سیستان نیز پوشش و آرایه‌ها ویژگی‌های محلی خود را دارند. بنابراین نباید پوشش بلوچ را نماینده همه زنان استان دانست.</span><span class="en">Women's clothing in Sistan and Baluchestan varies across local communities, geography and generations.</span></p><article class="tile"><h3><span class="fa">جامه و شلوار زنان بلوچ</span><span class="en">در بسیاری از مناطق بلوچستان، جامه‌ای بلند و آزاد با شلواری گشاد و دم‌پا جمع‌شده دیده می‌شود. جزئیات دوخت و شکل آستین و یقه می‌تواند با توجه به منطقه و سلیقه خانواده تفاوت داشته باشد.</span></h3><p><span class="fa">جامه و شلوار زنان بلوچ؛ در بسیاری از مناطق بلوچستان، جامه‌ای بلند و آزاد با شلواری گشاد و دم‌پا جمع‌شده دیده می‌شود. جزئیات دوخت و شکل آستین و یقه می‌تواند با توجه به منطقه و سلیقه خانواده تفاوت داشته باشد.</span><span class="en">جامه و شلوار زنان بلوچ؛ در بسیاری از مناطق بلوچستان، جامه‌ای بلند و آزاد با شلواری گشاد و دم‌پا جمع‌شده دیده می‌شود. جزئیات دوخت و شکل آستین و یقه می‌تواند با توجه به منطقه و سلیقه خانواده تفاوت داشته باشد.</span></p></article><article class="tile"><h3><span class="fa">سوزن‌دوزی بلوچ؛ هنرِ روایت در نخ</span><span class="en">سوزن‌دوزی از شاخص‌ترین هنرهای زنان بلوچ است. قطعات سوزن‌دوزی‌شده معمولاً روی پیش‌سینه، سرآستین و لبه شلوار قرار می‌گیرند. در منابع از نام‌هایی چون «بلوچی‌دوزی» و «سوچن‌دوزی» برای این هنر یاد شده است؛ شیوه‌ها و نقش‌ها در نواحی مختلف یکسان نیست.</span></h3><p><span class="fa">سوزن‌دوزی بلوچ؛ هنرِ روایت در نخ؛ سوزن‌دوزی از شاخص‌ترین هنرهای زنان بلوچ است. قطعات سوزن‌دوزی‌شده معمولاً روی پیش‌سینه، سرآستین و لبه شلوار قرار می‌گیرند. در منابع از نام‌هایی چون «بلوچی‌دوزی» و «سوچن‌دوزی» برای این هنر یاد شده است؛ شیوه‌ها و نقش‌ها در نواحی مختلف یکسان نیست.</span><span class="en">سوزن‌دوزی بلوچ؛ هنرِ روایت در نخ؛ سوزن‌دوزی از شاخص‌ترین هنرهای زنان بلوچ است. قطعات سوزن‌دوزی‌شده معمولاً روی پیش‌سینه، سرآستین و لبه شلوار قرار می‌گیرند. در منابع از نام‌هایی چون «بلوچی‌دوزی» و «سوچن‌دوزی» برای این هنر یاد شده است؛ شیوه‌ها و نقش‌ها در نواحی مختلف یکسان نیست.</span></p></article><article class="tile"><h3><span class="fa">سرپوش و زیورآلات</span><span class="en">سرپوش‌های سبک و بلند و زیورآلات نقره یا دیگر فلزات، در برخی پوشش‌های محلی دیده می‌شوند. شکل و میزان استفاده از آن‌ها تابع منطقه، نسل و موقعیت اجتماعی است و نباید یک نمونه را به همه جامعه تعمیم داد.</span></h3><p><span class="fa">سرپوش و زیورآلات؛ سرپوش‌های سبک و بلند و زیورآلات نقره یا دیگر فلزات، در برخی پوشش‌های محلی دیده می‌شوند. شکل و میزان استفاده از آن‌ها تابع منطقه، نسل و موقعیت اجتماعی است و نباید یک نمونه را به همه جامعه تعمیم داد.</span><span class="en">سرپوش و زیورآلات؛ سرپوش‌های سبک و بلند و زیورآلات نقره یا دیگر فلزات، در برخی پوشش‌های محلی دیده می‌شوند. شکل و میزان استفاده از آن‌ها تابع منطقه، نسل و موقعیت اجتماعی است و نباید یک نمونه را به همه جامعه تعمیم داد.</span></p></article><article class="tile"><h3><span class="fa">تنوع درون استان</span><span class="en">پوشاک سیستان، بلوچستان مرکزی، سراوان، خاش، ایرانشهر و نواحی ساحلی می‌تواند تفاوت‌های قابل توجهی داشته باشد. ثبت دقیق نام‌های محلی هر جزء، نیازمند گفت‌وگو با زنان و پژوهشگران همان منطقه است.</span></h3><p><span class="fa">تنوع درون استان؛ پوشاک سیستان، بلوچستان مرکزی، سراوان، خاش، ایرانشهر و نواحی ساحلی می‌تواند تفاوت‌های قابل توجهی داشته باشد. ثبت دقیق نام‌های محلی هر جزء، نیازمند گفت‌وگو با زنان و پژوهشگران همان منطقه است.</span><span class="en">تنوع درون استان؛ پوشاک سیستان، بلوچستان مرکزی، سراوان، خاش، ایرانشهر و نواحی ساحلی می‌تواند تفاوت‌های قابل توجهی داشته باشد. ثبت دقیق نام‌های محلی هر جزء، نیازمند گفت‌وگو با زنان و پژوهشگران همان منطقه است.</span></p></article></div></div><p class="section-note"><span class="fa">مطالب این بخش، بخشی از معرفی پوشش زنان استان سیستان و بلوچستان است؛ برای شناخت کامل‌تر، باید پوشش هر منطقه و روستا جداگانه و با بررسی منابع معتبر و روایت‌های محلی مطالعه شود.</span><span class="en">This section is one part of the introduction to women’s dress in Qazvin. A fuller understanding requires studying each area and village separately through reliable sources and local accounts.</span></p>
+</section>
+<section id="villages"><h2><span class="fa">۳. روستاها و زیست‌بوم سیستان و بلوچستان</span><span class="en">3. Villages and Landscapes of Sistan and Baluchestan</span></h2><p><span class="fa">از دشت سیستان و روستاهای پیرامون هامون تا آبادی‌های بلوچستان و سواحل مکران، شیوه زیست و معماری با اقلیم و منابع آب پیوند دارد.</span><span class="en">The settlements and landscapes of Sistan and Baluchestan reflect a range of local environments and ways of life.</span></p><div class="tiles"><article class="tile"><h3><span class="fa">حاشیه هامون و سیستان</span><span class="en">آبادی‌های سیستان با تاریخ کشاورزی، قنات‌ها و وابستگی دیرینه به رود هیرمند و تالاب هامون شناخته می‌شوند. وضعیت آب در دوره‌های مختلف بر معیشت و الگوی سکونت اثر گذاشته است.</span></h3><p><span class="fa">آبادی‌های سیستان با تاریخ کشاورزی، قنات‌ها و وابستگی دیرینه به رود هیرمند و تالاب هامون شناخته می‌شوند. وضعیت آب در دوره‌های مختلف بر معیشت و الگوی سکونت اثر گذاشته است.</span><span class="en">آبادی‌های سیستان با تاریخ کشاورزی، قنات‌ها و وابستگی دیرینه به رود هیرمند و تالاب هامون شناخته می‌شوند. وضعیت آب در دوره‌های مختلف بر معیشت و الگوی سکونت اثر گذاشته است.</span></p></article><article class="tile"><h3><span class="fa">نواحی سراوان و خاش</span><span class="en">در این نواحی، روستاها و سکونتگاه‌های پراکنده با فرهنگ بلوچ، صنایع دستی و شیوه‌های بومی سازگاری با اقلیم پیوند دارند.</span></h3><p><span class="fa">در این نواحی، روستاها و سکونتگاه‌های پراکنده با فرهنگ بلوچ، صنایع دستی و شیوه‌های بومی سازگاری با اقلیم پیوند دارند.</span><span class="en">در این نواحی، روستاها و سکونتگاه‌های پراکنده با فرهنگ بلوچ، صنایع دستی و شیوه‌های بومی سازگاری با اقلیم پیوند دارند.</span></p></article><article class="tile"><h3><span class="fa">سواحل مکران</span><span class="en">در امتداد دریای عمان، زندگی ساحلی، صیادی و دادوستد دریایی بخشی از هویت فرهنگی و اقتصادی آبادی‌هاست.</span></h3><p><span class="fa">در امتداد دریای عمان، زندگی ساحلی، صیادی و دادوستد دریایی بخشی از هویت فرهنگی و اقتصادی آبادی‌هاست.</span><span class="en">در امتداد دریای عمان، زندگی ساحلی، صیادی و دادوستد دریایی بخشی از هویت فرهنگی و اقتصادی آبادی‌هاست.</span></p></article></div></section>
+<section id="history"><h2><span class="fa">۴. تاریخ، معماری و طبیعت سیستان و بلوچستان</span><span class="en">4. History, Architecture and Nature of Sistan and Baluchestan</span></h2><article class="tile"><h3><span class="fa">شهر سوخته</span><span class="en">محوطه باستانی شهر سوخته از مهم‌ترین محوطه‌های عصر مفرغ در جنوب شرق ایران است و شواهد ارزشمندی از سازمان اجتماعی، صنعت و زندگی روزمره در خود دارد.</span></h3><p><span class="fa">محوطه باستانی شهر سوخته از مهم‌ترین محوطه‌های عصر مفرغ در جنوب شرق ایران است و شواهد ارزشمندی از سازمان اجتماعی، صنعت و زندگی روزمره در خود دارد.</span><span class="en">محوطه باستانی شهر سوخته از مهم‌ترین محوطه‌های عصر مفرغ در جنوب شرق ایران است و شواهد ارزشمندی از سازمان اجتماعی، صنعت و زندگی روزمره در خود دارد.</span></p></article><article class="tile"><h3><span class="fa">کوه خواجه و هامون</span><span class="en">کوه خواجه در پهنه هامون، مجموعه‌ای از آثار تاریخی و چشم‌اندازهای طبیعی را در کنار هم قرار می‌دهد. این منطقه با تاریخ و باورهای چنددوره‌ای سیستان پیوند دارد.</span></h3><p><span class="fa">کوه خواجه در پهنه هامون، مجموعه‌ای از آثار تاریخی و چشم‌اندازهای طبیعی را در کنار هم قرار می‌دهد. این منطقه با تاریخ و باورهای چنددوره‌ای سیستان پیوند دارد.</span><span class="en">کوه خواجه در پهنه هامون، مجموعه‌ای از آثار تاریخی و چشم‌اندازهای طبیعی را در کنار هم قرار می‌دهد. این منطقه با تاریخ و باورهای چنددوره‌ای سیستان پیوند دارد.</span></p></article><article class="tile"><h3><span class="fa">سواحل مکران و چابهار</span><span class="en">چابهار و کرانه‌های دریای عمان، از منظر طبیعت ساحلی، بندرگاه‌ها و ارتباطات دریایی اهمیت دارند؛ چشم‌اندازهایی چون سواحل صخره‌ای و گل‌فشان‌ها از ویژگی‌های طبیعی منطقه‌اند.</span></h3><p><span class="fa">چابهار و کرانه‌های دریای عمان، از منظر طبیعت ساحلی، بندرگاه‌ها و ارتباطات دریایی اهمیت دارند؛ چشم‌اندازهایی چون سواحل صخره‌ای و گل‌فشان‌ها از ویژگی‌های طبیعی منطقه‌اند.</span><span class="en">چابهار و کرانه‌های دریای عمان، از منظر طبیعت ساحلی، بندرگاه‌ها و ارتباطات دریایی اهمیت دارند؛ چشم‌اندازهایی چون سواحل صخره‌ای و گل‌فشان‌ها از ویژگی‌های طبیعی منطقه‌اند.</span></p></article></section>
+<section id="food"><h2><span class="fa">۵. طعم‌های محلی سیستان و بلوچستان</span><span class="en">5. Local Flavours of Sistan and Baluchestan</span></h2><p><span class="fa">خوراک‌های محلی استان با اقلیم، محصولات کشاورزی، دامداری و زندگی ساحلی پیوند دارند و میان سیستان و بلوچستان تفاوت‌هایی دیده می‌شود.</span><span class="en">Local food in Sistan and Baluchestan reflects the region's climate, produce, livelihoods and family traditions.</span></p><div class="tiles"><article class="tile"><h3><span class="fa">کشک زرد سیستانی</span><span class="en">Yellow Kashk of Sistan</span></h3><p><span class="fa">خوراکی محلی بر پایه فرآورده‌های غلات و لبنی که در روایت‌های غذایی سیستان جایگاه شناخته‌شده‌ای دارد.</span><span class="en">A local food based on grain and dairy products, associated with Sistan cuisine.</span></p></article><article class="tile"><h3><span class="fa">تنورچه</span><span class="en">Tannurcheh</span></h3><p><span class="fa">از خوراک‌های شناخته‌شده بلوچستان که با شیوه‌های سنتی پخت گوشت در تنور تهیه می‌شود.</span><span class="en">A well-known Balochi dish traditionally prepared by cooking meat in an oven.</span></p></article><article class="tile"><h3><span class="fa">خوراک‌های دریایی</span><span class="en">Seafood Dishes</span></h3><p><span class="fa">در نواحی ساحلی، ماهی و دیگر آبزیان بخشی از سفره مردم‌اند و شیوه پخت با ذائقه محلی تفاوت دارد.</span><span class="en">Fish and other seafood are part of coastal food traditions, with local variations in preparation.</span></p></article></div></section>
+<section id="products"><h2><span class="fa">۶. هنرها و محصولات بومی سیستان و بلوچستان</span><span class="en">6. Local Crafts and Products of Sistan and Baluchestan</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">سوزن‌دوزی بلوچ</span><span class="en">Balochi Embroidery</span></h3><p><span class="fa">هنری کاربردی و هویتی که در پوشاک، پارچه‌های تزئینی و محصولات دست‌دوز به کار می‌رود.</span><span class="en">A distinctive craft used on clothing, decorative textiles and handmade products.</span></p></article><article class="tile"><h3><span class="fa">حصیربافی و بافته‌های گیاهی</span><span class="en">Mat Weaving</span></h3><p><span class="fa">در برخی نواحی، الیاف گیاهی برای ساخت زیرانداز، سبد و ابزارهای روزمره به کار می‌رود.</span><span class="en">Plant fibres are used in some areas to make mats, baskets and everyday objects.</span></p></article><article class="tile"><h3><span class="fa">خرما و محصولات گرمسیری</span><span class="en">Dates and Tropical Produce</span></h3><p><span class="fa">در بخش‌هایی از جنوب استان، خرما و محصولات باغی گرمسیری از ظرفیت‌های کشاورزی‌اند.</span><span class="en">Dates and tropical fruits are important agricultural products in parts of the south.</span></p></article></div></section>
+<section id="sources">
+<h2><span class="fa">۷. منابع و مطالعه بیشتر</span><span class="en">7. Sources and Further Reading</span></h2>
+<p><span class="fa">برای تدوین این معرفی از منابع پژوهشی و فرهنگی درباره سیستان و بلوچستان استفاده شده است. نام‌گذاری‌های محلی و تفاوت‌های منطقه‌ای باید در پژوهش‌های بعدی و با گفت‌وگو با آگاهان هر منطقه تکمیل شوند.</span><span class="en">This introduction draws on research and cultural sources about Sistan and Baluchestan. Local terminology and regional differences should be further documented through field research and consultation with local knowledge holders.</span></p>
+<ul class="source-list"><li><a href="https://www.iranicaonline.org/articles/clothing-xviii/" rel="noopener" target="_blank">دانشنامه ایرانیکا؛ پوشاک بلوچ در ایران</a></li><li><a href="https://visitiran.ir/en/handicraft/embroidery-sistan-and-baluchestan" rel="noopener" target="_blank">Visit Iran؛ سوزن‌دوزی سیستان و بلوچستان</a></li><li><a href="https://stg.thezay.org/product/zi2020-500734-asia-embroidered-tunic-dress-sistan-and-baluchestan/" rel="noopener" target="_blank">The Zay Initiative؛ جامه سوزن‌دوزی‌شده سیستان و بلوچستان</a></li></ul>
+<p class="small"><span class="fa">این منابع نقطه شروع پژوهش‌اند؛ ذکر نام یک وب‌سایت به معنی تأیید تک‌تک جزئیات این صفحه از سوی آن وب‌سایت نیست. برای نسبت‌دادن یک نوع پوشش به روستایی مشخص، منبع تخصصی یا تأیید محلی جداگانه لازم است.</span><span class="en">These resources are starting points for research; listing a website does not mean it verifies every detail on this page. Assigning a specific clothing style to a particular village requires a specialized source or local confirmation.</span></p>
+<p class="section-note"><span class="fa">این فهرست، بخشی از منابع پیشنهادی برای مطالعه استان سیستان و بلوچستان است؛ بررسی دقیق هر موضوع به منابع تخصصی و محلی بیشتری نیاز دارد.</span><span class="en">This list is only a selection of suggested resources for studying Qazvin. Each topic may require further specialized and local sources.</span></p>
+</section>
+<section class="closing-note" id="continuing-research">
+<h2><span class="fa">ادامه روایت این سرزمین</span><span class="en">The Story Continues</span></h2>
+<p><span class="fa">مطالب این صفحه بخشی از روایت فرهنگی و تصویری استان سیستان و بلوچستان است و همه تنوع تاریخی، قومی و محلی آن را در بر نمی‌گیرد. برای شناخت دقیق‌تر پوشاک و شیوه‌های زندگی هر ناحیه، پژوهش میدانی، بررسی منابع معتبر و گفت‌وگو با زنان و آگاهان محلی ضروری است. نام‌ها و جزئیات پوشاک نیز ممکن است از شهری به شهر و از روستایی به روستای دیگر تفاوت داشته باشد.</span><span class="en">This page presents only selected aspects of Sistan and Baluchestan's cultural story. A fuller account requires field research, reliable references and conversations with local women and knowledge holders. Clothing names and details may vary from one community to another.</span></p>
+</section>
+<div class="map-return"><a href="index.html"><span aria-hidden="true">⌖</span><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a></div>
 </main>
 <footer>
 <div><span class="fa">هنرمند و خالق آثار: مریم ساعی</span><span class="en">Artist and creator: Maryam Saei</span></div>
 <div><span class="fa">طراحی وب‌سایت و پژوهش فرهنگی: مرجان ساعی</span><span class="en">Website design and cultural research: Marjan Saei</span></div>
+<div class="footer-contact"><a href="tel:09109572003"><span class="fa">تماس: ۰۹۱۰۹۵۷۲۰۰۳</span><span class="en">Phone: 09109572003</span></a><span><span class="fa">اینستاگرام: به‌زودی</span><span class="en">Instagram: Coming soon</span></span></div>
+<div aria-label="فضای رزرو شده برای مشخصات مجوز" class="license-reserve"></div>
+<div class="copyright-note"><span class="fa">تمامی حقوق مادی و معنوی آثار هنری، تصاویر و محتوای اختصاصی نمایشگاه «ایران، هزار رنگ» محفوظ است. هرگونه کپی‌برداری، بازنشر، انتشار، اقتباس یا استفاده بدون اجازه کتبی صاحبان حقوق اثر ممنوع است.</span><span class="en">All material and intellectual rights to the original artworks, images, and exhibition content of “Iran, A Thousand Colors” are reserved. Copying, republication, distribution, adaptation, or use without written permission from the rights holders is prohibited.</span></div>
 <div style="margin-top:8px">© Iran, a Thousand Colors</div>
 </footer>
+<dialog class="image-viewer" id="imageViewer"><button aria-label="Close" id="closeViewer" type="button">×</button><img alt="نمایش بزرگ تصویر" id="viewerImage"/></dialog>
 <script>
 const langSwitch = document.getElementById("langSwitch");
 langSwitch.addEventListener("click", () => {
@@ -410,6 +234,21 @@ langSwitch.addEventListener("click", () => {
   document.documentElement.dir = english ? "ltr" : "rtl";
   langSwitch.textContent = english ? "FA | EN" : "FA | EN";
 });
+
+// بزرگ‌نمایی تصویر پوستر و لیبل با کلیک؛ فایل اصلی دست‌نخورده می‌ماند.
+const imageViewer = document.getElementById("imageViewer");
+const viewerImage = document.getElementById("viewerImage");
+document.querySelectorAll(".zoomable").forEach((img) => {
+  img.addEventListener("click", () => {
+    viewerImage.src = img.currentSrc || img.src;
+    viewerImage.alt = img.alt;
+    imageViewer.showModal();
+  });
+});
+document.getElementById("closeViewer").addEventListener("click", () => imageViewer.close());
+imageViewer.addEventListener("click", (event) => { if (event.target === imageViewer) imageViewer.close(); });
+
+// شمارنده مشترک بازدید پس از اتصال سرویس شمارش سایت فعال می‌شود؛ عدد ساختگی نمایش داده نمی‌شود.
 
 const homeDropdown = document.getElementById("homeDropdown");
 const homeButton = homeDropdown.querySelector(".dropbtn");
@@ -431,7 +270,7 @@ if (window.matchMedia("(max-width:850px)").matches) {
   const menuButton = document.createElement("button");
   menuButton.type = "button";
   menuButton.className = "mobile-menu-button";
-  menuButton.setAttribute("aria-label", "Open menu");
+  menuButton.setAttribute("aria-label", "باز و بسته کردن منو");
   menuButton.innerHTML = "☰";
   menuButton.style.cssText = "order:2;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:9px;width:40px;height:38px;font-size:20px";
   document.querySelector(".header-main").insertBefore(menuButton, menu);
