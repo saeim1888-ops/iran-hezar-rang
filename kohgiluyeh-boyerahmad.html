@@ -1,30 +1,94 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="کهگیلویه و بویراحمد؛ روایت تصویری پوشش زنان، فرهنگ عشایری، روستاها، تاریخ، طبیعت و خوراکی‌های محلی در نمایشگاه ایران، هزار رنگ.">
-<title>کهگیلویه و بویراحمد | ایران، هزار رنگ</title>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="کهگیلویه‌وبویراحمد؛ روایت تصویری پوشش زنان، فرهنگ بومی، روستاها، تاریخ، طبیعت و خوراکی‌های محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
+<title>کهگیلویه‌وبویراحمد | ایران، هزار رنگ</title>
+
 <style>
 :root{--cream:#f8f1e3;--paper:#fffaf0;--olive:#596447;--dark:#292b25;--gold:#b08b48;--rust:#b94e27;--teal:#245b60;--line:#dfd2b9}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{overflow-x:hidden}
 body{margin:0;background:var(--cream);color:var(--dark);font-family:Tahoma,Arial,sans-serif;line-height:1.95}
 a{color:inherit;text-decoration:none}
-.site-header{position:sticky;top:0;z-index:20;background:rgba(255,250,240,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 4px 18px #49351a12}
-.topline{height:5px;background:linear-gradient(90deg,var(--teal),var(--gold),var(--rust))}
-.header-main{max-width:1200px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{display:flex;align-items:center;gap:11px;font-weight:bold;color:var(--teal);font-size:19px;white-space:nowrap}
-.brand-mark{width:38px;height:38px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--rust);font-size:20px}
-.main-menu{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap}
-.main-menu>a,.dropbtn{font:inherit;font-size:13px;color:var(--dark);background:none;border:0;padding:8px 3px;cursor:pointer}
-.main-menu>a:hover,.dropbtn:hover{color:var(--rust)}
-.dropdown{position:relative}.dropdown-content{display:none;position:absolute;top:100%;right:0;min-width:210px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:8px;box-shadow:0 12px 30px #30251520}
-.dropdown.open .dropdown-content{display:block}.dropdown-content a{display:block;padding:8px 12px;border-radius:8px;font-size:13px}.dropdown-content a:hover{background:#efe4d0;color:var(--rust)}
-.lang-switch{border:1px solid var(--gold);border-radius:22px;background:transparent;color:var(--teal);padding:7px 13px;font-weight:bold;cursor:pointer;white-space:nowrap}
-.province-nav{background:#245b60;color:#fff;padding:9px 16px}
-.province-nav-inner{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap}
-.province-nav a,.province-nav span{font-size:12px;padding:5px 10px;border:1px solid #ffffff45;border-radius:20px}
-.province-nav a:hover{background:#ffffff20}
+
+.site-header{
+  position:relative;top:0;z-index:1000;width:100%;
+  background:#f4ead8;border-bottom:1px solid #dfd2b9;
+  box-shadow:0 4px 16px rgba(57,46,36,.08);
+}
+.topline{display:none}
+.header-main{
+  max-width:1320px;min-height:72px;margin:auto;padding:10px 28px;
+  display:flex;align-items:center;justify-content:space-between;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:#153f3b;font-size:17px;white-space:nowrap;order:3}
+.brand-mark{
+  width:40px;height:40px;border:2px solid #c79a4a;border-radius:50%;
+  display:grid;place-items:center;color:#fff4df;background:#963c25;font-size:19px;
+}
+.main-menu{display:flex;align-items:center;justify-content:center;gap:clamp(14px,2vw,27px);flex:1;order:2}
+.main-menu>a,.dropbtn{
+  font:inherit;font-size:13px;font-weight:700;color:#153f3b;background:none;
+  border:0;padding:9px 2px;cursor:pointer;white-space:nowrap;
+}
+.main-menu>a:hover,.dropbtn:hover{color:#963c25}
+.dropdown{position:relative}
+.dropdown-content{
+  display:none;position:absolute;top:100%;right:0;min-width:220px;
+  background:#fff8eb;border:1px solid #c79a4a;border-radius:11px;padding:8px;
+  box-shadow:0 10px 25px rgba(57,46,36,.17)
+}
+.dropdown.open .dropdown-content{display:block}
+.dropdown-content a{display:block;padding:10px 12px;border-radius:7px;font-size:13px;color:#153f3b}
+.dropdown-content a:hover{background:#f0dfc1;color:#963c25}
+.lang-switch{
+  order:1;border:1px solid #b7aa8e;border-radius:0;background:#fff8eb;
+  color:#153f3b;padding:10px 16px;font-weight:700;cursor:pointer;white-space:nowrap;
+  min-width:72px
+}
+.province-nav{background:#153f3b;color:#fff4df;padding:8px 16px}
+.map-shortcut{display:inline-flex;align-items:center;gap:7px;background:#b08b48;color:#fffaf0!important;padding:7px 14px!important;border-radius:20px;font-weight:700}
+.header-tools{display:flex;align-items:center;gap:10px;order:1}
+.visit-counter{display:inline-flex;align-items:center;gap:6px;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:30px;padding:7px 11px;font-size:11px;white-space:nowrap}
+.visit-counter strong{font-size:13px}
+.mobile-menu-button{display:none}
+.art-grid{grid-template-columns:minmax(0, .72fr) minmax(0,1.28fr);gap:26px}
+.art-grid>div:first-child{text-align:center}
+.art-grid img,.art-image{width:100%;max-width:330px;max-height:430px;object-fit:contain;margin-inline:auto;cursor:zoom-in}
+#art .art-image{max-width:330px;max-height:290px}
+#clothing .art-image{max-width:250px;max-height:340px}
+#art .art-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.closing-note{background:linear-gradient(135deg,#f7efdf,#fffaf0);border:1px solid #d8c6a5;border-right:4px solid #b08b48}
+.closing-note p{font-size:14px;line-height:2.2}
+.section-note{margin:18px 0 0;padding:10px 13px;border-right:3px solid #b08b48;background:#f7efdf;border-radius:8px;color:#756b58;font-size:11px;line-height:2.1}
+body.english .section-note{border-right:0;border-left:3px solid #b08b48}
+.map-return{display:flex;justify-content:center;margin:12px auto 28px}
+.map-return a{display:inline-flex;align-items:center;gap:9px;background:#153f3b;color:#fff4df;padding:12px 24px;border-radius:28px;font-weight:700;box-shadow:0 5px 15px #153f3b22}
+.footer-contact{margin:14px auto 8px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.footer-contact a{color:#245b60;text-decoration:underline;text-underline-offset:3px}
+.license-reserve{width:min(340px,90%);height:48px;margin:15px auto 8px;border:1px dashed #b9a783;border-radius:8px;background:#f2e9d8}
+.copyright-note{max-width:900px;margin:12px auto;padding:12px 16px;border-top:1px solid #d1c2a6;font-size:11px;line-height:2.1}
+.image-viewer{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);max-height:92vh}
+.image-viewer::backdrop{background:#17130fe8}
+.image-viewer img{display:block;max-width:90vw;max-height:88vh;object-fit:contain;border-radius:8px}
+.image-viewer button{position:absolute;top:8px;left:8px;border:0;border-radius:50%;width:38px;height:38px;background:#fff;color:#222;font-size:23px;cursor:pointer}
+.province-nav-inner{
+  max-width:1200px;margin:auto;display:flex;align-items:center;
+  justify-content:center;gap:20px;flex-wrap:wrap
+}
+.province-nav a,.province-nav span{
+  font-size:12px;padding:3px 4px;border:0;border-radius:0;color:#f4d79d
+}
+.province-nav span{font-weight:800;color:#fff4df}
+.province-nav a:hover{color:#fff;text-decoration:underline}
+html[dir="ltr"] .header-main{direction:ltr}
+html[dir="ltr"] .dropdown-content{right:auto;left:0}
+html[dir="ltr"] .province-nav-inner{direction:ltr}
+
 .hero{max-width:1100px;margin:34px auto 24px;padding:44px 28px;text-align:center;background:linear-gradient(135deg,#fffaf0,#f0e3cb);border:1px solid var(--line);border-radius:22px;box-shadow:0 12px 35px #5c452015;position:relative;overflow:hidden}
 .hero:before,.hero:after{content:"";position:absolute;width:170px;height:170px;border:1px solid #b08b4833;border-radius:50%}
 .hero:before{top:-105px;right:-65px}.hero:after{bottom:-120px;left:-60px}
@@ -40,7 +104,7 @@ section{background:var(--paper);border:1px solid var(--line);border-radius:18px;
 h2{font-size:21px;color:var(--rust);margin:0 0 14px;padding-bottom:9px;border-bottom:1px solid var(--line)}
 h3{font-size:16px;color:var(--teal);margin:12px 0 5px}
 p{margin:8px 0}.art-grid,.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
-.art-grid img,.art-image{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);background:#eee2cf;min-height:180px}
+.art-grid img,.art-image{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);background:#eee2cf}
 .caption{font-size:12px;color:#756b58;text-align:center;margin-top:7px}
 .tile{background:#f7efdf;border:1px solid var(--line);border-radius:13px;padding:15px}
 .quote{border-right:3px solid var(--gold);padding:9px 14px;color:var(--olive);background:#f7efdf;border-radius:8px;margin-top:15px}
@@ -51,164 +115,217 @@ footer{text-align:center;padding:25px 16px;background:#e9dec9;color:#5d584b;font
 .en{display:none}body.english{direction:ltr}body.english .en{display:initial}body.english .fa{display:none}
 body.english .quote{border-right:0;border-left:3px solid var(--gold)}body.english ul{padding-right:0;padding-left:22px}
 body.english .dropdown-content{right:auto;left:0}
-@media(max-width:780px){.header-main{flex-wrap:wrap;justify-content:center}.main-menu{order:3;width:100%;gap:9px}.main-menu>a,.dropbtn{font-size:12px}.brand{font-size:17px}.hero{margin:18px 12px;padding:30px 17px}.page-nav{padding:8px 12px}main{padding:0 12px 28px}section{padding:19px}.art-grid,.tiles{grid-template-columns:1fr}}
-</style>
-</head>
+@media(max-width:850px){
+ .mobile-menu-button{display:block;flex:0 0 auto}
+ .header-main{min-height:66px;padding:9px 14px;flex-wrap:wrap;gap:10px}
+ .brand{font-size:14px;order:2}
+ .brand-mark{width:35px;height:35px;font-size:17px}
+ .header-tools{order:1;margin-inline-start:auto;gap:6px}
+ .visit-counter{font-size:10px;padding:6px 8px}
+ .lang-switch{order:2;margin-inline-start:0;padding:8px 10px;min-width:65px}
+ .main-menu{display:none;order:4;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
+ .main-menu.mobile-open{display:flex}
+ .main-menu>a,.dropbtn{display:block;width:100%;padding:11px 12px;text-align:right;white-space:normal}
+ html[dir="ltr"] .main-menu>a,html[dir="ltr"] .dropbtn{text-align:left}
+ .dropdown-content{position:static;min-width:0;margin:0 10px 7px;box-shadow:none;background:#f0dfc1}
+ .dropdown.open .dropdown-content{display:block}
+ .hero{margin:18px 12px;padding:26px 17px}
+ .page-nav{padding:8px 12px}
+ main{padding:0 12px 28px}
+ section{padding:19px}
+ .art-grid,.tiles{grid-template-columns:1fr}
+ .art-grid img,.art-image{max-width:min(78vw,300px);max-height:360px}
+ #art .art-image{max-height:250px}
+ #clothing .art-image{max-height:300px}
+ .province-nav-inner{gap:8px;font-size:11px}
+ .province-nav a,.province-nav span{font-size:11px}
+ .map-return a{width:100%;justify-content:center}
+ .footer-contact{gap:8px 16px}
+}
+@media(min-width:851px){
+ .main-menu{display:flex!important}
+}
+</style></head>
 <body>
 <div class="site-header">
- <div class="topline"></div>
- <div class="header-main">
-  <a class="brand" href="index.html"><span class="brand-mark">✺</span><span class="fa">ایران، هزار رنگ</span><span class="en">Iran, a Thousand Colors</span></a>
-  <nav class="main-menu" aria-label="منوی اصلی">
-   <div class="dropdown" id="homeDropdown">
-    <button class="dropbtn" type="button" aria-expanded="false"><span class="fa">صفحه اصلی ▾</span><span class="en">Home ▾</span></button>
-    <div class="dropdown-content">
-     <a href="regions.html"><span class="fa">معرفی مناطق</span><span class="en">Explore regions</span></a>
-     <a href="gallery-3d.html"><span class="fa">گالری سه‌بعدی</span><span class="en">3D Gallery</span></a>
-     <a href="gallery.html"><span class="fa">گالری آنلاین</span><span class="en">Online Gallery</span></a>
-     <a href="in-person-gallery.html"><span class="fa">تصاویر نمایشگاه حضوری</span><span class="en">In-person exhibition photos</span></a>
-    </div>
-   </div>
-   <a href="about.html"><span class="fa">درباره نمایشگاه</span><span class="en">About</span></a>
-   <a href="team.html"><span class="fa">عوامل پروژه</span><span class="en">Project team</span></a>
-   <a href="contact.html"><span class="fa">تماس با ما</span><span class="en">Contact</span></a>
-  </nav>
-  <button class="lang-switch" id="langSwitch" type="button">EN</button>
- </div>
- <div class="province-nav"><div class="province-nav-inner">
-  <a href="index.html"><span class="fa">صفحه اول</span><span class="en">Home</span></a>
-  <a href="regions.html"><span class="fa">صفحه مناطق</span><span class="en">Regions</span></a>
-  <a href="gallery-3d.html"><span class="fa">گالری سه‌بعدی</span><span class="en">3D Gallery</span></a>
-  <a href="gallery.html"><span class="fa">گالری تصویری</span><span class="en">Image gallery</span></a>
-  <span><span class="fa">۱۲ از ۲۹ | کهگیلویه و بویراحمد</span><span class="en">12 of 29 | Kohgiluyeh and Boyer-Ahmad</span></span>
-  <a href="khuzestan.html"><span class="fa">← استان قبلی: خوزستان</span><span class="en">Previous: Khuzestan →</span></a>
-  <a href="bushehr.html"><span class="fa">استان بعدی: بوشهر →</span><span class="en">Next: Bushehr →</span></a>
- </div></div>
+<div class="header-main">
+<a class="brand" href="index.html">
+<span class="brand-mark">ه</span>
+<span class="fa">ایران، هزار رنگ</span><span class="en">Iran, a Thousand Colors</span>
+</a>
+<nav aria-label="منوی اصلی" class="main-menu">
+<div class="dropdown" id="homeDropdown">
+<button aria-expanded="false" class="dropbtn" type="button">
+<span class="fa">صفحه اصلی</span><span class="en">Home</span>
+</button>
+<div class="dropdown-content">
+<a href="regions.html"><span class="fa">صفحه مناطق | استان‌ها</span><span class="en">Regions | Provinces</span></a>
+<a href="gallery-3d.html"><span class="fa">گالری سه‌بعدی</span><span class="en">3D Gallery</span></a>
+<a href="hezar-rang-cinematic-entry-final.html"><span class="fa">گالری حضوری</span><span class="en">Physical Exhibition</span></a>
 </div>
-
-<header class="hero">
- <div class="eyebrow"><span class="fa">گالری حضوری و آنلاین | ایران، هزار رنگ</span><span class="en">In-person and online exhibition | Iran, a Thousand Colors</span></div>
- <h1><span class="fa">کهگیلویه و بویراحمد؛ شکوه زاگرس و فرهنگ عشایری</span><span class="en">Kohgiluyeh and Boyer-Ahmad: Zagros Grandeur and Nomadic Culture</span></h1>
- <div class="slogan"><span class="fa">شکوه زاگرس، رنگِ زندگی عشایری</span><span class="en">The Grandeur of the Zagros, the Colors of Nomadic Life</span></div>
- <p><span class="fa">کهگیلویه و بویراحمد، سرزمینی کوهستانی در جنوب‌غرب ایران است؛ جایی که جنگل‌های بلوط، رودها، چشمه‌ها و دشت‌های مرتفع در کنار فرهنگ لُری و سنت‌های کوچ‌نشینی، هویتی زنده و چندلایه پدید آورده‌اند.</span><span class="en">Kohgiluyeh and Boyer-Ahmad is a mountainous region in southwestern Iran, where oak forests, rivers, springs, and highland plains meet Lori culture and nomadic traditions to shape a vivid, layered identity.</span></p>
-</header>
-
-<nav class="page-nav">
- <a href="#art"><span class="fa">اثر هنری</span><span class="en">Artwork</span></a>
- <a href="#clothing"><span class="fa">پوشش زنان</span><span class="en">Women's clothing</span></a>
- <a href="#villages"><span class="fa">روستاها</span><span class="en">Villages</span></a>
- <a href="#history"><span class="fa">تاریخ و طبیعت</span><span class="en">History & nature</span></a>
- <a href="#food"><span class="fa">خوراکی‌ها</span><span class="en">Local food</span></a>
- <a href="#products"><span class="fa">محصولات بومی</span><span class="en">Local products</span></a>
- <a href="#sources"><span class="fa">منابع</span><span class="en">Sources</span></a>
+</div>
+<a href="regions.html#about"><span class="fa">درباره نمایشگاه</span><span class="en">About the Exhibition</span></a>
+<a href="regions.html#team"><span class="fa">عوامل پروژه</span><span class="en">Project Team</span></a>
+<a href="regions.html#contact"><span class="fa">تماس با ما</span><span class="en">Contact Us</span></a>
 </nav>
-
+<div class="header-tools"><span aria-label="شمارنده بازدیدکنندگان" class="visit-counter"><span class="fa">بازدید</span><span class="en">Visits</span><strong id="visitCount">—</strong></span><button class="lang-switch" id="langSwitch" type="button">FA | EN</button></div>
+</div>
+<div class="province-nav"><div class="province-nav-inner"><a href="bushehr.html"><span class="fa">← استان قبلی</span><span class="en">← Previous Province</span></a><span><span class="fa">۱۶ | کهگیلویه‌وبویراحمد</span><span class="en">16 | Kohgiluyeh and Boyer-Ahmad</span></span><a href="chaharmahal.html"><span class="fa">استان بعدی →</span><span class="en">Next Province →</span></a><a class="map-shortcut" href="index.html"><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a></div></div>
+</div>
+<header class="hero">
+<div class="eyebrow"><span class="fa">گالری حضوری و آنلاین | ایران، هزار رنگ</span><span class="en">In-person and online exhibition | Iran, a Thousand Colors</span></div>
+<h1><span class="fa">کهگیلویه و بویراحمد؛ شکوه زاگرس و فرهنگ عشایری</span><span class="en">Kohgiluyeh and Boyer-Ahmad: Zagros Grandeur and Nomadic Culture</span></h1>
+<div class="slogan"><span class="fa">شکوه زاگرس، رنگِ زندگی عشایری</span><span class="en">The Grandeur of the Zagros, the Colors of Nomadic Life</span></div>
+<p><span class="fa">کهگیلویه و بویراحمد، سرزمینی کوهستانی در جنوب‌غرب ایران است؛ جایی که جنگل‌های بلوط، رودها، چشمه‌ها و دشت‌های مرتفع در کنار فرهنگ لُری و سنت‌های کوچ‌نشینی، هویتی زنده و چندلایه پدید آورده‌اند.</span><span class="en">Kohgiluyeh and Boyer-Ahmad is a mountainous region in southwestern Iran, where oak forests, rivers, springs, and highland plains meet Lori culture and nomadic traditions to shape a vivid, layered identity.</span></p>
+</header>
+<nav class="page-nav">
+<a href="#art"><span class="fa">اثر هنری</span><span class="en">Artwork</span></a>
+<a href="#clothing"><span class="fa">پوشش زنان</span><span class="en">Women's clothing</span></a>
+<a href="#villages"><span class="fa">روستاها</span><span class="en">Villages</span></a>
+<a href="#history"><span class="fa">تاریخ و طبیعت</span><span class="en">History &amp; nature</span></a>
+<a href="#food"><span class="fa">خوراکی‌ها</span><span class="en">Local food</span></a>
+<a href="#products"><span class="fa">محصولات بومی</span><span class="en">Local products</span></a>
+<a href="#sources"><span class="fa">منابع</span><span class="en">Sources</span></a>
+</nav>
 <main>
 <section id="art">
- <h2><span class="fa">اثر هنری کهگیلویه و بویراحمد</span><span class="en">Kohgiluyeh and Boyer-Ahmad Artwork</span></h2>
- <div class="art-grid">
-  <div><div class="art-image" role="img" aria-label="جایگاه اثر هنری کهگیلویه و بویراحمد"></div><div class="caption"><span class="fa">جایگاه پوستر استان؛ پس از آماده‌شدن تصویر، فایل اثر در این بخش قرار می‌گیرد.</span><span class="en">Province artwork placeholder; add the poster file here when ready.</span></div></div>
-  <div><p><span class="fa">اثر این استان بخشی از مجموعه «ایران، هزار رنگ» است؛ مجموعه‌ای که پوشش زنان مناطق گوناگون ایران را در پیوند با جغرافیا، آیین‌ها و حافظه فرهنگی هر منطقه روایت می‌کند. در این صفحه، رنگ‌های پوشاک لُری و بویراحمدی در کنار چشم‌اندازهای زاگرس و زندگی کوچ‌نشینی معرفی می‌شوند.</span><span class="en">This artwork is part of “Iran, a Thousand Colors,” a collection portraying women's regional clothing in connection with geography, traditions, and cultural memory. Here, the colors of Lori and Boyer-Ahmadi dress are presented alongside Zagros landscapes and nomadic life.</span></p><div class="quote"><span class="fa">«در آغوش زاگرس، هر رنگ نشانی از ریشه، کوچ و زندگی است.»</span><span class="en">“In the embrace of the Zagros, every color speaks of roots, migration, and life.”</span></div></div>
- </div>
-</section>
-
+<h2><span class="fa">اثر هنری کهگیلویه و بویراحمد</span><span class="en">Kohgiluyeh and Boyer-Ahmad Artwork</span></h2>
+<div class="art-grid">
+<div><div aria-label="جایگاه اثر هنری کهگیلویه و بویراحمد" class="art-image" role="img"></div><div class="caption"><span class="fa">جایگاه پوستر استان؛ پس از آماده‌شدن تصویر، فایل اثر در این بخش قرار می‌گیرد.</span><span class="en">Province artwork placeholder; add the poster file here when ready.</span></div></div>
+<div><p><span class="fa">اثر این استان بخشی از مجموعه «ایران، هزار رنگ» است؛ مجموعه‌ای که پوشش زنان مناطق گوناگون ایران را در پیوند با جغرافیا، آیین‌ها و حافظه فرهنگی هر منطقه روایت می‌کند. در این صفحه، رنگ‌های پوشاک لُری و بویراحمدی در کنار چشم‌اندازهای زاگرس و زندگی کوچ‌نشینی معرفی می‌شوند.</span><span class="en">This artwork is part of “Iran, a Thousand Colors,” a collection portraying women's regional clothing in connection with geography, traditions, and cultural memory. Here, the colors of Lori and Boyer-Ahmadi dress are presented alongside Zagros landscapes and nomadic life.</span></p><div class="quote"><span class="fa">«در آغوش زاگرس، هر رنگ نشانی از ریشه، کوچ و زندگی است.»</span><span class="en">“In the embrace of the Zagros, every color speaks of roots, migration, and life.”</span></div></div>
+</div>
+<p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از جلوه‌های فرهنگی و زندگی بومی کهگیلویه‌وبویراحمد را معرفی می‌کند؛ برای شناخت دقیق‌تر، پژوهش منطقه‌ای و روایت مردم همان ناحیه ضروری است.</span><span class="en">This section presents only part of the cultural life of Kohgiluyeh and Boyer-Ahmad; deeper understanding requires local research and accounts from the communities themselves.</span></p></section>
 <section id="clothing">
- <h2><span class="fa">پوشش زنان کهگیلویه و بویراحمد</span><span class="en">Women's Clothing in Kohgiluyeh and Boyer-Ahmad</span></h2>
- <div class="art-grid">
-  <div><div class="art-image" role="img" aria-label="جایگاه لیبل پوشش زنان کهگیلویه و بویراحمد"></div><div class="caption"><span class="fa">جایگاه لیبل معرفی پوشش؛ تصویر لیبل پس از آماده‌شدن اضافه می‌شود.</span><span class="en">Clothing label placeholder; add the label image when ready.</span></div></div>
-  <div>
-   <h3><span class="fa">جامه لُری و بویراحمدی</span><span class="en">Lori and Boyer-Ahmadi Dress</span></h3>
-   <p><span class="fa">پوشاک سنتی زنان در میان گروه‌های لُری‌زبان جنوب زاگرس، از جمله بویراحمدی‌ها، معمولاً از پیراهن بلند و چاک‌دار، دامن پرچین و بلند، پوشش سر و سربند تشکیل می‌شود. رنگ‌های شاد و پارچه‌های متنوع در این پوشش جلوه‌ای چشمگیر دارند؛ با این حال، شکل و جزئیات لباس در طایفه‌ها، نواحی و خانواده‌های مختلف یکسان نیست.</span><span class="en">Traditional women's clothing among Lori-speaking communities of the southern Zagros, including the Boyer-Ahmadi, commonly includes a long side-slit dress, a full-length gathered skirt, and head coverings. Bright colors and varied fabrics are distinctive, though details differ among tribes, localities, and families.</span></p>
-   <h3><span class="fa">لچک و مینا</span><span class="en">Lachak and Mina</span></h3>
-   <p><span class="fa">لچک، پوشش یا کلاهک پارچه‌ای سر است که در برخی نمونه‌ها با سکه، مهره یا آرایه‌های ظریف تزئین می‌شود. مینا، روسری بلند و سبکی است که بر روی سر قرار می‌گیرد و در شیوه‌های سنتی می‌تواند در قاب‌گرفتن چهره نقش داشته باشد. جنس، رنگ و شیوه بستن این اجزا در مناطق مختلف تفاوت دارد.</span><span class="en">The lachak is a fabric headpiece, sometimes decorated with coins, beads, or delicate ornaments. The mina is a long, light scarf worn over the head and, in traditional styles, may frame the face. Materials, colors, and ways of wearing these pieces vary by area.</span></p>
-   <h3><span class="fa">دامن‌های پرچین و پیراهن بلند</span><span class="en">Full Skirts and Long Dresses</span></h3>
-   <p><span class="fa">دامن‌های چندلایه و پرچین از شاخصه‌های بصری پوشاک زنان این ناحیه‌اند. ترکیب دامن با پیراهن بلند و رنگارنگ، در حرکت و مناسبت‌های جمعی جلوه‌ای خاص پیدا می‌کند.</span><span class="en">Layered, gathered skirts are a recognizable visual feature of women's clothing in the region. Paired with long, colorful dresses, they create a distinctive appearance in movement and at community celebrations.</span></p>
-   <div class="quote"><span class="fa">برای بازنمایی دقیق پوشش، باید تفاوت‌های محلی و روایت زنان هر جامعه در نظر گرفته شود.</span><span class="en">Accurate representation should respect local variation and the accounts of women from each community.</span></div>
-  </div>
- </div>
-</section>
-
+<h2><span class="fa">پوشش زنان کهگیلویه و بویراحمد</span><span class="en">Women's Clothing in Kohgiluyeh and Boyer-Ahmad</span></h2>
+<div class="art-grid">
+<div><div aria-label="جایگاه لیبل پوشش زنان کهگیلویه و بویراحمد" class="art-image" role="img"></div><div class="caption"><span class="fa">جایگاه لیبل معرفی پوشش؛ تصویر لیبل پس از آماده‌شدن اضافه می‌شود.</span><span class="en">Clothing label placeholder; add the label image when ready.</span></div></div>
+<div>
+<h3><span class="fa">جامه لُری و بویراحمدی</span><span class="en">Lori and Boyer-Ahmadi Dress</span></h3>
+<p><span class="fa">پوشاک سنتی زنان در میان گروه‌های لُری‌زبان جنوب زاگرس، از جمله بویراحمدی‌ها، معمولاً از پیراهن بلند و چاک‌دار، دامن پرچین و بلند، پوشش سر و سربند تشکیل می‌شود. رنگ‌های شاد و پارچه‌های متنوع در این پوشش جلوه‌ای چشمگیر دارند؛ با این حال، شکل و جزئیات لباس در طایفه‌ها، نواحی و خانواده‌های مختلف یکسان نیست.</span><span class="en">Traditional women's clothing among Lori-speaking communities of the southern Zagros, including the Boyer-Ahmadi, commonly includes a long side-slit dress, a full-length gathered skirt, and head coverings. Bright colors and varied fabrics are distinctive, though details differ among tribes, localities, and families.</span></p>
+<h3><span class="fa">لچک و مینا</span><span class="en">Lachak and Mina</span></h3>
+<p><span class="fa">لچک، پوشش یا کلاهک پارچه‌ای سر است که در برخی نمونه‌ها با سکه، مهره یا آرایه‌های ظریف تزئین می‌شود. مینا، روسری بلند و سبکی است که بر روی سر قرار می‌گیرد و در شیوه‌های سنتی می‌تواند در قاب‌گرفتن چهره نقش داشته باشد. جنس، رنگ و شیوه بستن این اجزا در مناطق مختلف تفاوت دارد.</span><span class="en">The lachak is a fabric headpiece, sometimes decorated with coins, beads, or delicate ornaments. The mina is a long, light scarf worn over the head and, in traditional styles, may frame the face. Materials, colors, and ways of wearing these pieces vary by area.</span></p>
+<h3><span class="fa">دامن‌های پرچین و پیراهن بلند</span><span class="en">Full Skirts and Long Dresses</span></h3>
+<p><span class="fa">دامن‌های چندلایه و پرچین از شاخصه‌های بصری پوشاک زنان این ناحیه‌اند. ترکیب دامن با پیراهن بلند و رنگارنگ، در حرکت و مناسبت‌های جمعی جلوه‌ای خاص پیدا می‌کند.</span><span class="en">Layered, gathered skirts are a recognizable visual feature of women's clothing in the region. Paired with long, colorful dresses, they create a distinctive appearance in movement and at community celebrations.</span></p>
+<div class="quote"><span class="fa">برای بازنمایی دقیق پوشش، باید تفاوت‌های محلی و روایت زنان هر جامعه در نظر گرفته شود.</span><span class="en">Accurate representation should respect local variation and the accounts of women from each community.</span></div>
+</div>
+</div>
+<p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از جلوه‌های فرهنگی و زندگی بومی کهگیلویه‌وبویراحمد را معرفی می‌کند؛ برای شناخت دقیق‌تر، پژوهش منطقه‌ای و روایت مردم همان ناحیه ضروری است.</span><span class="en">This section presents only part of the cultural life of Kohgiluyeh and Boyer-Ahmad; deeper understanding requires local research and accounts from the communities themselves.</span></p></section>
 <section id="villages">
- <h2><span class="fa">روستاها و زیست‌بوم‌های فرهنگی</span><span class="en">Villages and Cultural Landscapes</span></h2>
- <div class="tiles">
-  <article class="tile"><h3><span class="fa">مارین</span><span class="en">Marin</span></h3><p><span class="fa">روستایی پلکانی در شهرستان گچساران که خانه‌های آن در شیب کوهستان شکل گرفته‌اند. باغداری، دامداری، دست‌بافته‌ها و خوراک‌های محلی بخشی از زندگی فرهنگی این روستا هستند.</span><span class="en">A stepped village in Gachsaran, with houses built along a mountain slope. Gardening, livestock raising, woven crafts, and local foods are part of its cultural life.</span></article>
-  <article class="tile"><h3><span class="fa">کریک</span><span class="en">Kریک (Kریک)</span></h3><p><span class="fa">روستایی در نزدیکی سی‌سخت با بافت سنتی و چشم‌اندازهای کوهستانی دنا. باغ‌ها و معماری بومی آن، پیوند زندگی روستایی با طبیعت زاگرس را نشان می‌دهد.</span><span class="en">A village near Sisakht, known for its traditional settlement and views of the Dena mountains. Its orchards and vernacular architecture reflect rural life in the Zagros.</span></article>
-  <article class="tile"><h3><span class="fa">سی‌سخت و روستاهای پیرامون</span><span class="en">Sisakht and Nearby Villages</span></h3><p><span class="fa">این ناحیه در دامنه‌های دنا قرار دارد و با باغ‌های میوه، چشمه‌ها و مراتع کوهستانی شناخته می‌شود. کوچ فصلی و دامداری در حافظه فرهنگی منطقه جایگاه مهمی دارد.</span><span class="en">Located on the slopes of Dena, this area is known for orchards, springs, and mountain pastures. Seasonal migration and pastoralism remain important in local cultural memory.</span></article>
-  <article class="tile"><h3><span class="fa">پاتاوه</span><span class="en">Pataveh</span></h3><p><span class="fa">ناحیه‌ای در مسیر ارتباطی یاسوج و دنا که چشم‌اندازهای رودخانه‌ای و کوهستانی و سکونتگاه‌های روستایی آن بخشی از تنوع جغرافیایی استان را نشان می‌دهد.</span><span class="en">An area along the route between Yasuj and Dena, with river and mountain landscapes and rural settlements that illustrate the province's geographical diversity.</span></article>
- </div>
-</section>
-
+<h2><span class="fa">روستاها و زیست‌بوم‌های فرهنگی</span><span class="en">Villages and Cultural Landscapes</span></h2>
+<div class="tiles">
+<article class="tile"><h3><span class="fa">مارین</span><span class="en">Marin</span></h3><p><span class="fa">روستایی پلکانی در شهرستان گچساران که خانه‌های آن در شیب کوهستان شکل گرفته‌اند. باغداری، دامداری، دست‌بافته‌ها و خوراک‌های محلی بخشی از زندگی فرهنگی این روستا هستند.</span><span class="en">A stepped village in Gachsaran, with houses built along a mountain slope. Gardening, livestock raising, woven crafts, and local foods are part of its cultural life.</span></p></article>
+<article class="tile"><h3><span class="fa">کریک</span><span class="en">Kریک (Kریک)</span></h3><p><span class="fa">روستایی در نزدیکی سی‌سخت با بافت سنتی و چشم‌اندازهای کوهستانی دنا. باغ‌ها و معماری بومی آن، پیوند زندگی روستایی با طبیعت زاگرس را نشان می‌دهد.</span><span class="en">A village near Sisakht, known for its traditional settlement and views of the Dena mountains. Its orchards and vernacular architecture reflect rural life in the Zagros.</span></p></article>
+<article class="tile"><h3><span class="fa">سی‌سخت و روستاهای پیرامون</span><span class="en">Sisakht and Nearby Villages</span></h3><p><span class="fa">این ناحیه در دامنه‌های دنا قرار دارد و با باغ‌های میوه، چشمه‌ها و مراتع کوهستانی شناخته می‌شود. کوچ فصلی و دامداری در حافظه فرهنگی منطقه جایگاه مهمی دارد.</span><span class="en">Located on the slopes of Dena, this area is known for orchards, springs, and mountain pastures. Seasonal migration and pastoralism remain important in local cultural memory.</span></p></article>
+<article class="tile"><h3><span class="fa">پاتاوه</span><span class="en">Pataveh</span></h3><p><span class="fa">ناحیه‌ای در مسیر ارتباطی یاسوج و دنا که چشم‌اندازهای رودخانه‌ای و کوهستانی و سکونتگاه‌های روستایی آن بخشی از تنوع جغرافیایی استان را نشان می‌دهد.</span><span class="en">An area along the route between Yasuj and Dena, with river and mountain landscapes and rural settlements that illustrate the province's geographical diversity.</span></p></article>
+</div>
+<p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از جلوه‌های فرهنگی و زندگی بومی کهگیلویه‌وبویراحمد را معرفی می‌کند؛ برای شناخت دقیق‌تر، پژوهش منطقه‌ای و روایت مردم همان ناحیه ضروری است.</span><span class="en">This section presents only part of the cultural life of Kohgiluyeh and Boyer-Ahmad; deeper understanding requires local research and accounts from the communities themselves.</span></p></section>
 <section id="history">
- <h2><span class="fa">تاریخ و طبیعت کهگیلویه و بویراحمد</span><span class="en">History and Nature of Kohgiluyeh and Boyer-Ahmad</span></h2>
- <div class="tiles">
-  <article class="tile"><h3><span class="fa">کوه دنا</span><span class="en">Mount Dena</span></h3><p><span class="fa">رشته‌کوه دنا از بلندترین و شناخته‌شده‌ترین بخش‌های زاگرس است و با قله‌ها، چشمه‌ها، پوشش گیاهی و زیستگاه‌های ارزشمند، اهمیت طبیعی فراوانی دارد.</span><span class="en">The Dena range is one of the highest and best-known parts of the Zagros, valued for its peaks, springs, vegetation, and important habitats.</span></article>
-  <article class="tile"><h3><span class="fa">منطقه حفاظت‌شده و ذخیره‌گاه زیست‌کره دنا</span><span class="en">Dena Protected Area and Biosphere Reserve</span></h3><p><span class="fa">دنا به سبب تنوع زیستی و گستره ارتفاعی خود اهمیت حفاظتی دارد و به‌عنوان ذخیره‌گاه زیست‌کره در برنامه انسان و زیست‌کره یونسکو شناخته می‌شود.</span><span class="en">Dena is important for conservation because of its biodiversity and altitudinal range, and is recognized as a UNESCO Man and the Biosphere reserve.</span></article>
-  <article class="tile"><h3><span class="fa">کاروانسرای دهدشت</span><span class="en">Dehdasht Caravanserai</span></h3><p><span class="fa">کاروانسرای تاریخی دهدشت بخشی از مجموعه تاریخی این شهر و یادگاری از مسیرهای رفت‌وآمد و تجارت در جنوب زاگرس است. این کاروانسرا در پرونده زنجیره‌ای «کاروانسراهای ایرانی» ثبت جهانی شده است.</span><span class="en">The historic Dehdasht caravanserai is part of the town's heritage and a reminder of trade and travel routes in the southern Zagros. It is included in the serial UNESCO World Heritage property “The Persian Caravanserai.”</span></article>
-  <article class="tile"><h3><span class="fa">آبشار یاسوج و رود بشار</span><span class="en">Yasuj Waterfall and Bashar River</span></h3><p><span class="fa">آبشارها، چشمه‌ها و رودهای منطقه در کنار جنگل‌های بلوط، سیمای سرسبز و کوهستانی استان را شکل می‌دهند و در زندگی و گردشگری محلی نقش دارند.</span><span class="en">Waterfalls, springs, and rivers, together with oak forests, shape the province's green mountain landscape and contribute to local life and tourism.</span></article>
- </div>
-</section>
-
+<h2><span class="fa">تاریخ و طبیعت کهگیلویه و بویراحمد</span><span class="en">History and Nature of Kohgiluyeh and Boyer-Ahmad</span></h2>
+<div class="tiles">
+<article class="tile"><h3><span class="fa">کوه دنا</span><span class="en">Mount Dena</span></h3><p><span class="fa">رشته‌کوه دنا از بلندترین و شناخته‌شده‌ترین بخش‌های زاگرس است و با قله‌ها، چشمه‌ها، پوشش گیاهی و زیستگاه‌های ارزشمند، اهمیت طبیعی فراوانی دارد.</span><span class="en">The Dena range is one of the highest and best-known parts of the Zagros, valued for its peaks, springs, vegetation, and important habitats.</span></p></article>
+<article class="tile"><h3><span class="fa">منطقه حفاظت‌شده و ذخیره‌گاه زیست‌کره دنا</span><span class="en">Dena Protected Area and Biosphere Reserve</span></h3><p><span class="fa">دنا به سبب تنوع زیستی و گستره ارتفاعی خود اهمیت حفاظتی دارد و به‌عنوان ذخیره‌گاه زیست‌کره در برنامه انسان و زیست‌کره یونسکو شناخته می‌شود.</span><span class="en">Dena is important for conservation because of its biodiversity and altitudinal range, and is recognized as a UNESCO Man and the Biosphere reserve.</span></p></article>
+<article class="tile"><h3><span class="fa">کاروانسرای دهدشت</span><span class="en">Dehdasht Caravanserai</span></h3><p><span class="fa">کاروانسرای تاریخی دهدشت بخشی از مجموعه تاریخی این شهر و یادگاری از مسیرهای رفت‌وآمد و تجارت در جنوب زاگرس است. این کاروانسرا در پرونده زنجیره‌ای «کاروانسراهای ایرانی» ثبت جهانی شده است.</span><span class="en">The historic Dehdasht caravanserai is part of the town's heritage and a reminder of trade and travel routes in the southern Zagros. It is included in the serial UNESCO World Heritage property “The Persian Caravanserai.”</span></p></article>
+<article class="tile"><h3><span class="fa">آبشار یاسوج و رود بشار</span><span class="en">Yasuj Waterfall and Bashar River</span></h3><p><span class="fa">آبشارها، چشمه‌ها و رودهای منطقه در کنار جنگل‌های بلوط، سیمای سرسبز و کوهستانی استان را شکل می‌دهند و در زندگی و گردشگری محلی نقش دارند.</span><span class="en">Waterfalls, springs, and rivers, together with oak forests, shape the province's green mountain landscape and contribute to local life and tourism.</span></p></article>
+</div>
+<p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از جلوه‌های فرهنگی و زندگی بومی کهگیلویه‌وبویراحمد را معرفی می‌کند؛ برای شناخت دقیق‌تر، پژوهش منطقه‌ای و روایت مردم همان ناحیه ضروری است.</span><span class="en">This section presents only part of the cultural life of Kohgiluyeh and Boyer-Ahmad; deeper understanding requires local research and accounts from the communities themselves.</span></p></section>
 <section id="food">
- <h2><span class="fa">خوراکی‌ها و غذاهای محلی</span><span class="en">Local Foods and Dishes</span></h2>
- <div class="tiles">
-  <article class="tile"><h3><span class="fa">آش کارده</span><span class="en">Ash-e Kardeh</span></h3><p><span class="fa">آشی محلی که با گیاه کارده تهیه می‌شود و از خوراک‌های شناخته‌شده نواحی زاگرسی است. روش پخت و ترکیبات آن در خانواده‌ها و مناطق مختلف تفاوت دارد.</span><span class="en">A regional soup made with the kardeh plant, known in Zagros communities. Ingredients and preparation methods vary among families and localities.</span></article>
-  <article class="tile"><h3><span class="fa">آش دوغ</span><span class="en">Ash-e Doogh</span></h3><p><span class="fa">خوراکی گرم و محلی بر پایه دوغ یا ماست که با سبزی‌ها و حبوبات آماده می‌شود و در مناطق مختلف استان با دستورهای گوناگون پخته می‌شود.</span><span class="en">A warm regional dish based on doogh or yogurt, prepared with herbs and legumes in different local variations.</span></article>
-  <article class="tile"><h3><span class="fa">نان تیری</span><span class="en">Nan-e Tiri</span></h3><p><span class="fa">نان نازک و سنتی که روی ساج یا سطح داغ پخته می‌شود و در سفره‌های محلی، به‌ویژه در فرهنگ روستایی و عشایری، جایگاه دارد.</span><span class="en">A traditional thin flatbread baked on a hot griddle, common in local meals and especially associated with rural and nomadic foodways.</span></article>
-  <article class="tile"><h3><span class="fa">نان و خوراک‌های گیاهی کوهستان</span><span class="en">Mountain Breads and Wild-Green Dishes</span></h3><p><span class="fa">گیاهان خوراکی فصلی، لبنیات محلی و نان‌های خانگی در برخی سفره‌های روستایی و عشایری دیده می‌شوند و با فصل و دسترسی به محصولات طبیعی تغییر می‌کنند.</span><span class="en">Seasonal edible plants, local dairy products, and homemade breads feature in some rural and nomadic meals, varying with the seasons and availability of natural produce.</span></article>
- </div>
-</section>
-
+<h2><span class="fa">خوراکی‌ها و غذاهای محلی</span><span class="en">Local Foods and Dishes</span></h2>
+<div class="tiles">
+<article class="tile"><h3><span class="fa">آش کارده</span><span class="en">Ash-e Kardeh</span></h3><p><span class="fa">آشی محلی که با گیاه کارده تهیه می‌شود و از خوراک‌های شناخته‌شده نواحی زاگرسی است. روش پخت و ترکیبات آن در خانواده‌ها و مناطق مختلف تفاوت دارد.</span><span class="en">A regional soup made with the kardeh plant, known in Zagros communities. Ingredients and preparation methods vary among families and localities.</span></p></article>
+<article class="tile"><h3><span class="fa">آش دوغ</span><span class="en">Ash-e Doogh</span></h3><p><span class="fa">خوراکی گرم و محلی بر پایه دوغ یا ماست که با سبزی‌ها و حبوبات آماده می‌شود و در مناطق مختلف استان با دستورهای گوناگون پخته می‌شود.</span><span class="en">A warm regional dish based on doogh or yogurt, prepared with herbs and legumes in different local variations.</span></p></article>
+<article class="tile"><h3><span class="fa">نان تیری</span><span class="en">Nan-e Tiri</span></h3><p><span class="fa">نان نازک و سنتی که روی ساج یا سطح داغ پخته می‌شود و در سفره‌های محلی، به‌ویژه در فرهنگ روستایی و عشایری، جایگاه دارد.</span><span class="en">A traditional thin flatbread baked on a hot griddle, common in local meals and especially associated with rural and nomadic foodways.</span></p></article>
+<article class="tile"><h3><span class="fa">نان و خوراک‌های گیاهی کوهستان</span><span class="en">Mountain Breads and Wild-Green Dishes</span></h3><p><span class="fa">گیاهان خوراکی فصلی، لبنیات محلی و نان‌های خانگی در برخی سفره‌های روستایی و عشایری دیده می‌شوند و با فصل و دسترسی به محصولات طبیعی تغییر می‌کنند.</span><span class="en">Seasonal edible plants, local dairy products, and homemade breads feature in some rural and nomadic meals, varying with the seasons and availability of natural produce.</span></p></article>
+</div>
+<p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از جلوه‌های فرهنگی و زندگی بومی کهگیلویه‌وبویراحمد را معرفی می‌کند؛ برای شناخت دقیق‌تر، پژوهش منطقه‌ای و روایت مردم همان ناحیه ضروری است.</span><span class="en">This section presents only part of the cultural life of Kohgiluyeh and Boyer-Ahmad; deeper understanding requires local research and accounts from the communities themselves.</span></p></section>
 <section id="products">
- <h2><span class="fa">محصولات بومی و صنایع‌دستی</span><span class="en">Local Products and Handicrafts</span></h2>
- <div class="tiles">
-  <article class="tile"><h3><span class="fa">گلیم و قالی</span><span class="en">Kilim and Carpets</span></h3><p><span class="fa">دست‌بافته‌های عشایری و روستایی با نقش‌ها و رنگ‌های برگرفته از طبیعت، خاطره کوچ و سلیقه بافندگان محلی، از هنرهای شاخص منطقه‌اند.</span><span class="en">Nomadic and village-woven textiles, with patterns and colors inspired by nature, migration memories, and local weavers' creativity, are among the region's notable crafts.</span></article>
-  <article class="tile"><h3><span class="fa">جاجیم‌بافی</span><span class="en">Jajim Weaving</span></h3><p><span class="fa">جاجیم‌های رنگارنگ بافته‌هایی کاربردی و تزئینی‌اند که در سنت نساجی جوامع روستایی و عشایری جایگاه دارند.</span><span class="en">Colorful jajims are both practical and decorative textiles with an established place in rural and nomadic weaving traditions.</span></article>
-  <article class="tile"><h3><span class="fa">گبه و دست‌بافته‌های عشایری</span><span class="en">Gabbeh and Nomadic Textiles</span></h3><p><span class="fa">گبه‌ها با بافت پرزدار و نقش‌های ساده یا ذهنی، بخشی از هنر قالی‌بافی و فرهنگ زندگی عشایری در ناحیه زاگرس هستند.</span><span class="en">Gabbeh rugs, with their pile and often simple or imaginative designs, are part of the Zagros region's weaving art and nomadic culture.</span></article>
-  <article class="tile"><h3><span class="fa">سیاه‌چادر و بافته‌های مویی</span><span class="en">Black Tents and Goat-Hair Weavings</span></h3><p><span class="fa">بافت سیاه‌چادر از موی بز با زندگی کوچ‌نشینی پیوند دارد و برای ساخت سرپناهی سازگار با شرایط آب‌وهوایی مسیر کوچ به کار می‌رفته است.</span><span class="en">Black tents woven from goat hair are associated with nomadic life and provide shelter suited to the changing weather along migration routes.</span></article>
-  <article class="tile"><h3><span class="fa">لبنیات و فرآورده‌های دامی</span><span class="en">Dairy and Livestock Products</span></h3><p><span class="fa">ماست، دوغ، کشک و دیگر فرآورده‌های لبنی محلی در پیوند با دامداری و شیوه معیشت کوهستانی و عشایری تولید می‌شوند.</span><span class="en">Yogurt, doogh, kashk, and other local dairy products are connected with pastoralism and mountain and nomadic livelihoods.</span></article>
-  <article class="tile"><h3><span class="fa">عسل و محصولات باغی</span><span class="en">Honey and Orchard Produce</span></h3><p><span class="fa">عسل، گردو، سیب و دیگر محصولات باغی از تولیدات نواحی کوهستانی استان‌اند و بخشی از سوغات و اقتصاد محلی را تشکیل می‌دهند.</span><span class="en">Honey, walnuts, apples, and other orchard products are produced in the province's mountain areas and contribute to local livelihoods and souvenirs.</span></article>
- </div>
-</section>
-
+<h2><span class="fa">محصولات بومی و صنایع‌دستی</span><span class="en">Local Products and Handicrafts</span></h2>
+<div class="tiles">
+<article class="tile"><h3><span class="fa">گلیم و قالی</span><span class="en">Kilim and Carpets</span></h3><p><span class="fa">دست‌بافته‌های عشایری و روستایی با نقش‌ها و رنگ‌های برگرفته از طبیعت، خاطره کوچ و سلیقه بافندگان محلی، از هنرهای شاخص منطقه‌اند.</span><span class="en">Nomadic and village-woven textiles, with patterns and colors inspired by nature, migration memories, and local weavers' creativity, are among the region's notable crafts.</span></p></article>
+<article class="tile"><h3><span class="fa">جاجیم‌بافی</span><span class="en">Jajim Weaving</span></h3><p><span class="fa">جاجیم‌های رنگارنگ بافته‌هایی کاربردی و تزئینی‌اند که در سنت نساجی جوامع روستایی و عشایری جایگاه دارند.</span><span class="en">Colorful jajims are both practical and decorative textiles with an established place in rural and nomadic weaving traditions.</span></p></article>
+<article class="tile"><h3><span class="fa">گبه و دست‌بافته‌های عشایری</span><span class="en">Gabbeh and Nomadic Textiles</span></h3><p><span class="fa">گبه‌ها با بافت پرزدار و نقش‌های ساده یا ذهنی، بخشی از هنر قالی‌بافی و فرهنگ زندگی عشایری در ناحیه زاگرس هستند.</span><span class="en">Gabbeh rugs, with their pile and often simple or imaginative designs, are part of the Zagros region's weaving art and nomadic culture.</span></p></article>
+<article class="tile"><h3><span class="fa">سیاه‌چادر و بافته‌های مویی</span><span class="en">Black Tents and Goat-Hair Weavings</span></h3><p><span class="fa">بافت سیاه‌چادر از موی بز با زندگی کوچ‌نشینی پیوند دارد و برای ساخت سرپناهی سازگار با شرایط آب‌وهوایی مسیر کوچ به کار می‌رفته است.</span><span class="en">Black tents woven from goat hair are associated with nomadic life and provide shelter suited to the changing weather along migration routes.</span></p></article>
+<article class="tile"><h3><span class="fa">لبنیات و فرآورده‌های دامی</span><span class="en">Dairy and Livestock Products</span></h3><p><span class="fa">ماست، دوغ، کشک و دیگر فرآورده‌های لبنی محلی در پیوند با دامداری و شیوه معیشت کوهستانی و عشایری تولید می‌شوند.</span><span class="en">Yogurt, doogh, kashk, and other local dairy products are connected with pastoralism and mountain and nomadic livelihoods.</span></p></article>
+<article class="tile"><h3><span class="fa">عسل و محصولات باغی</span><span class="en">Honey and Orchard Produce</span></h3><p><span class="fa">عسل، گردو، سیب و دیگر محصولات باغی از تولیدات نواحی کوهستانی استان‌اند و بخشی از سوغات و اقتصاد محلی را تشکیل می‌دهند.</span><span class="en">Honey, walnuts, apples, and other orchard products are produced in the province's mountain areas and contribute to local livelihoods and souvenirs.</span></p></article>
+</div>
+<p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از جلوه‌های فرهنگی و زندگی بومی کهگیلویه‌وبویراحمد را معرفی می‌کند؛ برای شناخت دقیق‌تر، پژوهش منطقه‌ای و روایت مردم همان ناحیه ضروری است.</span><span class="en">This section presents only part of the cultural life of Kohgiluyeh and Boyer-Ahmad; deeper understanding requires local research and accounts from the communities themselves.</span></p></section>
 <section id="sources">
- <h2><span class="fa">منابع و یادداشت پژوهش</span><span class="en">Sources and Research Note</span></h2>
- <ul class="source-list">
-  <li><a href="https://www.visitiran.ir/en/attraction/marin-village" target="_blank" rel="noopener">Visit Iran — Marin Village</a> — <span class="fa">اطلاعات روستای مارین، پوشش محلی، صنایع‌دستی و خوراک.</span><span class="en">Information on Marin village, local clothing, handicrafts, and food.</span></li>
-  <li><a href="https://www.iranicaonline.org/articles/clothing-xxv/" target="_blank" rel="noopener">Encyclopaedia Iranica — Clothing of the Bakhtiaris and other Lori-speaking tribes</a> — <span class="fa">پژوهش درباره اجزای پوشاک زنان و مردان گروه‌های لُری‌زبان از جمله بویراحمدی‌ها.</span><span class="en">Research on women's and men's clothing among Lori-speaking groups, including the Boyer-Ahmadi.</span></li>
-  <li><a href="https://whc.unesco.org/en/list/1668/" target="_blank" rel="noopener">UNESCO — The Persian Caravanserai</a> — <span class="fa">اطلاعات ثبت جهانی کاروانسراهای ایرانی.</span><span class="en">World Heritage information on Persian caravanserais.</span></li>
-  <li><a href="https://www.unesco.org/en/mab" target="_blank" rel="noopener">UNESCO — Man and the Biosphere Programme</a> — <span class="fa">اطلاعات برنامه ذخیره‌گاه‌های زیست‌کره.</span><span class="en">Information on the Biosphere Reserves programme.</span></li>
-  <li><a href="https://www.getty.edu/vow/TGNFullDisplay?english=Y&find=7004326&nation=&place=&subjectid=1001158" target="_blank" rel="noopener">Getty — Thesaurus of Geographic Names</a> — <span class="fa">اطلاعات جغرافیایی و فرهنگی منطقه زاگرس و استان.</span><span class="en">Geographical and cultural context for the Zagros region and province.</span></li>
- </ul>
- <p class="caption"><span class="fa">یادداشت: پوشش لُری و بویراحمدی در طایفه‌ها و نواحی گوناگون تفاوت‌هایی دارد. توصیف این صفحه نمایی کلی از عناصر شناخته‌شده است و جایگزین مستندسازی میدانی و روایت زنان جوامع محلی نیست.</span><span class="en">Note: Lori and Boyer-Ahmadi clothing varies among tribes and localities. This page offers a general overview of recognized elements and does not replace field documentation or the accounts of local women.</span></p>
-</section>
+<h2><span class="fa">منابع و یادداشت پژوهش</span><span class="en">Sources and Research Note</span></h2>
+<ul class="source-list">
+<li><a href="https://www.visitiran.ir/en/attraction/marin-village" rel="noopener" target="_blank">Visit Iran — Marin Village</a> — <span class="fa">اطلاعات روستای مارین، پوشش محلی، صنایع‌دستی و خوراک.</span><span class="en">Information on Marin village, local clothing, handicrafts, and food.</span></li>
+<li><a href="https://www.iranicaonline.org/articles/clothing-xxv/" rel="noopener" target="_blank">Encyclopaedia Iranica — Clothing of the Bakhtiaris and other Lori-speaking tribes</a> — <span class="fa">پژوهش درباره اجزای پوشاک زنان و مردان گروه‌های لُری‌زبان از جمله بویراحمدی‌ها.</span><span class="en">Research on women's and men's clothing among Lori-speaking groups, including the Boyer-Ahmadi.</span></li>
+<li><a href="https://whc.unesco.org/en/list/1668/" rel="noopener" target="_blank">UNESCO — The Persian Caravanserai</a> — <span class="fa">اطلاعات ثبت جهانی کاروانسراهای ایرانی.</span><span class="en">World Heritage information on Persian caravanserais.</span></li>
+<li><a href="https://www.unesco.org/en/mab" rel="noopener" target="_blank">UNESCO — Man and the Biosphere Programme</a> — <span class="fa">اطلاعات برنامه ذخیره‌گاه‌های زیست‌کره.</span><span class="en">Information on the Biosphere Reserves programme.</span></li>
+<li><a href="https://www.getty.edu/vow/TGNFullDisplay?english=Y&amp;find=7004326&amp;nation=&amp;place=&amp;subjectid=1001158" rel="noopener" target="_blank">Getty — Thesaurus of Geographic Names</a> — <span class="fa">اطلاعات جغرافیایی و فرهنگی منطقه زاگرس و استان.</span><span class="en">Geographical and cultural context for the Zagros region and province.</span></li>
+</ul>
+<p class="caption"><span class="fa">یادداشت: پوشش لُری و بویراحمدی در طایفه‌ها و نواحی گوناگون تفاوت‌هایی دارد. توصیف این صفحه نمایی کلی از عناصر شناخته‌شده است و جایگزین مستندسازی میدانی و روایت زنان جوامع محلی نیست.</span><span class="en">Note: Lori and Boyer-Ahmadi clothing varies among tribes and localities. This page offers a general overview of recognized elements and does not replace field documentation or the accounts of local women.</span></p>
+<p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از جلوه‌های فرهنگی و زندگی بومی کهگیلویه‌وبویراحمد را معرفی می‌کند؛ برای شناخت دقیق‌تر، پژوهش منطقه‌ای و روایت مردم همان ناحیه ضروری است.</span><span class="en">This section presents only part of the cultural life of Kohgiluyeh and Boyer-Ahmad; deeper understanding requires local research and accounts from the communities themselves.</span></p></section>
 <div style="text-align:center"><a class="back" href="index.html"><span class="fa">بازگشت به صفحه اصلی</span><span class="en">Back to Home</span></a></div>
-</main>
-
+<section class="closing-note" id="continuing-research">
+<h2><span class="fa">ادامه روایت این سرزمین</span><span class="en">The Story Continues</span></h2>
+<p><span class="fa">مطالب ارائه‌شده در این صفحه، بخشی از روایت فرهنگی و تصویری استان کهگیلویه‌وبویراحمد است. برای شناخت دقیق‌تر هر منطقه، باید به پیشینه تاریخی، فرهنگ بومی، آداب‌ورسوم، پوشش زنان، هنرهای محلی و ویژگی‌های اجتماعی آن با دقت پرداخت؛ حتی در محدوده یک استان نیز ممکن است میان شهرها و روستاها تفاوت‌های مهمی وجود داشته باشد. این مجموعه تلاشی برای معرفی گوشه‌ای از رنگارنگی و غنای فرهنگی کهگیلویه‌وبویراحمد است و طبیعتاً همه ظرفیت‌ها و روایت‌های این سرزمین را در بر نمی‌گیرد. تکمیل این روایت نیازمند پژوهش میدانی، مراجعه به منابع معتبر و گفت‌وگو با آگاهان و ساکنان هر منطقه است.</span><span class="en">The material presented here is one part of Kohgiluyeh and Boyer-Ahmad's cultural and visual story. A fuller understanding of each area requires careful attention to its history, local culture, customs, women's dress, traditional arts, and social life. Important differences may exist even between villages within the same province. This project offers a glimpse of Kohgiluyeh and Boyer-Ahmad's cultural richness, not an exhaustive account. Continuing this work calls for field research, reliable sources, and conversations with knowledgeable residents of each area.</span></p>
+</section></main>
 <footer>
- <div><span class="fa">هنرمند و خالق آثار: مریم ساعی</span><span class="en">Artist and creator: Maryam Saei</span></div>
- <div><span class="fa">طراحی وب‌سایت و پژوهش فرهنگی: مرجان ساعی</span><span class="en">Website design and cultural research: Marjan Saei</span></div>
- <div style="margin-top:8px">© Iran, a Thousand Colors</div>
+<div><span class="fa">هنرمند و خالق آثار: مریم ساعی</span><span class="en">Artist and creator: Maryam Saei</span></div>
+<div><span class="fa">طراحی وب‌سایت و پژوهش فرهنگی: مرجان ساعی</span><span class="en">Website design and cultural research: Marjan Saei</span></div>
+<div class="footer-contact"><a href="tel:09109572003"><span class="fa">تماس: ۰۹۱۰۹۵۷۲۰۰۳</span><span class="en">Phone: 09109572003</span></a><span><span class="fa">اینستاگرام: به‌زودی</span><span class="en">Instagram: Coming soon</span></span></div>
+<div aria-label="فضای رزرو شده برای مشخصات مجوز" class="license-reserve"></div>
+<div class="copyright-note"><span class="fa">تمامی حقوق مادی و معنوی آثار هنری، تصاویر و محتوای اختصاصی نمایشگاه «ایران، هزار رنگ» محفوظ است. هرگونه کپی‌برداری، بازنشر، انتشار، اقتباس یا استفاده بدون اجازه کتبی صاحبان حقوق اثر ممنوع است.</span><span class="en">All material and intellectual rights to the original artworks, images, and exhibition content of “Iran, A Thousand Colors” are reserved. Copying, republication, distribution, adaptation, or use without written permission from the rights holders is prohibited.</span></div>
+<div style="margin-top:8px">© Iran, a Thousand Colors</div>
 </footer>
+
 <script>
-const langSwitch=document.getElementById("langSwitch");
-langSwitch.addEventListener("click",()=>{
- const english=!document.body.classList.contains("english");
- document.body.classList.toggle("english",english);
- document.documentElement.lang=english?"en":"fa";
- document.documentElement.dir=english?"ltr":"rtl";
- langSwitch.textContent=english?"FA":"EN";
+const langSwitch = document.getElementById("langSwitch");
+langSwitch.addEventListener("click", () => {
+  const english = !document.body.classList.contains("english");
+  document.body.classList.toggle("english", english);
+  document.documentElement.lang = english ? "en" : "fa";
+  document.documentElement.dir = english ? "ltr" : "rtl";
+  langSwitch.textContent = english ? "FA | EN" : "FA | EN";
 });
-const homeDropdown=document.getElementById("homeDropdown");
-homeDropdown.querySelector(".dropbtn").addEventListener("click",()=>{
- const opened=homeDropdown.classList.toggle("open");
- homeDropdown.querySelector(".dropbtn").setAttribute("aria-expanded",String(opened));
+
+// بزرگ‌نمایی تصویر پوستر و لیبل با کلیک؛ فایل اصلی دست‌نخورده می‌ماند.
+const imageViewer = document.getElementById("imageViewer");
+const viewerImage = document.getElementById("viewerImage");
+document.querySelectorAll(".zoomable").forEach((img) => {
+  img.addEventListener("click", () => {
+    viewerImage.src = img.currentSrc || img.src;
+    viewerImage.alt = img.alt;
+    imageViewer.showModal();
+  });
 });
-document.addEventListener("click",e=>{
- if(!homeDropdown.contains(e.target)){
-  homeDropdown.classList.remove("open");
-  homeDropdown.querySelector(".dropbtn").setAttribute("aria-expanded","false");
- }
+document.getElementById("closeViewer").addEventListener("click", () => imageViewer.close());
+imageViewer.addEventListener("click", (event) => { if (event.target === imageViewer) imageViewer.close(); });
+
+// شمارنده مشترک بازدید پس از اتصال سرویس شمارش سایت فعال می‌شود؛ عدد ساختگی نمایش داده نمی‌شود.
+
+const homeDropdown = document.getElementById("homeDropdown");
+const homeButton = homeDropdown.querySelector(".dropbtn");
+homeButton.addEventListener("click", (event) => {
+  event.preventDefault();
+  const opened = homeDropdown.classList.toggle("open");
+  homeButton.setAttribute("aria-expanded", String(opened));
 });
-</script>
-</body>
+
+document.addEventListener("click", (event) => {
+  if (!homeDropdown.contains(event.target)) {
+    homeDropdown.classList.remove("open");
+    homeButton.setAttribute("aria-expanded", "false");
+  }
+});
+
+if (window.matchMedia("(max-width:850px)").matches) {
+  const menu = document.querySelector(".main-menu");
+  const menuButton = document.createElement("button");
+  menuButton.type = "button";
+  menuButton.className = "mobile-menu-button";
+  menuButton.setAttribute("aria-label", "باز و بسته کردن منو");
+  menuButton.innerHTML = "☰";
+  menuButton.style.cssText = "order:2;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:9px;width:40px;height:38px;font-size:20px";
+  document.querySelector(".header-main").insertBefore(menuButton, menu);
+  menuButton.addEventListener("click", () => {
+    const opened = menu.classList.toggle("mobile-open");
+    menuButton.setAttribute("aria-expanded", String(opened));
+  });
+}
+</script></body>
 </html>
