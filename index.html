@@ -5,7 +5,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f4ead8">
-  <meta name="description" content="ایران، هزار رنگ؛ روایت تصویری پوشش زنان ایران">
+  <meta name="description" content="ایران، هزار رنگ؛ روایت تصویری پوشش زنان ایران و فرهنگ بومی استان‌ها">
+  <meta property="og:title" content="ایران، هزار رنگ | روایت تصویری پوشش زنان ایران">
+  <meta property="og:description" content="سفری تصویری در پوشش زنان و فرهنگ بومی ایران">
   <link rel="canonical" href="https://iranhezarrang.ir/">
   <title>ایران، هزار رنگ | روایت تصویری پوشش زنان ایران</title>
 
@@ -194,7 +196,11 @@
       z-index: 10;
     }
 
-    .card:active { transform: scale(.985); }
+    .card:active { transform: scale(.99); }
+    .card:focus-visible, .language:focus-visible {
+      outline: 3px solid var(--rust);
+      outline-offset: 4px;
+    }
 
     .card-image {
       display: block;
@@ -286,36 +292,7 @@
       text-shadow: 0 0 5px rgba(255,255,255,.2);
     }
 
-    .cursor-dot { display: none; }
-
-    @media (pointer: fine) {
-      body, a, button { cursor: none; }
-
-      .cursor-dot {
-        display: block;
-        position: fixed;
-        left: 0;
-        top: 0;
-        width: 17px;
-        height: 17px;
-        border: 2px solid #b83224;
-        border-radius: 50%;
-        background: rgba(184,50,36,.16);
-        box-shadow:
-          0 0 0 3px rgba(184,50,36,.1),
-          0 2px 8px rgba(75,24,16,.18);
-        pointer-events: none;
-        z-index: 9999;
-        transform: translate(-50%,-50%);
-        transition: width .15s, height .15s, background .15s;
-      }
-
-      .cursor-dot.hover {
-        width: 25px;
-        height: 25px;
-        background: rgba(184,50,36,.25);
-      }
-    }
+    /* Keep the browser cursor visible for accessibility and usability. */
 
     @media (max-width: 700px) {
       .stage {
@@ -341,6 +318,7 @@
       .card-image {
         width: 42%;
         min-height: 132px;
+        height: auto;
       }
 
       .card-copy { padding: 14px 10px; }
@@ -408,8 +386,6 @@
 
 <body>
 
-  <div class="cursor-dot" aria-hidden="true"></div>
-
   <main class="stage">
 
     <picture class="bg-picture" aria-hidden="true">
@@ -428,7 +404,7 @@
 
     <div class="wash"></div>
 
-    <button class="language" id="languageToggle" type="button">
+    <button class="language" id="languageToggle" type="button" aria-label="Switch language" aria-pressed="false">
       FA | EN
     </button>
 
@@ -456,6 +432,7 @@
 
         <a class="card" href="regions.html">
           <img class="card-image"
+            loading="lazy" decoding="async"
             src="assets/card-regions.webp"
             alt="پوشش سنتی زنان ایران">
           <span class="card-copy">
@@ -473,6 +450,7 @@
 
         <a class="card" href="gallery-3d.html">
           <img class="card-image"
+            loading="lazy" decoding="async"
             src="assets/card-3d-gallery.webp"
             alt="نقشه تصویری ایران و بناهای تاریخی">
           <span class="card-copy">
@@ -490,6 +468,7 @@
 
         <a class="card" href="hezar-rang-cinematic-entry-final.html">
           <img class="card-image"
+            loading="lazy" decoding="async"
             src="assets/card-exhibition-photos.webp"
             alt="فضای نمایش آثار در نمایشگاه حضوری">
           <span class="card-copy">
@@ -542,6 +521,7 @@
         english = !english;
         root.lang = english ? "en" : "fa";
         root.dir = english ? "ltr" : "rtl";
+        languageButton.setAttribute("aria-pressed", String(english));
 
         document.querySelectorAll("[data-fa][data-en]")
           .forEach((element) => {
@@ -551,25 +531,7 @@
           });
       });
 
-      const cursor = document.querySelector(".cursor-dot");
-
-      if (window.matchMedia("(pointer: fine)").matches && cursor) {
-        window.addEventListener("pointermove", (event) => {
-          cursor.style.left = event.clientX + "px";
-          cursor.style.top = event.clientY + "px";
-        }, { passive: true });
-
-        document.querySelectorAll("a, button").forEach((element) => {
-          element.addEventListener("pointerenter", () =>
-            cursor.classList.add("hover")
-          );
-          element.addEventListener("pointerleave", () =>
-            cursor.classList.remove("hover")
-          );
-        });
-      }
     })();
   </script>
-<script src="province-header.js"></script>
 </body>
 </html>
