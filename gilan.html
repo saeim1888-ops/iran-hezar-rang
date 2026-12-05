@@ -1,14 +1,7 @@
-<!DOCTYPE html>
-
-<html dir="rtl" lang="fa">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="گیلان؛ روایت تصویری پوشش زنان، روستاها، میراث فرهنگی، طبیعت و خوراک محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
-<title>گیلان | ایران، هزار رنگ</title>
-<style>
+<!DOCTYPE html><html dir="rtl" lang="fa"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="description" content="گیلان؛ پوشاک زنان، فرهنگ، تاریخ و زندگی بومی."/><title>گیلان | ایران، هزار رنگ</title><style>
 :root{--cream:#f8f1e3;--paper:#fffaf0;--olive:#596447;--dark:#292b25;--gold:#b08b48;--rust:#b94e27;--teal:#245b60;--line:#dfd2b9}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{overflow-x:hidden}
 body{margin:0;background:var(--cream);color:var(--dark);font-family:Tahoma,Arial,sans-serif;line-height:1.95}
 a{color:inherit;text-decoration:none}
 
@@ -48,6 +41,31 @@ a{color:inherit;text-decoration:none}
   min-width:72px
 }
 .province-nav{background:#153f3b;color:#fff4df;padding:8px 16px}
+.map-shortcut{display:inline-flex;align-items:center;gap:7px;background:#b08b48;color:#fffaf0!important;padding:7px 14px!important;border-radius:20px;font-weight:700}
+.header-tools{display:flex;align-items:center;gap:10px;order:1}
+.visit-counter{display:inline-flex;align-items:center;gap:6px;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:30px;padding:7px 11px;font-size:11px;white-space:nowrap}
+.visit-counter strong{font-size:13px}
+.mobile-menu-button{display:none}
+.art-grid{grid-template-columns:minmax(0, .72fr) minmax(0,1.28fr);gap:26px}
+.art-grid>div:first-child{text-align:center}
+.art-grid img,.art-image{width:100%;max-width:330px;max-height:430px;object-fit:contain;margin-inline:auto;cursor:zoom-in}
+#art .art-image{max-width:330px;max-height:290px}
+#clothing .art-image{max-width:250px;max-height:340px}
+#art .art-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.closing-note{background:linear-gradient(135deg,#f7efdf,#fffaf0);border:1px solid #d8c6a5;border-right:4px solid #b08b48}
+.closing-note p{font-size:14px;line-height:2.2}
+.section-note{margin:18px 0 0;padding:10px 13px;border-right:3px solid #b08b48;background:#f7efdf;border-radius:8px;color:#756b58;font-size:11px;line-height:2.1}
+body.english .section-note{border-right:0;border-left:3px solid #b08b48}
+.map-return{display:flex;justify-content:center;margin:12px auto 28px}
+.map-return a{display:inline-flex;align-items:center;gap:9px;background:#153f3b;color:#fff4df;padding:12px 24px;border-radius:28px;font-weight:700;box-shadow:0 5px 15px #153f3b22}
+.footer-contact{margin:14px auto 8px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.footer-contact a{color:#245b60;text-decoration:underline;text-underline-offset:3px}
+.license-reserve{width:min(340px,90%);height:48px;margin:15px auto 8px;border:1px dashed #b9a783;border-radius:8px;background:#f2e9d8}
+.copyright-note{max-width:900px;margin:12px auto;padding:12px 16px;border-top:1px solid #d1c2a6;font-size:11px;line-height:2.1}
+.image-viewer{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);max-height:92vh}
+.image-viewer::backdrop{background:#17130fe8}
+.image-viewer img{display:block;max-width:90vw;max-height:88vh;object-fit:contain;border-radius:8px}
+.image-viewer button{position:absolute;top:8px;left:8px;border:0;border-radius:50%;width:38px;height:38px;background:#fff;color:#222;font-size:23px;cursor:pointer}
 .province-nav-inner{
   max-width:1200px;margin:auto;display:flex;align-items:center;
   justify-content:center;gap:20px;flex-wrap:wrap
@@ -88,242 +106,47 @@ footer{text-align:center;padding:25px 16px;background:#e9dec9;color:#5d584b;font
 body.english .quote{border-right:0;border-left:3px solid var(--gold)}body.english ul{padding-right:0;padding-left:22px}
 body.english .dropdown-content{right:auto;left:0}
 @media(max-width:850px){
+ .mobile-menu-button{display:block;flex:0 0 auto}
  .header-main{min-height:66px;padding:9px 14px;flex-wrap:wrap;gap:10px}
- .brand{font-size:14px;order:1}
+ .brand{font-size:14px;order:2}
  .brand-mark{width:35px;height:35px;font-size:17px}
- .lang-switch{order:3;margin-inline-start:0}
- .main-menu{display:none;order:3;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
+ .header-tools{order:1;margin-inline-start:auto;gap:6px}
+ .visit-counter{font-size:10px;padding:6px 8px}
+ .lang-switch{order:2;margin-inline-start:0;padding:8px 10px;min-width:65px}
+ .main-menu{display:none;order:4;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
  .main-menu.mobile-open{display:flex}
  .main-menu>a,.dropbtn{display:block;width:100%;padding:11px 12px;text-align:right;white-space:normal}
  html[dir="ltr"] .main-menu>a,html[dir="ltr"] .dropbtn{text-align:left}
  .dropdown-content{position:static;min-width:0;margin:0 10px 7px;box-shadow:none;background:#f0dfc1}
  .dropdown.open .dropdown-content{display:block}
- .hero{margin:18px 12px;padding:30px 17px}
+ .hero{margin:18px 12px;padding:26px 17px}
  .page-nav{padding:8px 12px}
  main{padding:0 12px 28px}
  section{padding:19px}
  .art-grid,.tiles{grid-template-columns:1fr}
- .province-nav-inner{gap:10px;font-size:11px}
+ .art-grid img,.art-image{max-width:min(78vw,300px);max-height:360px}
+ #art .art-image{max-height:250px}
+ #clothing .art-image{max-height:300px}
+ .province-nav-inner{gap:8px;font-size:11px}
+ .province-nav a,.province-nav span{font-size:11px}
+ .map-return a{width:100%;justify-content:center}
+ .footer-contact{gap:8px 16px}
 }
 @media(min-width:851px){
  .main-menu{display:flex!important}
 }
-</style>
-</head>
-<body data-next-en="Mazandaran" data-next-name="مازندران" data-next-url="mazandaran.html" data-prev-en="Qazvin" data-prev-name="قزوین" data-prev-url="qazvin.html" data-province="گیلان" data-province-en="Gilan" data-province-index="2" data-province-total="29">
-<div class="site-header">
-<div class="header-main">
-<a class="brand" href="index.html">
-<span class="brand-mark">ه</span>
-<span class="fa">ایران، هزار رنگ</span><span class="en">Iran, a Thousand Colors</span>
-</a>
-<nav aria-label="منوی اصلی" class="main-menu">
-<div class="dropdown" id="homeDropdown">
-<button aria-expanded="false" class="dropbtn" type="button">
-<span class="fa">صفحه اصلی</span><span class="en">Home</span>
-</button>
-<div class="dropdown-content">
-<a href="regions.html"><span class="fa">صفحه مناطق | استان‌ها</span><span class="en">Regions | Provinces</span></a>
-<a href="gallery-3d.html"><span class="fa">گالری سه‌بعدی</span><span class="en">3D Gallery</span></a>
-<a href="hezar-rang-cinematic-entry-final.html"><span class="fa">گالری حضوری</span><span class="en">Physical Exhibition</span></a>
-</div>
-</div>
-<a href="regions.html#about"><span class="fa">درباره نمایشگاه</span><span class="en">About the Exhibition</span></a>
-<a href="regions.html#team"><span class="fa">عوامل پروژه</span><span class="en">Project Team</span></a>
-<a href="regions.html#contact"><span class="fa">تماس با ما</span><span class="en">Contact Us</span></a>
-</nav>
-<button class="lang-switch" id="langSwitch" type="button">FA | EN</button>
-</div>
-<div class="province-nav"><div class="province-nav-inner">
-<a href="qazvin.html"><span class="fa">← قزوین</span><span class="en">← Qazvin</span></a>
-<span><span class="fa">۰۲ | گیلان</span><span class="en">02 | Gilan</span></span>
-<a href="mazandaran.html"><span class="fa">مازندران →</span><span class="en">Mazandaran →</span></a>
-</div></div>
-</div>
-<header class="hero">
-<div class="eyebrow"><span class="fa">گالری حضوری و آنلاین | ایران، هزار رنگ</span><span class="en">In-person and online exhibition | Iran, a Thousand Colors</span></div>
-<h1><span class="fa">گیلان؛ رقص رنگ‌ها در سرزمین باران</span><span class="en">Gilan: A Dance of Colors in the Land of Rain</span></h1>
-<div class="slogan"><span class="fa">رنگ زندگی در لباس زنان گیلان</span><span class="en">The Colors of Life in Gilan Women's Dress</span></div>
-<p class="subtitle"><span class="fa">روایت تصویری پوشش زنان ایران</span><span class="en">A Visual Story of Iranian Women's Dress</span></p>
-</header>
-<nav class="page-nav">
-<a href="#art"><span class="fa">اثر هنری</span><span class="en">Artwork</span></a>
-<a href="#clothing"><span class="fa">پوشش زنان</span><span class="en">Women's clothing</span></a>
-<a href="#villages"><span class="fa">روستاها</span><span class="en">Villages</span></a>
-<a href="#history"><span class="fa">تاریخ و طبیعت</span><span class="en">History &amp; nature</span></a>
-<a href="#food"><span class="fa">خوراکی‌ها</span><span class="en">Local food</span></a>
-<a href="#products"><span class="fa">محصولات بومی</span><span class="en">Local products</span></a>
-<a href="#sources"><span class="fa">منابع</span><span class="en">Sources</span></a>
-</nav>
-<main>
-<section id="art"><h2><span class="fa">۱. تصویر گیلان؛ رقص رنگ‌ها در سرزمین باران</span><span class="en">1. Gilan in Color: A Dance in the Land of Rain</span></h2><div class="art-grid"><div><img alt="تصویر هنری زنان گیلان و طبیعت سرسبز شمال ایران" class="hero-art" src="gilan.jpg"/><p class="caption"><span class="fa">روایت تصویری پوشش زنان گیلان، در پیوند با طبیعت، زندگی و فرهنگ محلی</span><span class="en">A visual story of Gilan women's dress, connected to nature, everyday life, and local culture.</span></p></div><div><div class="quote"><span class="fa">گیلان، سرزمین باران و شالیزارها، جایی است که رنگ لباس‌های محلی در کنار جنگل، دریا و زندگی روستایی، بخشی از هویت فرهنگی مردم را روایت می‌کند.</span><span class="en">Gilan, the land of rain and rice fields, is where colorful traditional clothing joins forests, the sea, and rural life to tell a story of cultural identity.</span></div></div></div></section>
-<section id="clothing"><h2><span class="fa">۲. پوشش زنان گیلان؛ زیبایی در جزئیات</span><span class="en">2. Gilan Women's Dress: Beauty in the Details</span></h2><div class="art-grid"><div><img alt="لیبل اطلاعاتی پوشش سنتی زنان گیلان" class="label-art" src="province-labels/gilan-label.webp"/ loading="lazy decoding="async"<p class="caption"><span class="fa">لیبل اطلاعاتی پوشش زنان گیلان؛ معرفی اجزای لباس و تفاوت‌های منطقه‌ای</span><span class="en">Gilan women's dress information label, showing clothing elements and regional differences.</span></p></div><div><p><span class="fa">پوشش سنتی زنان گیلان با دامن‌های چین‌دار و رنگارنگ، روسری‌ها و سربندهای محلی و پارچه‌های گل‌دار شناخته می‌شود. شکل لباس و ترکیب رنگ‌ها در نواحی مختلف استان یکسان نیست و هر منطقه ویژگی‌های خود را دارد.</span><span class="en">Traditional women's clothing in Gilan is known for colorful gathered skirts, local scarves and head coverings, and floral fabrics. Styles and color combinations vary across the province, with each area retaining its own characteristics.</span></p><div class="tiles">
-<article class="tile">
-<h3><span class="fa">پوشش قاسم‌آبادی</span><span class="en">Qasemabadi Dress</span></h3>
-<p><span class="fa">در شرق گیلان، به‌ویژه قاسم‌آباد، دامن‌های پرچین و رنگارنگ و سربندهای محلی از ویژگی‌های شناخته‌شده پوشش زنان هستند.</span><span class="en">In eastern Gilan, especially Qasemabad, full colorful skirts and local head coverings are distinctive features of women's dress.</span></p>
-</article>
-<article class="tile">
-<h3><span class="fa">پوشش تالشی</span><span class="en">Taleshi Dress</span></h3>
-<p><span class="fa">در نواحی تالش، پوشش سنتی با شیوه زندگی کوهستانی و روستایی پیوند دارد و در جزئیات لباس تفاوت‌های محلی دیده می‌شود.</span><span class="en">In Talesh, traditional dress is linked to mountain and village life, with local variations in clothing details.</span></p>
-</article>
-<article class="tile">
-<h3><span class="fa">پوشش نواحی مرکزی</span><span class="en">Central Gilan Dress</span></h3>
-<p><span class="fa">در بخش‌های مختلف گیلان، رنگ پارچه، طرح گل‌ها، نوع روسری و شیوه بستن آن می‌تواند تفاوت داشته باشد.</span><span class="en">Across Gilan, fabric colors, floral patterns, scarves, and ways of wearing them can differ from place to place.</span></p>
-</article>
-<article class="tile">
-<h3><span class="fa">چادرشب‌بافی</span><span class="en">Chador-Shab Weaving</span></h3>
-<p><span class="fa">چادرشب‌بافی از هنرهای شناخته‌شده قاسم‌آباد است؛ پارچه‌ای دست‌باف با طرح‌ها و رنگ‌های متنوع که بخشی از میراث نساجی منطقه به شمار می‌رود.</span><span class="en">Chador-shab weaving is a recognized craft of Qasemabad, producing handwoven textiles with varied colors and patterns.</span></p>
-</article>
-</div><p class="note"><span class="fa">توجه: پوشش سنتی در هر منطقه و دوره تاریخی تنوع داشته است؛ این معرفی، تصویری کلی از برخی ویژگی‌های شناخته‌شده آن ارائه می‌کند.</span><span class="en">Note: Traditional clothing varies by locality and historical period. This overview presents selected, widely recognized features.</span></p></div></div></section>
-<section id="villages">
-<h2><span class="fa">۳. مناطق و روستاهای گیلان؛ تنوع در دل سرزمین</span><span class="en">3. Gilan's Regions and Villages</span></h2>
-<div class="tiles">
-<article class="tile">
-<h3><span class="fa">قاسم‌آباد و شرق گیلان</span><span class="en">Qasemabad and Eastern Gilan</span></h3>
-<p><span class="fa">منطقه‌ای شناخته‌شده برای پوشش رنگارنگ زنان و هنر چادرشب‌بافی.</span><span class="en">Known for colorful women's dress and the craft of chador-shab weaving.</span></p>
-</article>
-<article class="tile">
-<h3><span class="fa">تالش و غرب گیلان</span><span class="en">Talesh and Western Gilan</span></h3>
-<p><span class="fa">سرزمینی با فرهنگ محلی متنوع، طبیعت کوهستانی و سنت‌های روستایی.</span><span class="en">A region of diverse local culture, mountain landscapes, and village traditions.</span></p>
-</article>
-<article class="tile">
-<h3><span class="fa">ماسوله و روستاهای کوهستانی</span><span class="en">Masuleh and Mountain Villages</span></h3>
-<p><span class="fa">بافت پلکانی، معماری بومی و پیوند زندگی روزمره با شیب کوهستان.</span><span class="en">Stepped architecture, vernacular buildings, and everyday life shaped by mountain slopes.</span></p>
-</article>
-<article class="tile">
-<h3><span class="fa">لاهیجان و شرق مرکزی</span><span class="en">Lahijan and the Central East</span></h3>
-<p><span class="fa">شهری پیوندخورده با کشت چای، باغ‌ها و چشم‌اندازهای سرسبز.</span><span class="en">A city associated with tea cultivation, gardens, and green landscapes.</span></p>
-</article>
-</div>
-</section>
-<section id="history">
-<h2><span class="fa">۴. میراث تاریخی و فرهنگی</span><span class="en">4. Historical and Cultural Heritage</span></h2>
-<div class="tiles">
-<article class="tile">
-<h3><span class="fa">ماسوله</span><span class="en">Masuleh</span></h3>
-<p><span class="fa">روستایی تاریخی با معماری پلکانی و خانه‌هایی که بام هر خانه، حیاط خانه بالاتر است.</span><span class="en">A historic village with stepped architecture, where one home's roof serves as the courtyard of the house above.</span></p>
-</article>
-<article class="tile">
-<h3><span class="fa">قلعه رودخان</span><span class="en">Rudkhan Castle</span></h3>
-<p><span class="fa">دژی تاریخی در دل جنگل‌های سرسبز فومن که با مسیر جنگلی و برج‌وباروی سنگی شناخته می‌شود.</span><span class="en">A historic fortress in the forested hills of Fuman, known for its stone walls and woodland approach.</span></p>
-</article>
-<article class="tile">
-<h3><span class="fa">میدان شهرداری رشت</span><span class="en">Rasht Municipality Square</span></h3>
-<p><span class="fa">از فضاهای شاخص شهری رشت با بناهای تاریخی و جایگاهی مهم در زندگی اجتماعی شهر.</span><span class="en">A landmark public square in Rasht, surrounded by historic buildings and central to city life.</span></p>
-</article>
-<article class="tile">
-<h3><span class="fa">باغ‌ها و عمارت‌های لاهیجان</span><span class="en">Lahijan's Gardens and Mansions</span></h3>
-<p><span class="fa">بخشی از هویت تاریخی شهر که با باغ‌های چای، چشم‌اندازهای سبز و بناهای قدیمی پیوند دارد.</span><span class="en">Part of the city's historic identity, associated with tea gardens, green landscapes, and old buildings.</span></p>
-</article>
-</div>
-</section>
-<section id="food">
-<h2><span class="fa">۵. طعم‌های اصیل گیلان</span><span class="en">5. The Traditional Flavors of Gilan</span></h2>
-<div class="tiles">
-<article class="tile">
-<h3>میرزا قاسمی</h3>
-<p><span class="fa">غذایی با بادمجان کبابی، سیر، گوجه‌فرنگی و تخم‌مرغ.</span><span class="en">A dish made with roasted eggplant, garlic, tomatoes, and eggs.</span></p>
-</article>
-<article class="tile">
-<h3>باقلا قاتق</h3>
-<p><span class="fa">خوراک محلی با باقلا، شوید و سیر که معمولاً با برنج سرو می‌شود.</span><span class="en">A local fava-bean dish with dill and garlic, usually served with rice.</span></p>
-</article>
-<article class="tile">
-<h3>ترش‌تره</h3>
-<p><span class="fa">خوراکی ترش‌مزه با سبزی‌های محلی و چاشنی‌های گوناگون.</span><span class="en">A tangy local dish made with herbs and regional seasonings.</span></p>
-</article>
-<article class="tile">
-<h3>اناربیج</h3>
-<p><span class="fa">خورشی محلی با گردو، سبزی و طعمی ترش و متمایز.</span><span class="en">A regional stew made with walnuts and herbs, known for its tangy flavor.</span></p>
-</article>
-<article class="tile">
-<h3>کباب ترش</h3>
-<p><span class="fa">کبابی با چاشنی‌های ترش محلی، معمولاً با گردو و سبزی‌های معطر.</span><span class="en">Grilled meat marinated with tangy local seasonings, often including walnuts and herbs.</span></p>
-</article>
-<article class="tile">
-<h3>رشته‌خشکار</h3>
-<p><span class="fa">شیرینی سنتی تهیه‌شده از رشته‌های نازک خمیری و مغز گردو و ادویه.</span><span class="en">A traditional sweet made from fine pastry strands, walnuts, and spices.</span></p>
-</article>
-<article class="tile">
-<h3>کلوچه فومن</h3>
-<p><span class="fa">شیرینی مشهور فومن با لایه‌ای از خمیر و مغزی معطر.</span><span class="en">Fuman's well-known pastry, made with dough and a fragrant filling.</span></p>
-</article>
-<article class="tile">
-<h3>کال‌کباب</h3>
-<p><span class="fa">چاشنی محلی با بادمجان کبابی، گردو و سبزی‌های معطر.</span><span class="en">A local relish made with roasted eggplant, walnuts, and aromatic herbs.</span></p>
-</article>
-<article class="tile">
-<h3>حلواهای محلی</h3>
-<p><span class="fa">انواع شیرینی و حلوا در شهرها و روستاهای گیلان با دستورهای بومی تهیه می‌شوند.</span><span class="en">Local sweets and halva are prepared across Gilan using regional recipes.</span></p>
-</article>
-</div>
-</section>
-<section id="products">
-<h2><span class="fa">۶. محصولات محلی و کشاورزی</span><span class="en">6. Local Products and Agriculture</span></h2>
-<div class="tiles">
-<article class="tile">
-<h3><span class="fa">چای لاهیجان</span><span class="en">Lahijan Tea</span></h3>
-<p><span class="fa">چای از محصولات شناخته‌شده گیلان و بخشی از چشم‌انداز باغ‌های منطقه است.</span><span class="en">Tea is one of Gilan's best-known products and shapes the region's garden landscapes.</span></p>
-</article>
-<article class="tile">
-<h3><span class="fa">برنج گیلان</span><span class="en">Gilan Rice</span></h3>
-<p><span class="fa">کشت برنج در شالیزارهای پربار، بخشی مهم از اقتصاد و فرهنگ غذایی استان است.</span><span class="en">Rice cultivation in fertile paddies is an important part of the province's economy and food culture.</span></p>
-</article>
-<article class="tile">
-<h3><span class="fa">زیتون رودبار</span><span class="en">Rudbar Olives</span></h3>
-<p><span class="fa">رودبار به باغ‌های زیتون و فرآورده‌های گوناگون آن شهرت دارد.</span><span class="en">Rudbar is known for its olive groves and a variety of olive products.</span></p>
-</article>
-<article class="tile">
-<h3><span class="fa">عسل و فرآورده‌های محلی</span><span class="en">Honey and Local Products</span></h3>
-<p><span class="fa">عسل و محصولات بومی دیگر نیز بخشی از تنوع تولید و سوغات منطقه را تشکیل می‌دهند.</span><span class="en">Honey and other local goods contribute to the region's varied produce and souvenirs.</span></p>
-</article>
-</div>
-</section>
-<section id="sources">
-<h2><span class="fa">۷. منابع و مطالعه بیشتر</span><span class="en">7. Sources and Further Reading</span></h2>
-<p><span class="fa">برای آشنایی بیشتر با پوشش، صنایع‌دستی و فرهنگ غذایی گیلان، می‌توانید منابع زیر را بررسی کنید:</span><span class="en">Explore the following sources to learn more about Gilan's clothing, handicrafts, and food culture:</span></p>
-<ul class="source-list">
-<li>
-<a href="https://www.iranicaonline.org/articles/clothing-xxii/" rel="noopener" target="_blank">
-          Encyclopaedia Iranica — Clothing in the Caspian region
-        </a>
-</li>
-<li>
-<a href="https://www.iranicaonline.org/articles/gilan-xxi-cooking/" rel="noopener" target="_blank">
-          Encyclopaedia Iranica — Cooking in Gilan
-        </a>
-</li>
-<li>
-<a href="https://www.iranicaonline.org/articles/gilan-xx/" rel="noopener" target="_blank">
-          Encyclopaedia Iranica — Gilan and its handicrafts
-        </a>
-</li>
-<li>
-<a href="https://visitiran.ir/en/handicraft/Chador-Shab" rel="noopener" target="_blank">
-          Visit Iran — Chador-Shab weaving
-        </a>
-</li>
-<li>
-<a href="https://visitiran.ir/en/destination/qasemabad" rel="noopener" target="_blank">
-          Visit Iran — Qasemabad
-        </a>
-</li>
-<li>
-<a href="https://visitiran.ir/en/province/gilan-province" rel="noopener" target="_blank">
-          Visit Iran — Gilan Province
-        </a>
-</li>
-</ul>
-<p class="note"><span class="fa">این صفحه بخشی از یک پروژه هنری و فرهنگی است. اطلاعات پوشش و سنت‌های محلی ممکن است بر اساس منطقه، نسل و منابع تاریخی تفاوت داشته باشد.</span><span class="en">This page is part of an art and cultural project. Clothing and local traditions may vary by region, generation, and historical source.</span></p>
-</section>
-<div style="text-align:center"><a class="back" href="index.html"><span class="fa">بازگشت به صفحه اصلی</span><span class="en">Back to Home</span></a></div>
-</main>
-<footer>
+</style></head><body><div class="site-header"><div class="header-main">
+<a class="brand" href="index.html"><span class="brand-mark">ه</span><span class="fa">ایران، هزار رنگ</span><span class="en">Iran, a Thousand Colors</span></a>
+<nav aria-label="منوی اصلی" class="main-menu"><div class="dropdown" id="homeDropdown"><button aria-expanded="false" class="dropbtn" type="button"><span class="fa">صفحه اصلی</span><span class="en">Home</span></button><div class="dropdown-content"><a href="regions.html"><span class="fa">صفحه مناطق | استان‌ها</span><span class="en">Regions | Provinces</span></a><a href="gallery-3d.html"><span class="fa">گالری سه‌بعدی</span><span class="en">3D Gallery</span></a><a href="hezar-rang-cinematic-entry-final.html"><span class="fa">گالری حضوری</span><span class="en">Physical Exhibition</span></a></div></div><a href="regions.html#about"><span class="fa">درباره نمایشگاه</span><span class="en">About the Exhibition</span></a><a href="regions.html#team"><span class="fa">عوامل پروژه</span><span class="en">Project Team</span></a><a href="regions.html#contact"><span class="fa">تماس با ما</span><span class="en">Contact Us</span></a></nav>
+<div class="header-tools"><span class="visit-counter"><span class="fa">بازدید</span><span class="en">Visits</span><strong id="visitCount">—</strong></span><button class="lang-switch" id="langSwitch" type="button">FA | EN</button></div></div>
+<div class="province-nav"><div class="province-nav-inner"><a href="qazvin.html"><span class="fa">← استان قبلی</span><span class="en">← Previous Province</span></a><span><span class="fa">۰۲ | گیلان</span><span class="en">02 | Gilan</span></span><a href="mazandaran.html"><span class="fa">استان بعدی →</span><span class="en">Next Province →</span></a><a class="map-shortcut" href="index.html"><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a></div></div></div><header class="hero"><div class="eyebrow"><span class="fa">ایران، هزار رنگ | روایت تصویری پوشش زنان ایران</span><span class="en">Iran, A Thousand Colors | A visual story of women's dress in Iran</span></div><h1><span class="fa">گیلان؛ سرزمین باران، جنگل و فرهنگ‌های رنگارنگ</span><span class="en">Gilan: سرزمین باران، جنگل و فرهنگ‌های رنگارنگ</span></h1><p class="subtitle"><span class="fa">سفری تصویری میان پوشش زنان، روستاها، تاریخ، طبیعت و فرهنگ بومی گیلان</span><span class="en">A visual journey through women's dress, villages, history, nature and local culture in Gilan</span></p><p><span class="fa">گیلان در کرانه جنوبی دریای خزر، با جلگه‌های سرسبز، کوهپایه‌های البرز، جنگل‌ها، شالیزارها و روستاهای پراکنده شناخته می‌شود. پیوند زندگی مردم با باران، آب، کشاورزی، دریا و جنگل در معماری، خوراک، پوشاک و آیین‌های محلی بازتاب یافته است.</span><span class="en">گیلان در کرانه جنوبی دریای خزر، با جلگه‌های سرسبز، کوهپایه‌های البرز، جنگل‌ها، شالیزارها و روستاهای پراکنده شناخته می‌شود. پیوند زندگی مردم با باران، آب، کشاورزی، دریا و جنگل در معماری، خوراک، پوشاک و آیین‌های محلی بازتاب یافته است.</span></p></header><nav class="page-nav"><a href="#art"><span class="fa">تصویر استان</span><span class="en">Province artwork</span></a><a href="#clothing"><span class="fa">پوشش زنان</span><span class="en">Women’s dress</span></a><a href="#villages"><span class="fa">روستاها و زندگی بومی</span><span class="en">Villages</span></a><a href="#history"><span class="fa">تاریخ و طبیعت</span><span class="en">History & nature</span></a><a href="#food"><span class="fa">خوراکی‌ها</span><span class="en">Local food</span></a><a href="#products"><span class="fa">هنرها و محصولات بومی</span><span class="en">Local crafts</span></a><a href="#sources"><span class="fa">منابع</span><span class="en">Sources</span></a></nav><main><section id="art"><h2><span class="fa">۱. روایت تصویری گیلان</span><span class="en">1. Visual Story of Gilan</span></h2><div class="art-grid"><div><div class="art-image" style="max-width:330px;height:290px;display:grid;place-items:center;background:#f2e9d8;border:1px dashed #b9a783;cursor:default"><span class="fa">جای پوستر استان<br/>تصویر در آینده اضافه می‌شود</span><span class="en">Province poster placeholder<br/>Image to be added later</span></div><p class="caption"><span class="fa">جایگاه رزروشده پوستر اختصاصی استان</span><span class="en">Reserved space for the province artwork</span></p></div><div><p><span class="fa">گیلان در کرانه جنوبی دریای خزر، با جلگه‌های سرسبز، کوهپایه‌های البرز، جنگل‌ها، شالیزارها و روستاهای پراکنده شناخته می‌شود. پیوند زندگی مردم با باران، آب، کشاورزی، دریا و جنگل در معماری، خوراک، پوشاک و آیین‌های محلی بازتاب یافته است.</span><span class="en">گیلان در کرانه جنوبی دریای خزر، با جلگه‌های سرسبز، کوهپایه‌های البرز، جنگل‌ها، شالیزارها و روستاهای پراکنده شناخته می‌شود. پیوند زندگی مردم با باران، آب، کشاورزی، دریا و جنگل در معماری، خوراک، پوشاک و آیین‌های محلی بازتاب یافته است.</span><br/><span class="fa">پوستر و لیبل اختصاصی این استان هنوز در این صفحه قرار نگرفته‌اند؛ جایگاه آن‌ها حفظ شده تا پس از آماده‌شدن تصاویر، بدون تغییر ساختار صفحه اضافه شوند.</span><span class="en">The dedicated poster and label are not yet available on this page. Their spaces are reserved so they can be added later without changing the page structure.</span></p></div></div><p class="section-note"><span class="fa">این بخش تنها بخشی از روایت تصویری استان گیلان است و همه جلوه‌های فرهنگی آن را دربرنمی‌گیرد.</span><span class="en">This section is only one part of Gilan's visual story and does not cover every cultural expression.</span></p></section><section id="clothing"><h2><span class="fa">۲. پوشش زنان گیلان</span><span class="en">2. Women's Dress in Gilan</span></h2><div class="art-grid"><div><div class="art-image" style="max-width:250px;height:290px;display:grid;place-items:center;background:#f2e9d8;border:1px dashed #b9a783;cursor:default"><span class="fa">جای لیبل پوشاک<br/>تصویر در آینده اضافه می‌شود</span><span class="en">Clothing label placeholder<br/>Image to be added later</span></div><p class="caption"><span class="fa">جایگاه رزروشده لیبل پوشاک و اطلاعات استان</span><span class="en">Reserved space for the clothing and information label</span></p></div><div><p><span class="fa">پوشاک سنتی زنان گیلان یک الگوی یکسان و ثابت در سراسر استان ندارد. رنگ‌های زنده، دامن‌های چین‌دار و چندلایه، جلیقه یا تن‌پوش‌های کوتاه، روسری و سربندهای محلی در بسیاری از بازنمایی‌های پوشاک گیلانی دیده می‌شوند. شکل و نام اجزای لباس در نواحی جلگه‌ای، کوهپایه‌ای و شرق و غرب استان تفاوت دارد؛ بنابراین نسبت‌دادن یک ترکیب واحد به همه زنان گیلان دقیق نیست.</span><span class="en">پوشاک سنتی زنان گیلان یک الگوی یکسان و ثابت در سراسر استان ندارد. رنگ‌های زنده، دامن‌های چین‌دار و چندلایه، جلیقه یا تن‌پوش‌های کوتاه، روسری و سربندهای محلی در بسیاری از بازنمایی‌های پوشاک گیلانی دیده می‌شوند. شکل و نام اجزای لباس در نواحی جلگه‌ای، کوهپایه‌ای و شرق و غرب استان تفاوت دارد؛ بنابراین نسبت‌دادن یک ترکیب واحد به همه زنان گیلان دقیق نیست.</span></p><div class="tiles"><article class="tile"><h3><span class="fa">قاسم‌آباد و چادرشب</span><span class="en">قاسم‌آباد و چادرشب</span></h3><p><span class="fa">چادرشب‌بافی قاسم‌آباد از شناخته‌شده‌ترین سنت‌های نساجی گیلان است. پارچه‌های چهارخانه و رنگین آن در گذشته کاربردهای گوناگون روزمره داشته و امروز نیز به‌عنوان دست‌بافته‌ای هویت‌مند شناخته می‌شود.</span><span class="en">چادرشب‌بافی قاسم‌آباد از شناخته‌شده‌ترین سنت‌های نساجی گیلان است. پارچه‌های چهارخانه و رنگین آن در گذشته کاربردهای گوناگون روزمره داشته و امروز نیز به‌عنوان دست‌بافته‌ای هویت‌مند شناخته می‌شود.</span></p></article><article class="tile"><h3><span class="fa">دامن‌های چین‌دار</span><span class="en">دامن‌های چین‌دار</span></h3><p><span class="fa">دامن‌های پرچین و چندلایه از عناصر شاخص در تصویر رایج لباس محلی زنان گیلان‌اند؛ اما رنگ، تعداد لایه‌ها و ترکیب آن با بالاپوش و سربند در نواحی مختلف یکسان نیست.</span><span class="en">دامن‌های پرچین و چندلایه از عناصر شاخص در تصویر رایج لباس محلی زنان گیلان‌اند؛ اما رنگ، تعداد لایه‌ها و ترکیب آن با بالاپوش و سربند در نواحی مختلف یکسان نیست.</span></p></article><article class="tile"><h3><span class="fa">سربند و روسری</span><span class="en">سربند و روسری</span></h3><p><span class="fa">شیوه بستن روسری و سربند، همراه با رنگ و نقش پارچه، در آراستگی پوشش محلی اهمیت دارد. برای ثبت نام‌های بومی هر نوع سربند باید به مستندات همان شهرستان و روایت افراد محلی رجوع کرد.</span><span class="en">شیوه بستن روسری و سربند، همراه با رنگ و نقش پارچه، در آراستگی پوشش محلی اهمیت دارد. برای ثبت نام‌های بومی هر نوع سربند باید به مستندات همان شهرستان و روایت افراد محلی رجوع کرد.</span></p></article></div></div></div><p class="section-note"><span class="fa">مطالب این بخش، بخشی از معرفی پوشش زنان استان گیلان است؛ برای شناخت کامل‌تر، پوشاک هر منطقه باید جداگانه و با بررسی منابع معتبر و روایت‌های محلی مطالعه شود.</span><span class="en">This section is one part of the introduction to women's dress in Gilan. Each area should be studied separately through reliable sources and local accounts.</span></p></section><section id="villages"><h2><span class="fa">۳. روستاها و زندگی بومی</span><span class="en">3. Villages and Local Life</span></h2><p><span class="fa">از روستاهای جلگه‌ای و شالیزاری تا آبادی‌های کوهستانی و جنگلی، سکونتگاه‌های گیلان با محیط طبیعی پیوند نزدیکی دارند. خانه‌های روستایی، بام‌های متناسب با بارندگی، انبارهای برنج، باغ‌های چای و مسیرهای دسترسی به جنگل، بخشی از سیمای فرهنگی استان‌اند.</span><span class="en">از روستاهای جلگه‌ای و شالیزاری تا آبادی‌های کوهستانی و جنگلی، سکونتگاه‌های گیلان با محیط طبیعی پیوند نزدیکی دارند. خانه‌های روستایی، بام‌های متناسب با بارندگی، انبارهای برنج، باغ‌های چای و مسیرهای دسترسی به جنگل، بخشی از سیمای فرهنگی استان‌اند.</span></p><div class="tiles"><article class="tile"><h3><span class="fa">شرق گیلان؛ لاهیجان و لنگرود</span><span class="en">شرق گیلان؛ لاهیجان و لنگرود</span></h3><p><span class="fa">باغ‌های چای، شالیزارها، بازارهای محلی و روستاهای کوهپایه‌ای در شکل‌گیری اقتصاد و چشم‌انداز فرهنگی این ناحیه نقش دارند.</span><span class="en">باغ‌های چای، شالیزارها، بازارهای محلی و روستاهای کوهپایه‌ای در شکل‌گیری اقتصاد و چشم‌انداز فرهنگی این ناحیه نقش دارند.</span></p></article><article class="tile"><h3><span class="fa">غرب گیلان؛ تالش و آستارا</span><span class="en">غرب گیلان؛ تالش و آستارا</span></h3><p><span class="fa">ناحیه تالش با تنوع زبانی و فرهنگی، دامنه‌های جنگلی و پیوند کوه و دریا شناخته می‌شود. معرفی پوشاک و آیین‌ها در این محدوده باید با توجه به تنوع گروه‌های محلی انجام شود.</span><span class="en">ناحیه تالش با تنوع زبانی و فرهنگی، دامنه‌های جنگلی و پیوند کوه و دریا شناخته می‌شود. معرفی پوشاک و آیین‌ها در این محدوده باید با توجه به تنوع گروه‌های محلی انجام شود.</span></p></article><article class="tile"><h3><span class="fa">قاسم‌آباد</span><span class="en">قاسم‌آباد</span></h3><p><span class="fa">قاسم‌آباد به‌ویژه با چادرشب‌بافی و دست‌بافته‌های رنگین شناخته می‌شود؛ این هنر نمونه‌ای از پیوند مهارت زنان، مواد بومی و اقتصاد خانوار است.</span><span class="en">قاسم‌آباد به‌ویژه با چادرشب‌بافی و دست‌بافته‌های رنگین شناخته می‌شود؛ این هنر نمونه‌ای از پیوند مهارت زنان، مواد بومی و اقتصاد خانوار است.</span></p></article></div><p class="section-note"><span class="fa">این مطالب بخشی از معرفی روستاها و شیوه زندگی در استان است؛ برای تکمیل آن باید به روستاهای بیشتری مراجعه و روایت ساکنان ثبت شود.</span><span class="en">This is a partial introduction to village life; further work should document more villages and residents’ accounts.</span></p></section><section id="history"><h2><span class="fa">۴. تاریخ، معماری و طبیعت</span><span class="en">4. History, Architecture and Nature</span></h2><p><span class="fa">گیلان در مسیرهای ارتباطی کرانه خزر و گذرگاه‌های منتهی به فلات ایران جای داشته است. رشت، لاهیجان، فومن، بندرانزلی و شهرهای دیگر هر یک لایه‌هایی از تاریخ شهری، تجارت، کشاورزی و فرهنگ منطقه را بازتاب می‌دهند. جنگل‌های هیرکانی، تالاب‌ها و جلگه ساحلی نیز از عناصر مهم میراث طبیعی استان‌اند.</span><span class="en">گیلان در مسیرهای ارتباطی کرانه خزر و گذرگاه‌های منتهی به فلات ایران جای داشته است. رشت، لاهیجان، فومن، بندرانزلی و شهرهای دیگر هر یک لایه‌هایی از تاریخ شهری، تجارت، کشاورزی و فرهنگ منطقه را بازتاب می‌دهند. جنگل‌های هیرکانی، تالاب‌ها و جلگه ساحلی نیز از عناصر مهم میراث طبیعی استان‌اند.</span></p><p class="section-note"><span class="fa">این بخش تنها نمونه‌هایی از تاریخ و طبیعت استان را معرفی می‌کند و جایگزین بررسی میدانی آثار و مناطق مختلف نیست.</span><span class="en">This section presents selected aspects of the province’s history and nature, not a substitute for field study.</span></p></section><section id="food"><h2><span class="fa">۵. خوراک‌ها و طعم‌های محلی</span><span class="en">5. Local Foods and Flavors</span></h2><p><span class="fa">خوراک گیلانی از تنوع سبزی‌های محلی، سیر، گردو، ماهی، برنج و محصولات باغی بهره می‌گیرد. غذاهایی مانند میرزا قاسمی، باقلاقاتق، ترش‌تره، اناربیج و انواع ماهی‌خوراک در معرفی آشپزی استان شناخته‌شده‌اند؛ دستور و مواد اولیه آن‌ها ممکن است از شهری به شهر دیگر تفاوت داشته باشد.</span><span class="en">خوراک گیلانی از تنوع سبزی‌های محلی، سیر، گردو، ماهی، برنج و محصولات باغی بهره می‌گیرد. غذاهایی مانند میرزا قاسمی، باقلاقاتق، ترش‌تره، اناربیج و انواع ماهی‌خوراک در معرفی آشپزی استان شناخته‌شده‌اند؛ دستور و مواد اولیه آن‌ها ممکن است از شهری به شهر دیگر تفاوت داشته باشد.</span></p><p class="section-note"><span class="fa">خوراک‌های معرفی‌شده بخشی از تنوع غذایی استان هستند؛ دستورها و نام‌ها ممکن است در هر منطقه و خانواده تفاوت داشته باشند.</span><span class="en">These foods represent only part of the province’s culinary diversity; recipes and names may vary by area and family.</span></p></section><section id="products"><h2><span class="fa">۶. هنرها، صنایع دستی و محصولات بومی</span><span class="en">6. Crafts and Local Products</span></h2><p><span class="fa">برنج، چای، زیتون، بادام‌زمینی، ابریشم و فرآورده‌های باغی در اقتصاد و هویت خوراکی گیلان جایگاه دارند. رشتی‌دوزی، حصیربافی، چادرشب‌بافی، سفال و دست‌ساخته‌های چوبی نیز از هنرها و صنایع دستی قابل معرفی استان‌اند.</span><span class="en">برنج، چای، زیتون، بادام‌زمینی، ابریشم و فرآورده‌های باغی در اقتصاد و هویت خوراکی گیلان جایگاه دارند. رشتی‌دوزی، حصیربافی، چادرشب‌بافی، سفال و دست‌ساخته‌های چوبی نیز از هنرها و صنایع دستی قابل معرفی استان‌اند.</span></p><p class="section-note"><span class="fa">این معرفی، فهرستی کامل از هنرها و محصولات استان نیست؛ ثبت استادکاران و شیوه‌های تولید هر منطقه نیازمند پژوهش مستقل است.</span><span class="en">This is not a complete inventory; documenting artisans and local production methods requires further research.</span></p></section><section id="sources"><h2><span class="fa">۷. منابع و مسیر پژوهش</span><span class="en">7. Sources and Further Research</span></h2><p><span class="fa">برای تدوین این معرفی از پژوهش‌های مرتبط با پوشاک و فرهنگ بومی و منابع معرفی میراث طبیعی و صنایع دستی استفاده شده است. جزئیات محلی باید با اسناد میدانی و منابع تخصصی تکمیل شوند.</span><span class="en">This introduction draws on research about local clothing and culture, alongside sources on natural heritage and crafts. Local details should be expanded through field documentation and specialist sources.</span></p><ul class="source-list"><li><a href="https://isnac.ir/XFKC-KZKGA" target="_blank" rel="noopener">پژوهش پوشاک سنتی زنان گیلان</a></li><li><a href="https://www.iranicaonline.org/articles/gilan-xx/" target="_blank" rel="noopener">دانشنامه ایرانیکا؛ صنایع دستی گیلان</a></li><li><a href="https://tasnimnews.ir/fa/news/1405/09/01/3754541/" target="_blank" rel="noopener">گزارش گردشگری کشاورزی و روستاهای گیلان</a></li></ul><p class="section-note"><span class="fa">منابع زیر نقطه شروع پژوهش‌اند و برای انتشار نهایی، بررسی متن کامل و ارجاع دقیق به هر ادعا ضروری است.</span><span class="en">The sources below are starting points; final publication requires checking full texts and matching each claim to its source.</span></p></section><section id="continuing-research" class="closing-note"><h2><span class="fa">ادامه روایت این سرزمین</span><span class="en">The Story Continues</span></h2><p><span class="fa">این صفحه گوشه‌ای از پوشاک، زندگی روستایی، تاریخ، خوراک و هنرهای گیلان را معرفی می‌کند. برای شناخت دقیق‌تر هر منطقه باید به شهرستان‌ها و روستاها وارد شد، منابع مردم‌نگارانه را بررسی کرد و روایت ساکنان و هنرمندان محلی را شنید.</span><span class="en">این صفحه گوشه‌ای از پوشاک، زندگی روستایی، تاریخ، خوراک و هنرهای گیلان را معرفی می‌کند. برای شناخت دقیق‌تر هر منطقه باید به شهرستان‌ها و روستاها وارد شد، منابع مردم‌نگارانه را بررسی کرد و روایت ساکنان و هنرمندان محلی را شنید.</span></p></section><div class="map-return"><a href="index.html">⌖ <span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a></div></main><footer>
 <div><span class="fa">هنرمند و خالق آثار: مریم ساعی</span><span class="en">Artist and creator: Maryam Saei</span></div>
 <div><span class="fa">طراحی وب‌سایت و پژوهش فرهنگی: مرجان ساعی</span><span class="en">Website design and cultural research: Marjan Saei</span></div>
+<div class="footer-contact"><a href="tel:09109572003"><span class="fa">تماس: ۰۹۱۰۹۵۷۲۰۰۳</span><span class="en">Phone: 09109572003</span></a><span><span class="fa">اینستاگرام: به‌زودی</span><span class="en">Instagram: Coming soon</span></span></div>
+<div class="license-reserve" aria-label="فضای رزرو شده برای مشخصات مجوز"></div>
+<div class="copyright-note"><span class="fa">تمامی حقوق مادی و معنوی آثار هنری، تصاویر و محتوای اختصاصی نمایشگاه «ایران، هزار رنگ» محفوظ است. هرگونه کپی‌برداری، بازنشر، انتشار، اقتباس یا استفاده بدون اجازه کتبی صاحبان حقوق اثر ممنوع است.</span><span class="en">All material and intellectual rights to the original artworks, images, and exhibition content of “Iran, A Thousand Colors” are reserved. Copying, republication, distribution, adaptation, or use without written permission from the rights holders is prohibited.</span></div>
 <div style="margin-top:8px">© Iran, a Thousand Colors</div>
-</footer>
-<script>
+</footer><dialog class="image-viewer" id="imageViewer"><button type="button" id="closeViewer" aria-label="Close">×</button><img id="viewerImage" alt="نمایش بزرگ تصویر"/></dialog><script>
 const langSwitch = document.getElementById("langSwitch");
 langSwitch.addEventListener("click", () => {
   const english = !document.body.classList.contains("english");
@@ -332,6 +155,21 @@ langSwitch.addEventListener("click", () => {
   document.documentElement.dir = english ? "ltr" : "rtl";
   langSwitch.textContent = english ? "FA | EN" : "FA | EN";
 });
+
+// بزرگ‌نمایی تصویر پوستر و لیبل با کلیک؛ فایل اصلی دست‌نخورده می‌ماند.
+const imageViewer = document.getElementById("imageViewer");
+const viewerImage = document.getElementById("viewerImage");
+document.querySelectorAll(".zoomable").forEach((img) => {
+  img.addEventListener("click", () => {
+    viewerImage.src = img.currentSrc || img.src;
+    viewerImage.alt = img.alt;
+    imageViewer.showModal();
+  });
+});
+document.getElementById("closeViewer").addEventListener("click", () => imageViewer.close());
+imageViewer.addEventListener("click", (event) => { if (event.target === imageViewer) imageViewer.close(); });
+
+// شمارنده مشترک بازدید پس از اتصال سرویس شمارش سایت فعال می‌شود؛ عدد ساختگی نمایش داده نمی‌شود.
 
 const homeDropdown = document.getElementById("homeDropdown");
 const homeButton = homeDropdown.querySelector(".dropbtn");
@@ -353,7 +191,7 @@ if (window.matchMedia("(max-width:850px)").matches) {
   const menuButton = document.createElement("button");
   menuButton.type = "button";
   menuButton.className = "mobile-menu-button";
-  menuButton.setAttribute("aria-label", "Open menu");
+  menuButton.setAttribute("aria-label", "باز و بسته کردن منو");
   menuButton.innerHTML = "☰";
   menuButton.style.cssText = "order:2;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:9px;width:40px;height:38px;font-size:20px";
   document.querySelector(".header-main").insertBefore(menuButton, menu);
@@ -362,6 +200,4 @@ if (window.matchMedia("(max-width:850px)").matches) {
     menuButton.setAttribute("aria-expanded", String(opened));
   });
 }
-</script>
-</body>
-</html>
+</script></body></html>
