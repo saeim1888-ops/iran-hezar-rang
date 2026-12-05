@@ -268,7 +268,7 @@ const cities=[
 ["قزوین","Qazvin","gallery-posters/qazvin.webp",43,43,"qazvin.html"],
 ["گیلان","Gilan","gallery-posters/gilan.webp",43,34,"gilan.html"],
 ["مازندران","Mazandaran","gallery-posters/mazandaran.webp",49,38,"mazandaran.html"],
-["گلستان","Golestan","gallery-posters/golestan.webp",59,36,"turkmen-sahra.html"],
+["گلستان","Golestan","gallery-posters/golestan.webp",59,36,"golestan.html"],
 ["سمنان","Semnan","gallery-posters/semnan.webp",57,48,"semnan.html"],
 ["خراسان شمالی","North Khorasan","gallery-posters/khorasan-shomali.webp",70,37,"khorasan-shomali.html"],
 ["خراسان جنوبی","South Khorasan","gallery-posters/khorasan-jonubi.webp",76,57,"khorasan-jonubi.html"],
@@ -277,7 +277,7 @@ const cities=[
 ["کرمان","Kerman","",69,67,"kerman.html"],
 ["یزد","Yazd","gallery-posters/yazd.webp",58,65,"yazd.html"],
 ["اصفهان","Isfahan","gallery-posters/isfahan.webp",48,61,"isfahan.html"],
-["شیراز","Shiraz","gallery-posters/fars.webp",43,77,"fars.html"],
+["فارس","Fars","gallery-posters/fars.webp",43,77,"fars.html"],
 ["بوشهر","Bushehr","gallery-posters/bushehr.webp",34,83,"bushehr.html"],
 ["کهگیلویه و بویراحمد","Kohgiluyeh and Boyer-Ahmad","",37,72,"kohgiluyeh-boyerahmad.html"],
 ["چهارمحال و بختیاری","Chaharmahal and Bakhtiari","gallery-posters/chaharmahal.webp",39,62,"chaharmahal.html"],
@@ -571,11 +571,12 @@ function focusSelectedPoster(){const shortPanel=document.getElementById('focusSh
   lookX=p.side<0?-7.32:7.32;lookY=3.45;lookZ=p.z;
   camera.fov=51;
  }else{
-  targetX=p.side<0?-2.45:2.45;targetY=3.35;targetZ=p.z-p.side*1.15;
-  lookX=p.side<0?-7.10:7.10;lookY=3.25;lookZ=p.z;
-  camera.fov=51;
+  // دسکتاپ: دوربین دقیقاً روبه‌روی سطح تابلو قرار می‌گیرد تا هیچ بخشی از پوستر از زاویه دید خارج نشود.
+  targetX=p.side*2.55;targetY=3.45;targetZ=p.z;
+  lookX=p.side*7.32;lookY=3.45;lookZ=p.z;
+  camera.fov=44;
  }
- camera.updateProjectionMatrix();moving=true;requestSceneRender();show('');$('hint').hidden=true;$('focusCity').textContent=cities[selected][lang==='fa'?0:1];$('focusOver').textContent=lang==='fa'?'تابلوی انتخاب‌شده':'Selected artwork';if(!cities[selected][2]){showFocusArtwork(selected);$('focusDesc').textContent=lang==='fa'?'روایت تصویری این استان در حال آماده‌سازی است. به‌زودی با ما همراه باشید.':'The visual story of this province is being prepared. Coming soon.';}else{$('focusDesc').textContent=(lang==='fa'?(approvedSlogans[selected]?approvedSlogans[selected]+'\n\n':'')+(provinceStories[selected]||('این استان بخشی از تنوع فرهنگی و طبیعی ایران است و پوشش زنان آن، پیوندی با آداب و زندگی بومی منطقه دارد.'))+'\n\nبرای دیدن روایت کامل و جاذبه‌های منطقه، دکمهٔ «مشاهدهٔ توضیحات شهر» را بزنید.':'Explore '+cities[selected][1]+'. '+(provinceStories[selected]||'Discover the local culture, women’s clothing and traditions of this region.')+' Select “View city story” for the full regional guide.');}$('detailBtn').textContent=lang==='fa'?'مشاهدهٔ توضیحات شهر':'View city story';$('detailBtn').hidden=!cities[selected][2];$('focusPrev').textContent=lang==='fa'?'تابلوی قبلی':'Previous artwork';$('focusNext').textContent=lang==='fa'?'تابلوی بعدی':'Next artwork';$('focusMapBtn').textContent=lang==='fa'?'بازگشت به نقشهٔ سفر':'Back to travel map';$('focusHallBtn').textContent=lang==='fa'?'بازگشت به انتخاب مسیر':'Back to route selection';$('focusResumeBtn').textContent=lang==='fa'?'بازگشت به مسیر پیاده‌روی':'Return to gallery walk';setTimeout(()=>{if(mode==='focus')show('posterFocusOverlay')},1900)}
+ camera.updateProjectionMatrix();moving=true;requestSceneRender();show('');$('hint').hidden=true;$('focusCity').textContent=cities[selected][lang==='fa'?0:1];$('focusOver').textContent=lang==='fa'?'تابلوی انتخاب‌شده':'Selected artwork';if(!cities[selected][2]){showFocusArtwork(selected);$('focusDesc').textContent=lang==='fa'?'روایت تصویری این استان در حال آماده‌سازی است. به‌زودی با ما همراه باشید.':'The visual story of this province is being prepared. Coming soon.';}else{$('focusDesc').textContent=(lang==='fa'?(approvedSlogans[selected]?approvedSlogans[selected]+'\n\n':'')+(provinceStories[selected]||('این استان بخشی از تنوع فرهنگی و طبیعی ایران است و پوشش زنان آن، پیوندی با آداب و زندگی بومی منطقه دارد.'))+'\n\nبرای دیدن روایت کامل و جاذبه‌های منطقه، دکمهٔ «مشاهدهٔ توضیحات شهر» را بزنید.':'Explore '+cities[selected][1]+'. '+(provinceStories[selected]||'Discover the local culture, women’s clothing and traditions of this region.')+' Select “View city story” for the full regional guide.');}$('detailBtn').textContent=lang==='fa'?'مشاهدهٔ توضیحات شهر':'View city story';$('detailBtn').hidden=!cities[selected][5];$('focusPrev').textContent=lang==='fa'?'تابلوی قبلی':'Previous artwork';$('focusNext').textContent=lang==='fa'?'تابلوی بعدی':'Next artwork';$('focusMapBtn').textContent=lang==='fa'?'بازگشت به نقشهٔ سفر':'Back to travel map';$('focusHallBtn').textContent=lang==='fa'?'بازگشت به انتخاب مسیر':'Back to route selection';$('focusResumeBtn').textContent=lang==='fa'?'بازگشت به مسیر پیاده‌روی':'Return to gallery walk';setTimeout(()=>{if(mode==='focus')show('posterFocusOverlay')},1900)}
 const approvedSlogans={
 0:'نقش دیروز، رنگ امروز',1:'باران که می‌بارد، رنگ‌ها می‌رویند',2:'از جنگل تا دریا، ترانه‌ای رنگین',3:'هم‌نشینی قوم‌ها، شکوه نقش‌ها',4:'از کویر تا جنگل، روایت رنگ‌ها',5:'رنگ اقوام، نوای دوتار',6:'نقش‌های ماندگار، رنگ‌های کویر',7:'سوزن‌دوزی بلوچ، روایت صبر و شکوه',8:'رنگ دریا، نقش آفتاب',9:'از ارگ تا کویر، شکوه هنر',10:'بادگیرها و رنگ‌های ماندگار',11:'نقش جهان، نقش زندگی',12:'از ایل قشقایی تا باغ‌های شیراز',13:'آفتاب جنوب، رنگ دریا',14:'در پناه زاگرس، به رنگ زندگی',15:'شکوه کوچ، رنگ‌های زاگرس',16:'از رودهای کهن تا نخلستان‌های جنوب',17:'بلوط‌زاران زاگرس، نقش‌های ماندگار',18:'گلونی، رنگ سربلند زاگرس',19:'نقش دست‌ها، میراث خاک',20:'عطر گلاب، شکوه نقش و نگار',21:'از هگمتانه تا لالجین، رنگ تاریخ',22:'نغمه تنبور، شکوه نقش کردی',23:'اورامانات، آواز رنگ‌ها',24:'رنگ کوهستان، روایت دریاچه',25:'رنگِ کوهستان، نوای عاشیقی',26:'دامنه سبلان، ترانه رنگ‌ها',27:'درخشش نقره، شکوه نقش‌های ماندگار',28:'تهران، تلاقی تاریخ و زندگی امروز'
 };
@@ -585,7 +586,7 @@ function setWalkProgress(value){
  walkProgress=Math.max(0,Math.min(cities.length-1,value));
  selected=Math.round(walkProgress);preloadNearbyPosters(selected);
  $('cityName').textContent=cities[selected][lang==='fa'?0:1];
- $('hint').textContent=lang==='fa'?`ایستگاه ${selected+1} از ۲۹ · با اسکرول در سالن حرکت کنید`:`Stop ${selected+1} of 29 · Scroll to walk`;
+ $('hint').textContent=lang==='fa'?`ایستگاه ${selected+1} از ${cities.length} · با اسکرول در سالن حرکت کنید`:`Stop ${selected+1} of ${cities.length} · Scroll to walk`;
  // اسکرول، دوربین را نرم و پیوسته در امتداد محور سالن حرکت می‌دهد؛ نه به سمت تابلوها
  moveCamera(32-walkProgress*3.8,0);
 }
@@ -634,12 +635,12 @@ function goCity(i){
  $('cityName').textContent=cities[selected][lang==='fa'?0:1];
  // دوربین در مرکز راهرو می‌ماند و با فاصلهٔ ثابت از قاب‌ها عبور می‌کند.
  moveCamera(32-selected*3.8,0);
- if(lang==='fa')$('hint').textContent=`ایستگاه ${selected+1} از ۲۹ · با اسکرول حرکت کنید`;
- else $('hint').textContent=`Stop ${selected+1} of 29 · Scroll to walk`;
+ if(lang==='fa')$('hint').textContent=`ایستگاه ${selected+1} از ${cities.length} · با اسکرول حرکت کنید`;
+ else $('hint').textContent=`Stop ${selected+1} of ${cities.length} · Scroll to walk`;
 }
 function next(){goCity((selected+1)%cities.length)}
 function previous(){goCity((selected-1+cities.length)%cities.length)}
-function renderMap(){loadProvinceMap();loadPosterTexture(selected);const pins=$('pins'),list=$('cityList');pins.innerHTML='';list.innerHTML='';cities.forEach((c,i)=>{let b=document.createElement('button');b.className='pin'+(i===selected?' sel':'');const geo=destinationCoords[i]||[53,33];b.style.left=((geo[0]-44)/20*100)+'%';b.style.top=((40-geo[1])/15*100)+'%';b.title=c[lang==='fa'?0:1];b.setAttribute('aria-label',b.title);b.innerHTML='<span class="pinName">'+c[lang==='fa'?0:1]+'</span>';b.onclick=()=>{selected=i;renderMap();focusSelectedPoster()};pins.appendChild(b);let row=document.createElement('button');row.className='city'+(i===selected?' sel':'');row.textContent=(i+1)+'. '+c[lang==='fa'?0:1];row.onclick=()=>{selected=i;renderMap();focusSelectedPoster()};list.appendChild(row)})}
+function renderMap(){loadProvinceMap();loadPosterTexture(selected);const pins=$('pins'),list=$('cityList');pins.innerHTML='';list.innerHTML='';cities.forEach((c,i)=>{let b=document.createElement('button');b.className='pin'+(i===selected?' sel':'');const geo=destinationCoords[i]||[53,33];b.style.left=((geo[0]-44)/20*100)+'%';b.style.top=((40-geo[1])/15*100)+'%';b.title=c[lang==='fa'?0:1];b.setAttribute('aria-label',b.title);b.innerHTML='<span class="pinName">'+c[lang==='fa'?0:1]+'</span>';b.onclick=()=>{selected=i;renderMap();focusSelectedPoster()};pins.appendChild(b);let row=document.createElement('button');row.className='city'+(i===selected?' sel':'');row.textContent=c[lang==='fa'?0:1];row.onclick=()=>{selected=i;renderMap();focusSelectedPoster()};list.appendChild(row)})}
 function openMap(){if(mode!=='map')mapReturnMode=mode;mode='map';renderMap();show('mapOverlay')}
 function backHall(){mode='hall';moveCamera(31);show('hallOverlay')}
 function closeMap(){if(mapReturnMode==='walk'){mode='walk';show('walk');moveCamera(32-selected*3.8,0);$('cityName').textContent=cities[selected][lang==='fa'?0:1]}else if(mapReturnMode==='focus'){focusSelectedPoster()}else{backHall()}}
