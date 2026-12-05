@@ -4,11 +4,12 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="کاشان؛ روایت تصویری پوشش زنان، روستاها، تاریخ، طبیعت و خوراک محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
-<title>کاشان | ایران، هزار رنگ</title>
+<meta content="استان مرکزی؛ اراک؛ روایت تصویری پوشش زنان، روستاها، تاریخ، طبیعت و خوراک محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
+<title>استان مرکزی؛ اراک | ایران، هزار رنگ</title>
 <style>
 :root{--cream:#f8f1e3;--paper:#fffaf0;--olive:#596447;--dark:#292b25;--gold:#b08b48;--rust:#b94e27;--teal:#245b60;--line:#dfd2b9}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{overflow-x:hidden}
 body{margin:0;background:var(--cream);color:var(--dark);font-family:Tahoma,Arial,sans-serif;line-height:1.95}
 a{color:inherit;text-decoration:none}
 
@@ -48,6 +49,31 @@ a{color:inherit;text-decoration:none}
   min-width:72px
 }
 .province-nav{background:#153f3b;color:#fff4df;padding:8px 16px}
+.map-shortcut{display:inline-flex;align-items:center;gap:7px;background:#b08b48;color:#fffaf0!important;padding:7px 14px!important;border-radius:20px;font-weight:700}
+.header-tools{display:flex;align-items:center;gap:10px;order:1}
+.visit-counter{display:inline-flex;align-items:center;gap:6px;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:30px;padding:7px 11px;font-size:11px;white-space:nowrap}
+.visit-counter strong{font-size:13px}
+.mobile-menu-button{display:none}
+.art-grid{grid-template-columns:minmax(0, .72fr) minmax(0,1.28fr);gap:26px}
+.art-grid>div:first-child{text-align:center}
+.art-grid img,.art-image{width:100%;max-width:330px;max-height:430px;object-fit:contain;margin-inline:auto;cursor:zoom-in}
+#art .art-image{max-width:330px;max-height:290px}
+#clothing .art-image{max-width:250px;max-height:340px}
+#art .art-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.closing-note{background:linear-gradient(135deg,#f7efdf,#fffaf0);border:1px solid #d8c6a5;border-right:4px solid #b08b48}
+.closing-note p{font-size:14px;line-height:2.2}
+.section-note{margin:18px 0 0;padding:10px 13px;border-right:3px solid #b08b48;background:#f7efdf;border-radius:8px;color:#756b58;font-size:11px;line-height:2.1}
+body.english .section-note{border-right:0;border-left:3px solid #b08b48}
+.map-return{display:flex;justify-content:center;margin:12px auto 28px}
+.map-return a{display:inline-flex;align-items:center;gap:9px;background:#153f3b;color:#fff4df;padding:12px 24px;border-radius:28px;font-weight:700;box-shadow:0 5px 15px #153f3b22}
+.footer-contact{margin:14px auto 8px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.footer-contact a{color:#245b60;text-decoration:underline;text-underline-offset:3px}
+.license-reserve{width:min(340px,90%);height:48px;margin:15px auto 8px;border:1px dashed #b9a783;border-radius:8px;background:#f2e9d8}
+.copyright-note{max-width:900px;margin:12px auto;padding:12px 16px;border-top:1px solid #d1c2a6;font-size:11px;line-height:2.1}
+.image-viewer{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);max-height:92vh}
+.image-viewer::backdrop{background:#17130fe8}
+.image-viewer img{display:block;max-width:90vw;max-height:88vh;object-fit:contain;border-radius:8px}
+.image-viewer button{position:absolute;top:8px;left:8px;border:0;border-radius:50%;width:38px;height:38px;background:#fff;color:#222;font-size:23px;cursor:pointer}
 .province-nav-inner{
   max-width:1200px;margin:auto;display:flex;align-items:center;
   justify-content:center;gap:20px;flex-wrap:wrap
@@ -88,22 +114,31 @@ footer{text-align:center;padding:25px 16px;background:#e9dec9;color:#5d584b;font
 body.english .quote{border-right:0;border-left:3px solid var(--gold)}body.english ul{padding-right:0;padding-left:22px}
 body.english .dropdown-content{right:auto;left:0}
 @media(max-width:850px){
+ .mobile-menu-button{display:block;flex:0 0 auto}
  .header-main{min-height:66px;padding:9px 14px;flex-wrap:wrap;gap:10px}
- .brand{font-size:14px;order:1}
+ .brand{font-size:14px;order:2}
  .brand-mark{width:35px;height:35px;font-size:17px}
- .lang-switch{order:3;margin-inline-start:0}
- .main-menu{display:none;order:3;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
+ .header-tools{order:1;margin-inline-start:auto;gap:6px}
+ .visit-counter{font-size:10px;padding:6px 8px}
+ .lang-switch{order:2;margin-inline-start:0;padding:8px 10px;min-width:65px}
+ .main-menu{display:none;order:4;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
  .main-menu.mobile-open{display:flex}
  .main-menu>a,.dropbtn{display:block;width:100%;padding:11px 12px;text-align:right;white-space:normal}
  html[dir="ltr"] .main-menu>a,html[dir="ltr"] .dropbtn{text-align:left}
  .dropdown-content{position:static;min-width:0;margin:0 10px 7px;box-shadow:none;background:#f0dfc1}
  .dropdown.open .dropdown-content{display:block}
- .hero{margin:18px 12px;padding:30px 17px}
+ .hero{margin:18px 12px;padding:26px 17px}
  .page-nav{padding:8px 12px}
  main{padding:0 12px 28px}
  section{padding:19px}
  .art-grid,.tiles{grid-template-columns:1fr}
- .province-nav-inner{gap:10px;font-size:11px}
+ .art-grid img,.art-image{max-width:min(78vw,300px);max-height:360px}
+ #art .art-image{max-height:250px}
+ #clothing .art-image{max-height:300px}
+ .province-nav-inner{gap:8px;font-size:11px}
+ .province-nav a,.province-nav span{font-size:11px}
+ .map-return a{width:100%;justify-content:center}
+ .footer-contact{gap:8px 16px}
 }
 @media(min-width:851px){
  .main-menu{display:flex!important}
@@ -132,18 +167,19 @@ body.english .dropdown-content{right:auto;left:0}
 <a href="regions.html#team"><span class="fa">عوامل پروژه</span><span class="en">Project Team</span></a>
 <a href="regions.html#contact"><span class="fa">تماس با ما</span><span class="en">Contact Us</span></a>
 </nav>
-<button class="lang-switch" id="langSwitch" type="button">FA | EN</button>
+<div class="header-tools"><span class="visit-counter" aria-label="شمارنده بازدیدکنندگان"><span class="fa">بازدید</span><span class="en">Visits</span><strong id="visitCount">—</strong></span><button class="lang-switch" id="langSwitch" type="button">FA | EN</button></div>
 </div>
 <div class="province-nav"><div class="province-nav-inner">
-<a href="isfahan.html"><span class="fa">← اصفهان</span><span class="en">← Isfahan</span></a>
-<span><span class="fa">کاشان</span><span class="en">Kashan</span></span>
-<a href="hamedan.html"><span class="fa">همدان →</span><span class="en">Hamedan →</span></a>
+<a href="lorestan.html"><span class="fa">← استان قبلی</span><span class="en">← Previous Province</span></a>
+<span><span class="fa">۲۰ | استان مرکزی؛ اراک</span><span class="en">20 | Markazi Province: Arak</span></span>
+<a href="kashan.html"><span class="fa">استان بعدی →</span><span class="en">Next Province →</span></a>
+<a class="map-shortcut" href="index.html"><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a>
 </div></div>
 </div>
 <header class="hero"><div class="eyebrow"><span class="fa">ایران، هزار رنگ | روایت تصویری پوشش زنان ایران</span><span class="en">Iran, A Thousand Colors | A visual story of women's dress in Iran</span></div>
-<h1><span class="fa">کاشان</span><span class="en">Kashan</span></h1>
-<p class="slogan"><span class="fa">عطر گل، شکوه تاریخ</span><span class="en">The Fragrance of Roses, the Glory of History</span></p>
-<p class="subtitle"><span class="fa">شهر گل و گلاب، خانه‌های تاریخی و هنرهای اصیل</span><span class="en">City of Roses, Historic Houses and Traditional Arts</span></p></header>
+<h1><span class="fa">استان مرکزی؛ اراک؛ روایت تاریخ، هنر و زندگی</span><span class="en">Markazi Province: Arak: A Story of History, Art and Life</span></h1>
+<p class="subtitle"><span class="fa">از دشت‌های فراهان تا کوهستان‌های سربلند؛ روایتی از تاریخ، هنر و زندگی در استان مرکزی</span><span class="en">A visual journey through women's dress, local communities, history, nature, and regional flavors.</span></p>
+<p><span class="fa">استان مرکزی در میانه ایران، از دشت‌ها و روستاهای کشاورزی تا نواحی کوهستانی و شهرهای تاریخی گسترده شده است. اراک، فراهان، تفرش، آشتیان، ساوه، خمین و دیگر نواحی هر یک بخشی از این تنوع فرهنگی و طبیعی را شکل می‌دهند.</span><span class="en">استان مرکزی در میانه ایران، از دشت‌ها و روستاهای کشاورزی تا نواحی کوهستانی و شهرهای تاریخی گسترده شده است. اراک، فراهان، تفرش، آشتیان، ساوه، خمین و دیگر نواحی هر یک بخشی از این تنوع فرهنگی و طبیعی را شکل می‌دهند.</span></p></header>
 <nav class="page-nav">
 <a href="#art"><span class="fa">اثر هنری</span><span class="en">Artwork</span></a>
 <a href="#clothing"><span class="fa">پوشش زنان</span><span class="en">Women's clothing</span></a>
@@ -153,408 +189,23 @@ body.english .dropdown-content{right:auto;left:0}
 <a href="#products"><span class="fa">محصولات بومی</span><span class="en">Local products</span></a>
 <a href="#sources"><span class="fa">منابع</span><span class="en">Sources</span></a>
 </nav>
-<main>
-<section id="art"><h2><span class="fa">۱. تصویر کاشان؛ عطر گل و شکوه تاریخ</span><span class="en">1. Kashan in Art: Roses and Historic Grandeur</span></h2>
-<div class="art-grid"><div><img alt="پوستر فرهنگی کاشان در نمایشگاه ایران هزار رنگ" class="art-image" src="kashan.png"/><p class="caption"><span class="fa">پوستر کاشان از مجموعه «ایران، هزار رنگ»</span><span class="en">Kashan poster from “Iran, A Thousand Colors”</span></p></div><div><p><span class="fa">کاشان از شهرهای تاریخی استان اصفهان و در حاشیه کویر مرکزی ایران است. خانه‌های تاریخی، باغ‌های ایرانی، بازار قدیمی، آیین گلاب‌گیری و هنرهای سنتی، چهره فرهنگی این سرزمین را شکل داده‌اند.</span><span class="en">Kashan is a historic city in Isfahan Province, near the central Iranian desert. Historic houses, Persian gardens, the old bazaar, rosewater distillation and traditional crafts shape its cultural identity.</span></p><div class="quote"><span class="fa">از گلستان‌های بهاری تا خانه‌های خاموش کویری، کاشان روایت پیوند طبیعت، هنر و زندگی است.</span><span class="en">From spring rose gardens to quiet desert houses, Kashan tells a story of nature, art and life.</span></div></div></div></section>
-<section id="clothing"><h2><span class="fa">۲. پوشش زنان کاشان؛ از شهر تا روستا</span><span class="en">2. Women’s Dress in Kashan: From City to Village</span></h2><div class="art-grid"><div><img alt="لیبل تصویری معرفی پوشش زنان و فرهنگ کاشان" class="art-image" src="province-labels/kashan-label.webp"/ loading="lazy decoding="async"<p class="caption"><span class="fa">لیبل اختصاصی کاشان؛ راهنمای تصویری فرهنگ منطقه</span><span class="en">Kashan exhibition label: a visual guide to regional culture</span></p></div><div><p class="fa">
-      پوشاک سنتی زنان در منطقه کاشان با توجه به دوره تاریخی،
-      محل زندگی و شیوه زندگی خانواده‌ها تفاوت داشته است.
-      در گذشته، پیراهن‌های بلند، شلوارهای گشاد، چارقد و پوشش‌های
-      محلی سر در میان زنان منطقه رواج داشته‌اند.
-    </p><p class="fa">
-      یکی از نمونه‌های شناخته‌شده پوشاک محلی این ناحیه را می‌توان
-      در روستای ابیانه مشاهده کرد. لباس زنان ابیانه با پیراهن‌های
-      بلند و رنگارنگ، پارچه‌های گل‌دار، دامن‌های چین‌دار و چارقدهای
-      سنتی شناخته می‌شود. این پوشش بخشی از هویت فرهنگی و تصویری
-      متمایز این روستاست.
-    </p><p class="fa">
-      پوشاک ابیانه را نباید نماینده تمام زنان کاشان دانست؛
-      زیرا پوشش سنتی در روستاها و محله‌های مختلف منطقه
-      ویژگی‌های متفاوتی داشته است.
-    </p><p class="en">
-      Traditional women's clothing in the Kashan region has varied
-      according to historical period, location and lifestyle.
-      Long dresses, loose trousers and traditional head coverings
-      were among the garments worn in the past.
-      The nearby village of Abyaneh is especially known for its
-      colorful floral dresses, gathered skirts and traditional scarves.
-      Abyaneh's clothing represents the village's distinct identity
-      rather than all women's clothing in Kashan.
-    </p><div class="tiles">
-<div class="tile">
-<h3>
-<span class="fa">پیراهن بلند</span>
-<span class="en">Long Dress</span>
-</h3>
-<p class="fa">
-          پیراهن‌های بلند از اجزای شناخته‌شده پوشاک سنتی زنان
-          در برخی نواحی منطقه بوده‌اند.
-        </p>
-<p class="en">
-          Long dresses were a recognizable element of traditional
-          women's clothing in parts of the region.
-        </p>
-</div>
-<div class="tile">
-<h3>
-<span class="fa">دامن چین‌دار</span>
-<span class="en">Gathered Skirt</span>
-</h3>
-<p class="fa">
-          دامن‌های پرچین و رنگارنگ، به‌ویژه در پوشش سنتی زنان ابیانه،
-          جلوه‌ای شاخص دارند.
-        </p>
-<p class="en">
-          Full, colorful skirts are a distinctive feature
-          of traditional Abyaneh women's clothing.
-        </p>
-</div>
-<div class="tile">
-<h3>
-<span class="fa">چارقد و روسری</span>
-<span class="en">Traditional Headscarf</span>
-</h3>
-<p class="fa">
-          پوشش سر با طرح‌ها و رنگ‌های گوناگون، بخشی از ترکیب
-          لباس سنتی زنان منطقه است.
-        </p>
-<p class="en">
-          Headscarves in different patterns and colors
-          complete traditional outfits.
-        </p>
-</div>
-<div class="tile">
-<h3>
-<span class="fa">پارچه‌های گل‌دار</span>
-<span class="en">Floral Fabrics</span>
-</h3>
-<p class="fa">
-          پارچه‌های نقش‌دار و گل‌دار در پوشاک سنتی ابیانه
-          از عناصر بصری برجسته هستند.
-        </p>
-<p class="en">
-          Patterned and floral fabrics are prominent
-          visual elements of Abyaneh traditional clothing.
-        </p>
-</div>
-</div></div></div></section>
-<section id="villages"><h2><span class="fa">۳. روستاها و نواحی فرهنگی کاشان</span><span class="en">3. Kashan’s Villages and Cultural Areas</span></h2><div><div class="tiles">
-<div class="tile">
-<h3>ابیانه</h3>
-<p class="fa">
-          روستایی تاریخی با معماری سرخ‌رنگ، پوشاک سنتی زنان،
-          گویش محلی و آیین‌های فرهنگی ماندگار.
-        </p>
-<p class="en">
-          A historic village known for its red architecture,
-          traditional women's clothing, local dialect and customs.
-        </p>
-</div>
-<div class="tile">
-<h3>قمصر</h3>
-<p class="fa">
-          از مراکز شناخته‌شده گل محمدی و گلاب‌گیری
-          و دارای آیین‌های مرتبط با برداشت گل.
-        </p>
-<p class="en">
-          A well-known center of Damask rose cultivation
-          and traditional rosewater production.
-        </p>
-</div>
-<div class="tile">
-<h3>نیاسر</h3>
-<p class="fa">
-          منطقه‌ای با باغ‌ها، چشمه‌ها، آبشار و آثار تاریخی
-          که طبیعت و تاریخ را در کنار هم دارد.
-        </p>
-<p class="en">
-          An area of gardens, springs, waterfalls and historic sites.
-        </p>
-</div>
-<div class="tile">
-<h3>برزک</h3>
-<p class="fa">
-          از نواحی کوهستانی اطراف کاشان با باغ‌ها،
-          محصولات کشاورزی و طبیعت دیدنی.
-        </p>
-<p class="en">
-          A mountainous area near Kashan known for its gardens,
-          agricultural products and scenic landscapes.
-        </p>
-</div>
-</div></div></section>
-<section id="history"><h2><span class="fa">۴. تاریخ، معماری، طبیعت و آیین‌ها</span><span class="en">4. History, Architecture, Nature and Traditions</span></h2><div><div class="tiles">
-<div class="tile">
-<h3>باغ فین</h3>
-<p class="fa">
-          باغی تاریخی با معماری ایرانی، آبراه‌ها و درختان کهن
-          که در فهرست میراث جهانی یونسکو ثبت شده است.
-        </p>
-<p class="en">
-          A historic Persian garden with water channels and ancient trees,
-          listed as a UNESCO World Heritage Site.
-        </p>
-</div>
-<div class="tile">
-<h3>خانه طباطبایی‌ها</h3>
-<p class="fa">
-          خانه‌ای باشکوه از معماری دوره قاجار با حیاط‌های زیبا،
-          ارسی‌ها و تزئینات چشم‌نواز.
-        </p>
-<p class="en">
-          A magnificent Qajar-era house with beautiful courtyards,
-          stained-glass windows and intricate decoration.
-        </p>
-</div>
-<div class="tile">
-<h3>خانه بروجردی‌ها</h3>
-<p class="fa">
-          از نمونه‌های برجسته معماری خانه‌های تاریخی کاشان
-          با بادگیرها و نقاشی‌های ظریف.
-        </p>
-<p class="en">
-          A remarkable historic mansion known for its windcatchers
-          and delicate paintings.
-        </p>
-</div>
-<div class="tile">
-<h3>مسجد و مدرسه آقابزرگ</h3>
-<p class="fa">
-          مجموعه‌ای تاریخی با معماری متناسب با اقلیم کویری
-          و حیاط فرورفته و فضای چشمگیر.
-        </p>
-<p class="en">
-          A historic mosque and school with architecture
-          adapted to the desert climate.
-        </p>
-</div>
-<div class="tile">
-<h3>تپه سیلک</h3>
-<p class="fa">
-          محوطه‌ای باستانی و ارزشمند که از سکونتگاه‌های
-          کهن فلات ایران به شمار می‌رود.
-        </p>
-<p class="en">
-          An important archaeological site and one of the
-          ancient settlements of the Iranian plateau.
-        </p>
-</div>
-<div class="tile">
-<h3>بازار تاریخی کاشان</h3>
-<p class="fa">
-          بازاری قدیمی با راسته‌ها، تیمچه‌ها، کارگاه‌ها
-          و جلوه‌هایی از تجارت و هنر سنتی.
-        </p>
-<p class="en">
-          A historic bazaar with traditional passageways,
-          caravanserais, workshops and craft shops.
-        </p>
-</div>
-</div><p class="fa">
-      گلاب‌گیری از شناخته‌شده‌ترین آیین‌های فرهنگی و اقتصادی منطقه کاشان است.
-      در فصل بهار، برداشت گل محمدی و تبدیل آن به گلاب،
-      در شهرها و روستاهای اطراف کاشان انجام می‌شود.
-      این سنت علاوه بر اهمیت اقتصادی، بخشی از خاطره جمعی و
-      هویت فرهنگی مردم منطقه است.
-    </p><p class="fa">
-      آیین‌های مذهبی، مراسم محلی، هنرهای دستی و سنت‌های خانوادگی
-      نیز در حفظ هویت فرهنگی کاشان و روستاهای پیرامون آن نقش دارند.
-    </p><p class="en">
-      Rosewater distillation is one of the best-known cultural
-      and economic traditions of the Kashan region.
-      In spring, Damask roses are harvested and processed
-      in the surrounding towns and villages.
-      Religious ceremonies, local customs and traditional crafts
-      also contribute to the region's cultural identity.
-    </p></div></section>
-<section id="food"><h2><span class="fa">۵. خوراکی‌ها و شیرینی‌های کاشان</span><span class="en">5. Kashan’s Cuisine and Sweets</span></h2><div><div class="tiles">
-<div class="tile">
-<h3>
-<span class="fa">گوشت و لوبیا</span>
-<span class="en">Meat and Beans Stew</span>
-</h3>
-<p class="fa">
-          از غذاهای مشهور کاشان که با گوشت، لوبیا و سبزی‌های
-          معطر تهیه می‌شود.
-        </p>
-<p class="en">
-          A famous Kashani dish prepared with meat, beans
-          and aromatic herbs.
-        </p>
-</div>
-<div class="tile">
-<h3>
-<span class="fa">شفته نخودچی</span>
-<span class="en">Shofteh Nokhodchi</span>
-</h3>
-<p class="fa">
-          غذایی سنتی با ترکیبی از گوشت و نخودچی
-          که در سفره‌های محلی کاشان شناخته شده است.
-        </p>
-<p class="en">
-          A traditional dish made with meat and chickpea flour.
-        </p>
-</div>
-<div class="tile">
-<h3>
-<span class="fa">آبگوشت محلی</span>
-<span class="en">Traditional Abgoosht</span>
-</h3>
-<p class="fa">
-          از غذاهای خانگی و سنتی منطقه که با شیوه‌های
-          گوناگون پخته می‌شود.
-        </p>
-<p class="en">
-          A traditional home-style dish prepared in different local ways.
-        </p>
-</div>
-<div class="tile">
-<h3>
-<span class="fa">کباب زردک</span>
-<span class="en">Zardak Kebab</span>
-</h3>
-<p class="fa">
-          از خوراک‌های محلی منطقه با ترکیبات و دستورهای
-          متنوع خانوادگی.
-        </p>
-<p class="en">
-          A regional specialty with variations in family recipes.
-        </p>
-</div>
-</div><div class="tiles">
-<div class="tile">
-<h3>
-<span class="fa">باقلوا کاشان</span>
-<span class="en">Kashan Baklava</span>
-</h3>
-<p class="fa">
-          شیرینی سنتی با لایه‌های لطیف و مغزهای گوناگون
-          که در قنادی‌های کاشان تهیه می‌شود.
-        </p>
-<p class="en">
-          A traditional layered sweet filled with nuts.
-        </p>
-</div>
-<div class="tile">
-<h3>
-<span class="fa">قطاب</span>
-<span class="en">Ghotab</span>
-</h3>
-<p class="fa">
-          شیرینی مغزدار سنتی که در کنار دیگر شیرینی‌های
-          محلی در منطقه عرضه می‌شود.
-        </p>
-<p class="en">
-          A traditional filled pastry found among local sweets.
-        </p>
-</div>
-<div class="tile">
-<h3>
-<span class="fa">حاجی بادام</span>
-<span class="en">Haji Badam</span>
-</h3>
-<p class="fa">
-          شیرینی کوچک و سنتی با طعم بادام و بافتی ترد.
-        </p>
-<p class="en">
-          A small, crisp traditional almond-flavored sweet.
-        </p>
-</div>
-<div class="tile">
-<h3>
-<span class="fa">گلاب و عرقیات گیاهی</span>
-<span class="en">Rosewater and Herbal Distillates</span>
-</h3>
-<p class="fa">
-          از مشهورترین محصولات منطقه، به‌ویژه تولیدات قمصر و نیاسر.
-        </p>
-<p class="en">
-          Famous regional products, especially from Qamsar and Niasar.
-        </p>
-</div>
-</div></div></section>
-<section id="products"><h2><span class="fa">۶. صنایع‌دستی و هنرهای بومی</span><span class="en">6. Handicrafts and Traditional Arts</span></h2><div><div class="tiles">
-<div class="tile">
-<h3>
-<span class="fa">قالی‌بافی</span>
-<span class="en">Carpet Weaving</span>
-</h3>
-<p class="fa">
-          از هنرهای ریشه‌دار منطقه با طرح‌ها و نقش‌های سنتی.
-        </p>
-<p class="en">
-          A long-established craft featuring traditional patterns.
-        </p>
-</div>
-<div class="tile">
-<h3>
-<span class="fa">کاشی‌کاری</span>
-<span class="en">Tilework</span>
-</h3>
-<p class="fa">
-          هنر تزئینی مهم در معماری بناهای تاریخی کاشان.
-        </p>
-<p class="en">
-          An important decorative art in Kashan's historic architecture.
-        </p>
-</div>
-<div class="tile">
-<h3>
-<span class="fa">زری‌بافی و مخمل‌بافی</span>
-<span class="en">Silk and Velvet Weaving</span>
-</h3>
-<p class="fa">
-          از هنرهای نساجی ارزشمند که در پیشینه هنری کاشان جایگاه دارند.
-        </p>
-<p class="en">
-          Valuable textile traditions with an important place
-          in Kashan's artistic history.
-        </p>
-</div>
-<div class="tile">
-<h3>
-<span class="fa">گلاب‌گیری سنتی</span>
-<span class="en">Traditional Rosewater Distillation</span>
-</h3>
-<p class="fa">
-          مهارتی سنتی که با ابزارها و شیوه‌های بومی
-          در فصل برداشت گل انجام می‌شود.
-        </p>
-<p class="en">
-          A traditional skill practiced with local equipment
-          during the rose harvest season.
-        </p>
-</div>
-</div></div></section>
-<section id="sources"><h2><span class="fa">۷. منابع و مطالعه بیشتر</span><span class="en">7. Sources and Further Reading</span></h2><div><ul>
-<li>
-<a href="https://whc.unesco.org/" rel="noopener" target="_blank">
-          UNESCO World Heritage Centre
-        </a>
-</li>
-<li>
-<a href="https://ich.unesco.org/" rel="noopener" target="_blank">
-          UNESCO Intangible Cultural Heritage
-        </a>
-</li>
-<li>
-<a href="https://www.visitiran.ir/" rel="noopener" target="_blank">
-          Visit Iran
-        </a>
-</li>
-<li>
-<a href="https://www.isfahancht.ir/" rel="noopener" target="_blank">
-          اداره‌کل میراث فرهنگی، گردشگری و صنایع‌دستی استان اصفهان
-        </a>
-</li>
-</ul></div></section>
-<div style="text-align:center"><a class="back" href="index.html"><span class="fa">بازگشت به صفحه اصلی</span><span class="en">Back to Home</span></a></div>
-</main>
+<main><section id="art"><h2><span class="fa">۱. تصویر استان مرکزی؛ اراک؛ روایت یک سرزمین</span><span class="en">1. Visual Story of Markazi Province: Arak</span></h2><div class="art-grid"><div><div class="placeholder">جایگاه پوستر استان<small>مسیر تصویر: posters/arak.webp</small></div><p class="caption">اثر تصویری استان از مجموعه «ایران، هزار رنگ»</p></div><div><p>در روایت تصویری استان مرکزی می‌توان پیوند زندگی شهری اراک با میراث روستایی فراهان، تفرش و آشتیان، صنایع‌دستی و معماری تاریخی را کنار هم دید. پوستر اختصاصی این استان در این جایگاه قرار می‌گیرد.</p><div class="quote">هر پوشش و هر نقش، بخشی از حافظه زنده مردم این سرزمین است.</div><p class="small">این جایگاه برای پوستر اختصاصی استان در نظر گرفته شده است.</p></div></div><p class="section-note">این بخش تنها گوشه‌ای از روایت تصویری استان است و همه آثار، نمادها و جلوه‌های فرهنگی آن را دربرنمی‌گیرد.</p></section>
+<section id="clothing"><h2><span class="fa">۲. پوشش زنان استان مرکزی؛ اراک</span><span class="en">2. Women's Dress in Markazi Province: Arak</span></h2><div class="art-grid"><div><div class="placeholder">جایگاه لیبل استان<small>مسیر تصویر: province-labels/arak-label.webp</small></div><p class="caption">لیبل اختصاصی استان؛ راهنمای تصویری پوشش و فرهنگ محلی</p></div><div><p>پوشاک سنتی زنان در استان مرکزی یکدست نبوده و با جغرافیا، زبان و شیوه زندگی هر ناحیه تفاوت داشته است. در منابع آموزشی استان به گونه‌هایی از سربند و چارقد، روبند، شلیته، تنبان، چین‌وپاچین، کت و جلیقه اشاره شده است. برخی نام‌ها در نواحی ترک‌زبان یا روستایی کاربردهای محلی داشته‌اند؛ بنابراین نباید یک ترکیب پوششی را به همه زنان استان نسبت داد.</p><div class="tiles"><article class="tile"><h3>سرپوش‌ها و چارقد</h3><p>چارقد، روسری و گونه‌هایی از سربند در پوشش زنان مناطق مختلف دیده می‌شده‌اند. جنس پارچه، شیوه بستن و کاربرد آن‌ها تابع محل و موقعیت اجتماعی بوده است.</p></article><article class="tile"><h3>تن‌پوش‌های چندلایه</h3><p>در توصیف پوشاک قدیم، نام‌هایی مانند شلیته، تنبان، چین‌وپاچین، کت و جلیقه آمده است. شکل و ترکیب این اجزا در همه نواحی یکسان نبوده است.</p></article><article class="tile"><h3>پوشاک نواحی ترک‌زبان</h3><p>در برخی نواحی ترک‌زبان استان، نام‌ها و گونه‌های محلی متفاوتی برای پوشاک ثبت شده است. برای نسبت‌دادن هر نام به روستای مشخص، بررسی مردم‌نگارانه و تأیید محلی لازم است.</p></article></div></div></div><p class="section-note">مطالب این بخش، بخشی از تنوع پوشاک استان است؛ برای شناخت دقیق‌تر، پوشش هر منطقه و روستا باید جداگانه و با منابع معتبر و روایت‌های محلی بررسی شود.</p></section>
+<section id="villages"><h2><span class="fa">۳. روستاها و فرهنگ بومی</span><span class="en">3. Villages and Local Culture</span></h2><p>استان مرکزی در میانه ایران، از دشت‌ها و روستاهای کشاورزی تا نواحی کوهستانی و شهرهای تاریخی گسترده شده است. اراک، فراهان، تفرش، آشتیان، ساوه، خمین و دیگر نواحی هر یک بخشی از این تنوع فرهنگی و طبیعی را شکل می‌دهند.</p><div class="tiles"><article class="tile"><h3>فراهان</h3><p>دشت‌های فراهان با پیشینه کشاورزی، آبادی‌های تاریخی و پیوندهای فرهنگی دیرپا شناخته می‌شوند.</p></article><article class="tile"><h3>تفرش و آشتیان</h3><p>بافت‌های کوهپایه‌ای، خانه‌های قدیمی، باغ‌ها و شیوه‌های زندگی متناسب با اقلیم، چهره‌ای متفاوت از نواحی دشتی استان دارند.</p></article><article class="tile"><h3>ساوه و خمین</h3><p>باغداری، به‌ویژه انار در ساوه، و خاطره تاریخی و فرهنگی خمین بخشی از تنوع اجتماعی و اقتصادی استان را بازتاب می‌دهد.</p></article></div><p class="section-note">این معرفی گزیده‌ای از فرهنگ بومی استان است و برای تکمیل آن به پژوهش محلی و روایت ساکنان هر منطقه نیاز است.</p></section>
+<section id="history"><h2><span class="fa">۴. تاریخ، معماری و طبیعت</span><span class="en">4. History, Architecture and Nature</span></h2><p>استان مرکزی در مسیرهای ارتباطی میان فلات مرکزی و نواحی غربی ایران قرار داشته است. بازار تاریخی اراک، مجموعه‌های بافت قدیم، آثار و محوطه‌های تاریخی در نواحی مختلف استان و چشم‌اندازهای کوهستانی تفرش و شازند، لایه‌های گوناگون تاریخ و طبیعت این منطقه را نشان می‌دهند.</p><p class="section-note">این بخش تنها چند نمونه از میراث تاریخی و طبیعی استان را معرفی می‌کند؛ فهرست کامل آثار و جاذبه‌ها نیست.</p></section>
+<section id="food"><h2><span class="fa">۵. خوراک و طعم‌های محلی</span><span class="en">5. Local Food and Flavors</span></h2><p>خوراک استان از محصولات دشت و باغ، حبوبات، لبنیات و فرآورده‌های محلی تأثیر گرفته است. آش‌ها و غذاهای خانگی در شهرها و روستاهای استان تنوع دارند؛ نام و دستور هر خوراک ممکن است از یک شهرستان به شهرستان دیگر تفاوت داشته باشد.</p><p class="section-note">نام خوراک‌ها و شیوه تهیه آن‌ها ممکن است میان شهرها و روستاهای استان تفاوت داشته باشد.</p></section>
+<section id="products"><h2><span class="fa">۶. هنرها و محصولات بومی</span><span class="en">6. Local Crafts and Products</span></h2><p>فرش و قالی‌بافی، گیوه‌دوزی و بافت‌های سنتی، سفال و دیگر هنرهای دستی در برخی نواحی استان شناخته شده‌اند. انار ساوه و محصولات باغی و کشاورزی مناطق مختلف نیز بخشی از اقتصاد و هویت محلی را شکل می‌دهند.</p><p class="section-note">معرفی هنرها و محصولات در این صفحه گزیده است و برای ثبت نام استادکاران، کارگاه‌ها و شیوه‌های تولید به پژوهش تکمیلی نیاز دارد.</p></section>
+<section id="sources"><h2><span class="fa">۷. منابع و مطالعه بیشتر</span><span class="en">7. Sources and Further Reading</span></h2><p>منابع زیر نقطه شروعی برای مطالعه بیشتر درباره پوشاک، تاریخ و فرهنگ محلی هستند. برای نسخه نهایی نمایشگاه، منابع تخصصی هر بخش و پژوهش‌های میدانی نیز باید افزوده شوند.</p><ul class="source-list"><li><a href="https://dl.daneshchi.ir/file/chap-school/Markazi-10_Daneshchi.iR.pdf" rel="noopener" target="_blank">نوع پوشش سنتی مردم استان مرکزی؛ کتاب مطالعات اجتماعی استان</a></li><li><a href="https://vmic.ir/" rel="noopener" target="_blank">پایگاه میراث فرهنگی ناملموس ایران</a></li><li><a href="https://visitiran.ir/" rel="noopener" target="_blank">Visit Iran؛ معرفی جاذبه‌های ایران</a></li></ul><p class="small">ذکر نام یک منبع به معنی تأیید همه جزئیات این صفحه از سوی آن منبع نیست. نسبت‌دادن یک پوشش یا رسم به منطقه‌ای مشخص نیازمند منبع تخصصی یا تأیید محلی است.</p></section>
+<section id="continuing-research" class="closing-note"><h2><span class="fa">ادامه روایت این سرزمین</span><span class="en">The Story Continues</span></h2><p>مطالب ارائه‌شده در این صفحه، بخشی از روایت فرهنگی و تصویری استان مرکزی؛ اراک است. حتی در محدوده یک استان نیز میان شهرها و روستاها تفاوت‌های مهمی در پوشش، زبان، آیین‌ها، هنرهای محلی و شیوه زندگی وجود دارد. این مجموعه تلاشی برای معرفی گوشه‌ای از رنگارنگی و غنای فرهنگی این سرزمین است و همه ظرفیت‌ها و روایت‌های آن را در بر نمی‌گیرد. تکمیل این روایت نیازمند پژوهش میدانی، مراجعه به منابع معتبر و گفت‌وگو با آگاهان و ساکنان هر منطقه است.</p></section><div class="map-return"><a href="index.html"><span aria-hidden="true">⌖</span><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a></div></main>
 <footer>
 <div><span class="fa">هنرمند و خالق آثار: مریم ساعی</span><span class="en">Artist and creator: Maryam Saei</span></div>
 <div><span class="fa">طراحی وب‌سایت و پژوهش فرهنگی: مرجان ساعی</span><span class="en">Website design and cultural research: Marjan Saei</span></div>
+<div class="footer-contact"><a href="tel:09109572003"><span class="fa">تماس: ۰۹۱۰۹۵۷۲۰۰۳</span><span class="en">Phone: 09109572003</span></a><span><span class="fa">اینستاگرام: به‌زودی</span><span class="en">Instagram: Coming soon</span></span></div>
+<div class="license-reserve" aria-label="فضای رزرو شده برای مشخصات مجوز"></div>
+<div class="copyright-note"><span class="fa">تمامی حقوق مادی و معنوی آثار هنری، تصاویر و محتوای اختصاصی نمایشگاه «ایران، هزار رنگ» محفوظ است. هرگونه کپی‌برداری، بازنشر، انتشار، اقتباس یا استفاده بدون اجازه کتبی صاحبان حقوق اثر ممنوع است.</span><span class="en">All material and intellectual rights to the original artworks, images, and exhibition content of “Iran, A Thousand Colors” are reserved. Copying, republication, distribution, adaptation, or use without written permission from the rights holders is prohibited.</span></div>
 <div style="margin-top:8px">© Iran, a Thousand Colors</div>
 </footer>
+<dialog class="image-viewer" id="imageViewer"><button type="button" id="closeViewer" aria-label="Close">×</button><img id="viewerImage" alt="نمایش بزرگ تصویر"/></dialog>
 <script>
 const langSwitch = document.getElementById("langSwitch");
 langSwitch.addEventListener("click", () => {
@@ -564,6 +215,21 @@ langSwitch.addEventListener("click", () => {
   document.documentElement.dir = english ? "ltr" : "rtl";
   langSwitch.textContent = english ? "FA | EN" : "FA | EN";
 });
+
+// بزرگ‌نمایی تصویر پوستر و لیبل با کلیک؛ فایل اصلی دست‌نخورده می‌ماند.
+const imageViewer = document.getElementById("imageViewer");
+const viewerImage = document.getElementById("viewerImage");
+document.querySelectorAll(".zoomable").forEach((img) => {
+  img.addEventListener("click", () => {
+    viewerImage.src = img.currentSrc || img.src;
+    viewerImage.alt = img.alt;
+    imageViewer.showModal();
+  });
+});
+document.getElementById("closeViewer").addEventListener("click", () => imageViewer.close());
+imageViewer.addEventListener("click", (event) => { if (event.target === imageViewer) imageViewer.close(); });
+
+// شمارنده مشترک بازدید پس از اتصال سرویس شمارش سایت فعال می‌شود؛ عدد ساختگی نمایش داده نمی‌شود.
 
 const homeDropdown = document.getElementById("homeDropdown");
 const homeButton = homeDropdown.querySelector(".dropbtn");
@@ -585,7 +251,7 @@ if (window.matchMedia("(max-width:850px)").matches) {
   const menuButton = document.createElement("button");
   menuButton.type = "button";
   menuButton.className = "mobile-menu-button";
-  menuButton.setAttribute("aria-label", "Open menu");
+  menuButton.setAttribute("aria-label", "باز و بسته کردن منو");
   menuButton.innerHTML = "☰";
   menuButton.style.cssText = "order:2;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:9px;width:40px;height:38px;font-size:20px";
   document.querySelector(".header-main").insertBefore(menuButton, menu);
