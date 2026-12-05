@@ -1,14 +1,8 @@
 <!DOCTYPE html>
-
-<html dir="rtl" lang="fa">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="خوزستان؛ روایت تصویری پوشش زنان، فرهنگ عرب و بختیاری، روستاها، تاریخ، طبیعت و خوراکی‌های محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
-<title>خوزستان | ایران، هزار رنگ</title>
-<style>
+<html dir="rtl" lang="fa"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="روایت تصویری فرهنگ، پوشش زنان و جلوه‌های بومی استان خوزستان در نمایشگاه ایران، هزار رنگ."><title>خوزستان | ایران، هزار رنگ</title><style>
 :root{--cream:#f8f1e3;--paper:#fffaf0;--olive:#596447;--dark:#292b25;--gold:#b08b48;--rust:#b94e27;--teal:#245b60;--line:#dfd2b9}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{overflow-x:hidden}
 body{margin:0;background:var(--cream);color:var(--dark);font-family:Tahoma,Arial,sans-serif;line-height:1.95}
 a{color:inherit;text-decoration:none}
 
@@ -48,6 +42,31 @@ a{color:inherit;text-decoration:none}
   min-width:72px
 }
 .province-nav{background:#153f3b;color:#fff4df;padding:8px 16px}
+.map-shortcut{display:inline-flex;align-items:center;gap:7px;background:#b08b48;color:#fffaf0!important;padding:7px 14px!important;border-radius:20px;font-weight:700}
+.header-tools{display:flex;align-items:center;gap:10px;order:1}
+.visit-counter{display:inline-flex;align-items:center;gap:6px;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:30px;padding:7px 11px;font-size:11px;white-space:nowrap}
+.visit-counter strong{font-size:13px}
+.mobile-menu-button{display:none}
+.art-grid{grid-template-columns:minmax(0, .72fr) minmax(0,1.28fr);gap:26px}
+.art-grid>div:first-child{text-align:center}
+.art-grid img,.art-image{width:100%;max-width:330px;max-height:430px;object-fit:contain;margin-inline:auto;cursor:zoom-in}
+#art .art-image{max-width:330px;max-height:290px}
+#clothing .art-image{max-width:250px;max-height:340px}
+#art .art-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.closing-note{background:linear-gradient(135deg,#f7efdf,#fffaf0);border:1px solid #d8c6a5;border-right:4px solid #b08b48}
+.closing-note p{font-size:14px;line-height:2.2}
+.section-note{margin:18px 0 0;padding:10px 13px;border-right:3px solid #b08b48;background:#f7efdf;border-radius:8px;color:#756b58;font-size:11px;line-height:2.1}
+body.english .section-note{border-right:0;border-left:3px solid #b08b48}
+.map-return{display:flex;justify-content:center;margin:12px auto 28px}
+.map-return a{display:inline-flex;align-items:center;gap:9px;background:#153f3b;color:#fff4df;padding:12px 24px;border-radius:28px;font-weight:700;box-shadow:0 5px 15px #153f3b22}
+.footer-contact{margin:14px auto 8px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.footer-contact a{color:#245b60;text-decoration:underline;text-underline-offset:3px}
+.license-reserve{width:min(340px,90%);height:48px;margin:15px auto 8px;border:1px dashed #b9a783;border-radius:8px;background:#f2e9d8}
+.copyright-note{max-width:900px;margin:12px auto;padding:12px 16px;border-top:1px solid #d1c2a6;font-size:11px;line-height:2.1}
+.image-viewer{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);max-height:92vh}
+.image-viewer::backdrop{background:#17130fe8}
+.image-viewer img{display:block;max-width:90vw;max-height:88vh;object-fit:contain;border-radius:8px}
+.image-viewer button{position:absolute;top:8px;left:8px;border:0;border-radius:50%;width:38px;height:38px;background:#fff;color:#222;font-size:23px;cursor:pointer}
 .province-nav-inner{
   max-width:1200px;margin:auto;display:flex;align-items:center;
   justify-content:center;gap:20px;flex-wrap:wrap
@@ -88,188 +107,56 @@ footer{text-align:center;padding:25px 16px;background:#e9dec9;color:#5d584b;font
 body.english .quote{border-right:0;border-left:3px solid var(--gold)}body.english ul{padding-right:0;padding-left:22px}
 body.english .dropdown-content{right:auto;left:0}
 @media(max-width:850px){
+ .mobile-menu-button{display:block;flex:0 0 auto}
  .header-main{min-height:66px;padding:9px 14px;flex-wrap:wrap;gap:10px}
- .brand{font-size:14px;order:1}
+ .brand{font-size:14px;order:2}
  .brand-mark{width:35px;height:35px;font-size:17px}
- .lang-switch{order:3;margin-inline-start:0}
- .main-menu{display:none;order:3;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
+ .header-tools{order:1;margin-inline-start:auto;gap:6px}
+ .visit-counter{font-size:10px;padding:6px 8px}
+ .lang-switch{order:2;margin-inline-start:0;padding:8px 10px;min-width:65px}
+ .main-menu{display:none;order:4;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
  .main-menu.mobile-open{display:flex}
  .main-menu>a,.dropbtn{display:block;width:100%;padding:11px 12px;text-align:right;white-space:normal}
  html[dir="ltr"] .main-menu>a,html[dir="ltr"] .dropbtn{text-align:left}
  .dropdown-content{position:static;min-width:0;margin:0 10px 7px;box-shadow:none;background:#f0dfc1}
  .dropdown.open .dropdown-content{display:block}
- .hero{margin:18px 12px;padding:30px 17px}
+ .hero{margin:18px 12px;padding:26px 17px}
  .page-nav{padding:8px 12px}
  main{padding:0 12px 28px}
  section{padding:19px}
  .art-grid,.tiles{grid-template-columns:1fr}
- .province-nav-inner{gap:10px;font-size:11px}
+ .art-grid img,.art-image{max-width:min(78vw,300px);max-height:360px}
+ #art .art-image{max-height:250px}
+ #clothing .art-image{max-height:300px}
+ .province-nav-inner{gap:8px;font-size:11px}
+ .province-nav a,.province-nav span{font-size:11px}
+ .map-return a{width:100%;justify-content:center}
+ .footer-contact{gap:8px 16px}
 }
 @media(min-width:851px){
  .main-menu{display:flex!important}
 }
-</style>
-</head>
-<body>
-<div class="site-header">
-<div class="header-main">
-<a class="brand" href="index.html">
-<span class="brand-mark">ه</span>
-<span class="fa">ایران، هزار رنگ</span><span class="en">Iran, a Thousand Colors</span>
-</a>
-<nav aria-label="منوی اصلی" class="main-menu">
-<div class="dropdown" id="homeDropdown">
-<button aria-expanded="false" class="dropbtn" type="button">
-<span class="fa">صفحه اصلی</span><span class="en">Home</span>
-</button>
-<div class="dropdown-content">
-<a href="regions.html"><span class="fa">صفحه مناطق | استان‌ها</span><span class="en">Regions | Provinces</span></a>
-<a href="gallery-3d.html"><span class="fa">گالری سه‌بعدی</span><span class="en">3D Gallery</span></a>
-<a href="hezar-rang-cinematic-entry-final.html"><span class="fa">گالری حضوری</span><span class="en">Physical Exhibition</span></a>
-</div>
-</div>
-<a href="regions.html#about"><span class="fa">درباره نمایشگاه</span><span class="en">About the Exhibition</span></a>
-<a href="regions.html#team"><span class="fa">عوامل پروژه</span><span class="en">Project Team</span></a>
-<a href="regions.html#contact"><span class="fa">تماس با ما</span><span class="en">Contact Us</span></a>
-</nav>
-<button class="lang-switch" id="langSwitch" type="button">FA | EN</button>
-</div>
-<div class="province-nav"><div class="province-nav-inner">
-<a href="fars.html"><span class="fa">← فارس</span><span class="en">← Fars</span></a>
-<span><span class="fa">۱۱ | خوزستان</span><span class="en">11 | Khuzestan</span></span>
-<a href="kohgiluyeh-boyerahmad.html"><span class="fa">کهگیلویه و بویراحمد →</span><span class="en">Kohgiluyeh and Boyer-Ahmad →</span></a>
-</div></div>
-</div>
-<header class="hero">
-<div class="eyebrow"><span class="fa">گالری حضوری و آنلاین | ایران، هزار رنگ</span><span class="en">In-person and online exhibition | Iran, a Thousand Colors</span></div>
-<h1><span class="fa">خوزستان؛ سرزمین آب، آفتاب و تمدن</span><span class="en">Khuzestan: Land of Water, Sun, and Civilization</span></h1>
-<div class="slogan"><span class="fa">خوزستان؛ رنگِ رودها، گرمای جنوب و شکوه فرهنگ‌های کهن</span><span class="en">Khuzestan: The Colors of Rivers, Southern Warmth, and Ancient Cultures</span></div>
-<p><span class="fa">خوزستان در جنوب‌غرب ایران، سرزمینی از رودهای بزرگ، دشت‌های حاصل‌خیز، نخلستان‌ها و یادگارهای تمدن‌های کهن است. تنوع قومی و فرهنگی عرب، بختیاری، لر و دیگر جوامع این استان در پوشش، آیین‌ها، خوراک و هنرهای بومی آن بازتاب یافته است.</span><span class="en">In southwestern Iran, Khuzestan is a land of great rivers, fertile plains, palm groves, and traces of ancient civilizations. Its Arab, Bakhtiari, Lur, and other communities contribute to a rich cultural diversity reflected in clothing, traditions, food, and local arts.</span></p>
-</header>
-<nav class="page-nav">
-<a href="#art"><span class="fa">اثر هنری</span><span class="en">Artwork</span></a>
-<a href="#clothing"><span class="fa">پوشش زنان</span><span class="en">Women's clothing</span></a>
-<a href="#villages"><span class="fa">روستاها</span><span class="en">Villages</span></a>
-<a href="#history"><span class="fa">تاریخ و طبیعت</span><span class="en">History &amp; nature</span></a>
-<a href="#food"><span class="fa">خوراکی‌ها</span><span class="en">Local food</span></a>
-<a href="#products"><span class="fa">محصولات بومی</span><span class="en">Local products</span></a>
-<a href="#sources"><span class="fa">منابع</span><span class="en">Sources</span></a>
-</nav>
+
+.placeholder{min-height:190px;border:1px dashed #b9a783;border-radius:12px;background:#f2e9d8;display:grid;place-items:center;color:#88795f;text-align:center;padding:18px;font-size:13px}.placeholder small{display:block;font-size:11px}.template-hint{font-size:11px;color:#85775f;margin-top:8px}.tiles .tile{min-height:120px}
+</style></head><body>
+<div class="site-header"><div class="header-main">
+<a class="brand" href="index.html"><span class="brand-mark">ه</span><span class="fa">ایران، هزار رنگ</span><span class="en">Iran, a Thousand Colors</span></a>
+<nav aria-label="منوی اصلی" class="main-menu"><div class="dropdown" id="homeDropdown"><button aria-expanded="false" class="dropbtn" type="button"><span class="fa">صفحه اصلی</span><span class="en">Home</span></button><div class="dropdown-content"><a href="regions.html"><span class="fa">صفحه استان‌ها</span><span class="en">Provinces</span></a><a href="gallery-3d.html"><span class="fa">گالری سه‌بعدی</span><span class="en">3D Gallery</span></a><a href="hezar-rang-cinematic-entry-final.html"><span class="fa">گالری حضوری</span><span class="en">Physical Exhibition</span></a></div></div><a href="regions.html#about"><span class="fa">درباره نمایشگاه</span><span class="en">About</span></a><a href="regions.html#team"><span class="fa">عوامل پروژه</span><span class="en">Project Team</span></a><a href="regions.html#contact"><span class="fa">تماس با ما</span><span class="en">Contact</span></a></nav>
+<div class="header-tools"><span class="visit-counter"><span class="fa">بازدید</span><span class="en">Visits</span><strong id="visitCount">—</strong></span><button class="lang-switch" id="langSwitch" type="button">FA | EN</button></div></div>
+<div class="province-nav"><div class="province-nav-inner"><a href="chaharmahal.html"><span class="fa">← استان قبلی</span><span class="en">← Previous Province</span></a><span><span class="fa">۱۸ | خوزستان</span><span class="en">۱۸ | Khuzestan</span></span><a href="lorestan.html"><span class="fa">استان بعدی →</span><span class="en">Next Province →</span></a><a class="map-shortcut" href="index.html"><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a></div></div></div>
+<header class="hero"><div class="eyebrow"><span class="fa">ایران، هزار رنگ | روایت تصویری پوشش زنان ایران</span><span class="en">Iran, A Thousand Colors | A visual story of women's dress in Iran</span></div><h1><span class="fa">خوزستان؛ روایت تاریخ، هنر و زندگی</span><span class="en">Khuzestan: A Story of History, Art and Life</span></h1><p class="subtitle"><span class="fa">روایتی تصویری از پوشش زنان، رودهای بزرگ، نخلستان‌ها و میراث چندفرهنگی جنوب‌غرب ایران</span><span class="en">روایتی تصویری از پوشش زنان، رودهای بزرگ، نخلستان‌ها و میراث چندفرهنگی جنوب‌غرب ایران</span></p><p><span class="fa">خوزستان از جلگه‌های گرم و رودهای پرآب تا دامنه‌های زاگرس، تنوع جغرافیایی و فرهنگی چشمگیری دارد. فرهنگ عرب‌های خوزستان، بختیاری‌ها، دزفولی‌ها، شوشتری‌ها و دیگر جوامع محلی، روایت‌های متنوعی از پوشش، خوراک، موسیقی و هنرهای دستی پدید آورده‌اند.</span><span class="en">خوزستان از جلگه‌های گرم و رودهای پرآب تا دامنه‌های زاگرس، تنوع جغرافیایی و فرهنگی چشمگیری دارد. فرهنگ عرب‌های خوزستان، بختیاری‌ها، دزفولی‌ها، شوشتری‌ها و دیگر جوامع محلی، روایت‌های متنوعی از پوشش، خوراک، موسیقی و هنرهای دستی پدید آورده‌اند.</span></p></header>
+<nav class="page-nav"><a href="#art"><span class="fa">اثر هنری</span><span class="en">Artwork</span></a><a href="#clothing"><span class="fa">پوشش زنان</span><span class="en">Women's clothing</span></a><a href="#villages"><span class="fa">روستاها و فرهنگ بومی</span><span class="en">Villages &amp; local culture</span></a><a href="#history"><span class="fa">تاریخ و طبیعت</span><span class="en">History &amp; nature</span></a><a href="#food"><span class="fa">خوراکی‌ها</span><span class="en">Local food</span></a><a href="#products"><span class="fa">محصولات و صنایع‌دستی</span><span class="en">Products &amp; crafts</span></a><a href="#sources"><span class="fa">منابع</span><span class="en">Sources</span></a></nav>
 <main>
-<section id="art">
-<h2><span class="fa">اثر هنری خوزستان</span><span class="en">Khuzestan Artwork</span></h2>
-<div class="art-grid">
-<div><div aria-label="جایگاه اثر هنری خوزستان" class="art-image" role="img"></div><div class="caption"><span class="fa">جایگاه پوستر خوزستان؛ پس از آماده‌شدن تصویر، فایل پوستر در این بخش قرار می‌گیرد.</span><span class="en">Khuzestan poster placeholder; add the artwork file here when it is ready.</span></div></div>
-<div><p><span class="fa">اثر خوزستان بخشی از مجموعه «ایران، هزار رنگ» است؛ مجموعه‌ای که پوشش زنان مناطق گوناگون ایران را در پیوند با جغرافیا، آیین‌ها و حافظه فرهنگی هر منطقه روایت می‌کند. در این روایت، پوشش عربی جنوب و پوشاک بختیاری دو جلوه از تنوع فرهنگی استان‌اند.</span><span class="en">The Khuzestan artwork is part of “Iran, a Thousand Colors,” a collection portraying women's regional clothing in connection with geography, traditions, and cultural memory. The clothing traditions of Arab communities and Bakhtiari people are two expressions of the province's cultural diversity.</span></p><div class="quote"><span class="fa">«از کرانه‌های کارون تا دامنه‌های زاگرس؛ هر رنگ، روایت مردمی ریشه‌دار است.»</span><span class="en">“From the banks of the Karun to the Zagros foothills, every color tells the story of a rooted people.”</span></div></div>
-</div>
-</section>
-<section id="clothing">
-<h2><span class="fa">پوشش زنان خوزستان</span><span class="en">Women's Clothing in Khuzestan</span></h2>
-<div class="art-grid">
-<div><div aria-label="جایگاه لیبل پوشش زنان خوزستان" class="art-image" role="img"></div><div class="caption"><span class="fa">جایگاه لیبل معرفی پوشش؛ تصویر لیبل پس از آماده‌شدن اضافه می‌شود.</span><span class="en">Clothing label placeholder; the label image will be added when ready.</span></div></div>
-<div>
-<h3><span class="fa">پوشش زنان عرب خوزستان</span><span class="en">Arab Women's Clothing in Khuzestan</span></h3>
-<p><span class="fa">در میان برخی جوامع عرب خوزستان، پوشش سنتی زنان شامل جامه‌های بلند و گشاد، عبا یا پوشش‌های رویی و انواع پوشش سر است. رنگ، جنس پارچه و شیوه آرایش لباس با توجه به شهر یا روستا، سن، مناسبت و سلیقه خانوادگی تفاوت دارد. در معرفی این پوشاک باید از یکسان‌انگاری همه جوامع عرب پرهیز کرد.</span><span class="en">In some Arab communities of Khuzestan, traditional women's dress includes long, loose garments, abayas or outer coverings, and different forms of headwear. Colors, fabrics, and styling vary by town or village, age, occasion, and family preference. These traditions should not be treated as identical across all Arab communities.</span></p>
-<h3><span class="fa">پوشاک زنان بختیاری</span><span class="en">Bakhtiari Women's Clothing</span></h3>
-<p><span class="fa">پوشاک سنتی زنان بختیاری از بخش‌های شناخته‌شده هویت فرهنگی این قوم است. دامن‌های چین‌دار و رنگارنگ، پیراهن بلند، لچک و مینا از اجزای شناخته‌شده این پوشش‌اند. رنگ و آرایه‌های لباس در جشن‌ها و مناسبت‌ها جلوه‌ای ویژه پیدا می‌کند و جزئیات آن ممکن است در نواحی مختلف تفاوت داشته باشد.</span><span class="en">Traditional Bakhtiari women's clothing is a well-known expression of the community's cultural identity. Recognizable elements include colorful pleated skirts, long dresses, the lacek headpiece, and the mina scarf. Colors and decorations are especially vivid during celebrations, while details may differ across local areas.</span></p>
-<div class="quote"><span class="fa">پوشاک محلی خوزستان را باید در پیوند با تنوع قومی و شیوه زندگی هر جامعه شناخت.</span><span class="en">Khuzestan's traditional clothing is best understood through the diversity and ways of life of its communities.</span></div>
-</div>
-</div>
-</section>
-<section id="villages">
-<h2><span class="fa">روستاها و زیست‌بوم‌های فرهنگی</span><span class="en">Villages and Cultural Landscapes</span></h2>
-<div class="tiles">
-<article class="tile"><h3><span class="fa">صراخیه</span><span class="en">Sarakhieh</span></h3><p><span class="fa">روستایی در حاشیه تالاب شادگان که زندگی مردم آن با آبراهه‌ها، قایق‌ها، نیزارها و معیشت وابسته به تالاب پیوند خورده است. معماری و رفت‌وآمد آبی، چهره‌ای ویژه به این سکونتگاه داده‌اند.</span><span class="en">A village beside Shadegan Wetland, where daily life is closely tied to waterways, boats, reed beds, and wetland livelihoods. Its water-based movement and settlement pattern create a distinctive landscape.</span></p></article>
-<article class="tile"><h3><span class="fa">مال‌آقا</span><span class="en">Mal Agha</span></h3><p><span class="fa">روستایی در ناحیه کوهستانی باغملک که به طبیعت سرسبز، چشمه‌ها و چشم‌اندازهای زاگرسی شناخته می‌شود و نمونه‌ای از تنوع اقلیمی خوزستان است.</span><span class="en">A village in the mountainous area of Baghmalek, known for green landscapes, springs, and Zagros scenery—an example of Khuzestan's varied climate.</span></p></article>
-<article class="tile"><h3><span class="fa">پامنار</span><span class="en">Pamenar</span></h3><p><span class="fa">روستایی در محدوده دزفول و در کنار دریاچه شهیون که با چشم‌اندازهای آبی و کوهستانی و پیوند زندگی محلی با رود و طبیعت شناخته می‌شود.</span><span class="en">A village in the Dezful area beside Lake Shahyoun, known for its waterside and mountain scenery and the connection between local life, the river, and nature.</span></p></article>
-<article class="tile"><h3><span class="fa">روستاهای اطراف شوشتر</span><span class="en">Villages around Shushtar</span></h3><p><span class="fa">آبادی‌های پیرامون شوشتر در بستری از نهرها، زمین‌های کشاورزی و سازه‌های آبی تاریخی شکل گرفته‌اند و بخشی از فرهنگ دیرپای زندگی در کنار آب را بازتاب می‌دهند.</span><span class="en">Settlements around Shushtar have developed among canals, agricultural land, and historic water structures, reflecting a long-standing culture of living alongside water.</span></p></article>
-</div>
-</section>
-<section id="history">
-<h2><span class="fa">تاریخ و طبیعت خوزستان</span><span class="en">History and Nature of Khuzestan</span></h2>
-<div class="tiles">
-<article class="tile"><h3><span class="fa">زیگورات چغازنبیل</span><span class="en">Chogha Zanbil Ziggurat</span></h3><p><span class="fa">نیایشگاهی برجسته از تمدن ایلامی در نزدیکی شوش که از مهم‌ترین محوطه‌های باستانی ایران و میراث ثبت‌شده جهانی یونسکو است.</span><span class="en">A remarkable Elamite religious complex near Susa, among Iran's most important archaeological sites and a UNESCO World Heritage property.</span></p></article>
-<article class="tile"><h3><span class="fa">محوطه باستانی شوش</span><span class="en">Ancient Susa</span></h3><p><span class="fa">شوش از مراکز مهم تمدن‌های باستانی فلات ایران و عیلام بوده و آثار تاریخی آن لایه‌های گوناگون تاریخ منطقه را آشکار می‌کند.</span><span class="en">Susa was a major center of ancient civilizations in the Iranian plateau and Elam; its remains reveal many layers of the region's history.</span></p></article>
-<article class="tile"><h3><span class="fa">سازه‌های آبی تاریخی شوشتر</span><span class="en">Shushtar Historical Hydraulic System</span></h3><p><span class="fa">مجموعه‌ای شگفت‌انگیز از پل‌ها، بندها، آسیاب‌ها و کانال‌ها که دانش مهندسی آب در دوره‌های تاریخی را نشان می‌دهد و در فهرست میراث جهانی یونسکو ثبت شده است.</span><span class="en">An extraordinary network of bridges, dams, mills, and canals demonstrating historic water engineering, inscribed on the UNESCO World Heritage List.</span></p></article>
-<article class="tile"><h3><span class="fa">رود کارون و تالاب شادگان</span><span class="en">Karun River and Shadegan Wetland</span></h3><p><span class="fa">کارون از مهم‌ترین رودهای ایران است و در شکل‌گیری سکونت، کشاورزی و فرهنگ خوزستان نقش داشته است. تالاب شادگان نیز از زیست‌بوم‌های ارزشمند جنوب استان به شمار می‌رود.</span><span class="en">The Karun is one of Iran's major rivers and has shaped settlement, agriculture, and culture in Khuzestan. Shadegan is one of the province's valuable wetland ecosystems.</span></p></article>
-</div>
-</section>
-<section id="food">
-<h2><span class="fa">خوراکی‌ها و غذاهای محلی</span><span class="en">Local Foods and Dishes</span></h2>
-<div class="tiles">
-<article class="tile"><h3><span class="fa">قلیه‌ماهی</span><span class="en">Ghalieh Mahi</span></h3><p><span class="fa">خورشی جنوبی با ماهی، سبزی‌های معطر، تمرهندی و ادویه که در شهرهای ساحلی و جنوبی خوزستان جایگاه ویژه‌ای دارد.</span><span class="en">A southern fish stew made with aromatic herbs, tamarind, and spices, popular in coastal and southern parts of Khuzestan.</span></p></article>
-<article class="tile"><h3><span class="fa">امگشت</span><span class="en">Emgesht</span></h3><p><span class="fa">پلویی جنوبی که معمولاً با ماهی و سبزی‌ها و ادویه‌های معطر آماده می‌شود و از خوراک‌های شناخته‌شده در سنت غذایی منطقه است.</span><span class="en">A southern rice dish commonly prepared with fish, herbs, and fragrant spices, known in the region's food traditions.</span></p></article>
-<article class="tile"><h3><span class="fa">فلافل و سمبوسه</span><span class="en">Falafel and Sambuseh</span></h3><p><span class="fa">از خوراکی‌های خیابانی محبوب به‌ویژه در اهواز و شهرهای جنوبی استان که با ادویه‌ها و چاشنی‌های تند سرو می‌شوند.</span><span class="en">Popular street foods, especially in Ahvaz and southern towns, often served with spicy seasonings and sauces.</span></p></article>
-<article class="tile"><h3><span class="fa">نافله و کبه</span><span class="en">Nafleh and Kibbeh</span></h3><p><span class="fa">از غذاهایی که در برخی سفره‌های محلی و خانواده‌های عرب خوزستان دیده می‌شوند؛ دستور تهیه و شکل آن‌ها ممکن است از شهری به شهر دیگر تفاوت داشته باشد.</span><span class="en">Dishes found in some local households and Arab Khuzestani food traditions; recipes and forms can vary from one town to another.</span></p></article>
-</div>
-</section>
-<section id="products">
-<h2><span class="fa">محصولات بومی و صنایع‌دستی</span><span class="en">Local Products and Handicrafts</span></h2>
-<div class="tiles">
-<article class="tile"><h3><span class="fa">خرما و فرآورده‌های نخل</span><span class="en">Dates and Palm Products</span></h3><p><span class="fa">نخلستان‌ها بخش مهمی از چشم‌انداز کشاورزی جنوب خوزستان‌اند و خرما از محصولات شناخته‌شده استان است. برگ و الیاف نخل نیز در برخی هنرهای بومی کاربرد دارند.</span><span class="en">Date palm groves are an important part of southern Khuzestan's agricultural landscape. Dates are a well-known local product, while palm leaves and fibers are used in some traditional crafts.</span></p></article>
-<article class="tile"><h3><span class="fa">کپوبافی دزفول</span><span class="en">Kapo Weaving of Dezful</span></h3><p><span class="fa">هنری با استفاده از برگ خرما و الیاف گیاهی که در آن ظرف‌ها و محصولات تزئینی با نقش‌ها و رنگ‌های متنوع بافته می‌شوند.</span><span class="en">A craft using palm leaves and plant fibers to weave containers and decorative objects in varied patterns and colors.</span></p></article>
-<article class="tile"><h3><span class="fa">حصیربافی</span><span class="en">Mat Weaving</span></h3><p><span class="fa">بافت زیرانداز، سبد و وسایل کاربردی از برگ و الیاف گیاهی، به‌ویژه در نواحی نخل‌خیز و روستاهای نزدیک تالاب و رودخانه.</span><span class="en">Mats, baskets, and useful household objects are woven from plant leaves and fibers, particularly in palm-growing areas and villages near wetlands and rivers.</span></p></article>
-<article class="tile"><h3><span class="fa">عبابافی و دست‌بافته‌ها</span><span class="en">Abaya Weaving and Textiles</span></h3><p><span class="fa">عبابافی و تولید برخی دست‌بافته‌های سنتی در بخش‌هایی از استان، از مهارت‌های مرتبط با فرهنگ پوشاک و زندگی محلی به شمار می‌رود.</span><span class="en">Abaya weaving and other traditional textiles in parts of the province are crafts connected with local clothing traditions and everyday life.</span></p></article>
-<article class="tile"><h3><span class="fa">خرما، شیره و محصولات کشاورزی</span><span class="en">Dates, Date Syrup, and Farm Products</span></h3><p><span class="fa">در کنار خرما، محصولات کشاورزی متنوع دشت‌های خوزستان و فرآورده‌های محلی آن‌ها بخشی از سوغات و اقتصاد روستایی استان را تشکیل می‌دهند.</span><span class="en">Alongside dates, the province's fertile plains produce a variety of crops and local products that contribute to regional livelihoods and souvenirs.</span></p></article>
-<article class="tile"><h3><span class="fa">گلیم و دست‌بافته‌های بختیاری</span><span class="en">Bakhtiari Rugs and Textiles</span></h3><p><span class="fa">دست‌بافته‌های بختیاری با نقش‌ها و ترکیب رنگ‌های برگرفته از محیط زندگی و سنت‌های عشایری، بخشی از میراث هنری جوامع بختیاری‌اند.</span><span class="en">Bakhtiari textiles and rugs, with patterns and colors inspired by their environment and nomadic traditions, form part of the community's artistic heritage.</span></p></article>
-</div>
-</section>
-<section id="sources">
-<h2><span class="fa">منابع و یادداشت پژوهش</span><span class="en">Sources and Research Note</span></h2>
-<ul class="source-list">
-<li><a href="https://www.visitiran.ir/" rel="noopener" target="_blank">Visit Iran</a> — <span class="fa">اطلاعات گردشگری، میراث فرهنگی و جاذبه‌های ایران.</span><span class="en">Tourism, cultural heritage, and attractions in Iran.</span></li>
-<li><a href="https://whc.unesco.org/en/list/113/" rel="noopener" target="_blank">UNESCO — Chogha Zanbil</a> — <span class="fa">اطلاعات ثبت جهانی و معرفی محوطه چغازنبیل.</span><span class="en">World Heritage information about Chogha Zanbil.</span></li>
-<li><a href="https://whc.unesco.org/en/list/1315/" rel="noopener" target="_blank">UNESCO — Shushtar Historical Hydraulic System</a> — <span class="fa">اطلاعات میراث جهانی سازه‌های آبی شوشتر.</span><span class="en">World Heritage information about the Shushtar hydraulic system.</span></li>
-<li><a href="https://www.ramsar.org/" rel="noopener" target="_blank">Ramsar Convention</a> — <span class="fa">اطلاعات مربوط به تالاب‌ها و اهمیت زیست‌محیطی آن‌ها.</span><span class="en">Information about wetlands and their ecological importance.</span></li>
-</ul>
-<p class="caption"><span class="fa">یادداشت: پوشش و سنت‌های محلی خوزستان در میان جوامع عرب، بختیاری و دیگر گروه‌ها یکسان نیست. معرفی هر نمونه باید با توجه به منطقه، جامعه محلی و مستندات معتبر انجام شود.</span><span class="en">Note: Khuzestan's clothing and cultural traditions differ among Arab, Bakhtiari, and other communities. Each example should be described with attention to its locality, community, and reliable documentation.</span></p>
-</section>
-<div style="text-align:center"><a class="back" href="index.html"><span class="fa">بازگشت به صفحه اصلی</span><span class="en">Back to Home</span></a></div>
-</main>
-<footer>
-<div><span class="fa">هنرمند و خالق آثار: مریم ساعی</span><span class="en">Artist and creator: Maryam Saei</span></div>
-<div><span class="fa">طراحی وب‌سایت و پژوهش فرهنگی: مرجان ساعی</span><span class="en">Website design and cultural research: Marjan Saei</span></div>
-<div style="margin-top:8px">© Iran, a Thousand Colors</div>
-</footer>
+<section id="art"><h2><span class="fa">۱. تصویر خوزستان؛ روایت یک سرزمین</span><span class="en">1. Khuzestan in Art: A Land's Story</span></h2><div class="art-grid"><div><div class="placeholder">جایگاه پوستر استان<small>مسیر تصویر: gallery-posters/khuzestan.webp</small></div><p class="caption">اثر تصویری استان از مجموعه «ایران، هزار رنگ»</p></div><div><p>در روایت تصویری خوزستان می‌توان پیوند رود و نخلستان، معماری تاریخی شوشتر و دزفول، بافت‌های محلی و پوشش‌های متنوع زنان عرب و بختیاری را کنار هم دید؛ بی‌آنکه هیچ‌یک را نماینده همه مردم استان بدانیم.</p><div class="quote">هر پوشش و هر نقش، بخشی از حافظه زنده مردم این سرزمین است.</div><p class="small">این جایگاه برای پوستر اختصاصی استان در نظر گرفته شده است.</p></div></div><p class="section-note">این بخش تنها گوشه‌ای از روایت تصویری استان است و همه آثار، نمادها و جلوه‌های فرهنگی آن را دربرنمی‌گیرد.</p></section>
+<section id="clothing"><h2>۲. پوشش زنان خوزستان</h2><div class="art-grid"><div><div class="placeholder">جایگاه لیبل استان<small>مسیر تصویر: province-labels/khuzestan-label.webp</small></div><p class="caption">لیبل اختصاصی استان</p></div><div><p>پوشاک زنان خوزستان یکدست نیست و با جامعه محلی، زبان، جغرافیا، شیوه زندگی و مناسبت‌ها تفاوت دارد. در برخی نواحی عرب‌زبان، پیراهن‌های بلند، عبا و گونه‌های مختلف پوشش سر و صورت دیده می‌شود؛ در نواحی بختیاری نیز پوشاک رنگین و چندلایه با سربندها و آرایه‌های محلی رواج داشته است. تفاوت میان جلگه و نواحی کوهستانی نیز بر جنس پارچه و فرم لباس اثر گذاشته است.</p><div class="tiles"><article class="tile"><h3>جوامع عرب خوزستان</h3><p>پژوهش‌های پوشاک زنان عرب جنوب ایران به تفاوت‌های طراحی سرپوش، تن‌پوش، پوشش پا و آرایه‌های لباس اشاره می‌کنند. این پوشش‌ها باید با توجه به شهر، روستا، نسل و مناسبت بررسی شوند.</p></article><article class="tile"><h3>نواحی بختیاری</h3><p>در بخش‌هایی از شمال و شرق استان، پیوند فرهنگی با جامعه بختیاری دیده می‌شود. پوشاک زنان بختیاری با رنگ‌های زنده، دامن‌های چین‌دار و سربندهای ویژه شناخته می‌شود؛ اما نمونه‌ها میان طایفه‌ها و مناطق یکسان نیستند.</p></article><article class="tile"><h3>دزفول و شوشتر</h3><p>پوشاک شهری و روستایی این نواحی در گذر زمان دگرگون شده است. عکس‌ها و روایت‌های خانوادگی می‌توانند تفاوت نسل‌ها و سبک‌های محلی را روشن‌تر کنند.</p></article></div></div></div><p class="section-note">مطالب این بخش بخشی از تنوع پوشاک استان است؛ از تعمیم یک پوشش به همه شهرها و گروه‌های محلی خودداری شود.</p></section>
+<section id="villages"><h2>۳. روستاها و فرهنگ بومی</h2><p>خوزستان فقط به شهرهای بزرگ و جلگه محدود نمی‌شود. روستاهای پیرامون کارون، کرخه و دز، آبادی‌های نخلستانی، سکونتگاه‌های دامنه زاگرس و جوامع عشایری هرکدام شیوه زیست و روایت فرهنگی خود را دارند.</p><div class="tiles"><article class="tile"><h3>شوشتر و کارون</h3><p>سامانه تاریخی آبیاری شوشتر، آسیاب‌ها، پل‌ها و پیوند زندگی روزمره با آب، بخشی از هویت تاریخی این ناحیه است.</p></article><article class="tile"><h3>دزفول</h3><p>خانه‌های آجری، آجرکاری‌های ظریف و پیوند با رود دز از عناصر شاخص منظر فرهنگی دزفول‌اند.</p></article><article class="tile"><h3>نواحی بختیاری‌نشین</h3><p>در ارتفاعات و دامنه‌های زاگرس، کوچ و دامداری در شکل‌گیری مهارت‌های بافت، خوراک و موسیقی محلی نقش داشته‌اند.</p></article></div><p class="section-note">این معرفی گزیده‌ای از تنوع روستایی و عشایری استان است و برای تکمیل آن به روایت ساکنان و پژوهش محلی نیاز است.</p></section>
+<section id="history"><h2>۴. تاریخ، معماری و طبیعت</h2><p>خوزستان از کانون‌های مهم تمدن‌های کهن ایران است. محوطه باستانی شوش، زیگورات چغازنبیل و سازه‌های آبی تاریخی شوشتر از شناخته‌شده‌ترین یادگارهای این سرزمین‌اند. رودهای کارون، کرخه و دز و تالاب شادگان نیز در شکل‌گیری زیست و اقتصاد منطقه نقش داشته‌اند.</p><p class="section-note">این بخش تنها به چند نمونه شناخته‌شده اشاره دارد و جایگزین معرفی جامع آثار تاریخی و طبیعی استان نیست.</p></section>
+<section id="food"><h2>۵. طعم‌های محلی و خوراک‌های بومی</h2><p>خوراک خوزستان با اقلیم گرم، رودها، نخلستان‌ها و تنوع فرهنگی مردم پیوند دارد. قلیه‌ماهی در برخی شهرهای جنوبی، امگشت و انواع پلوهای محلی، فلافل و سمبوسه در شهرهای مختلف و شیرینی‌های محلی از نمونه‌های شناخته‌شده‌اند. دستور و نام خوراک‌ها در شهرها و خانواده‌ها تفاوت دارد.</p><div class="tiles"><article class="tile"><h3>قلیه‌ماهی</h3><p>خوراکی با ماهی، سبزی‌های معطر و چاشنی ترش که در بخش‌هایی از جنوب استان شناخته شده است.</p></article><article class="tile"><h3>امگشت</h3><p>از غذاهای شناخته‌شده در سنت خوراکی عربی خوزستان؛ با شیوه‌های گوناگون تهیه و چاشنی‌گذاری.</p></article><article class="tile"><h3>شیرینی‌های محلی</h3><p>شوشتر و دزفول نیز شیرینی‌ها و نان‌های محلی دارند که دستورهای خانوادگی آن‌ها ارزش ثبت و مستندسازی دارد.</p></article></div><p class="section-note">نام و دستور خوراک‌ها ممکن است میان شهرها و خانواده‌ها تفاوت داشته باشد.</p></section>
+<section id="products"><h2>۶. محصولات بومی، صنایع‌دستی و هنرهای محلی</h2><p>مهارت‌های دستی و تولیدات محلی خوزستان متنوع‌اند؛ از بافت‌های عشایری و جاجیم و احرامی تا گیوه‌دوزی، خراطی و فرآورده‌های نخلستانی. این هنرها با مواد اولیه محلی، تجربه استادکاران و نیازهای زندگی روزمره پیوند دارند.</p><div class="tiles"><article class="tile"><h3>بافت‌های عشایری</h3><p>گلیم، جاجیم و احرامی‌بافی در برخی مناطق، با نقش‌ها و کاربردهای وابسته به زندگی روزمره و کوچ.</p></article><article class="tile"><h3>گیوه و دست‌ساخته‌های چرمی</h3><p>مهارت ساخت پای‌افزارهای سنتی در شهرهایی مانند دزفول و شوشتر گزارش شده است.</p></article><article class="tile"><h3>نخل و فرآورده‌های آن</h3><p>بافته‌ها و محصولات وابسته به نخلستان‌ها بخشی از دانش بومی مناطق جنوبی استان هستند.</p></article></div><p class="section-note">این موارد نمونه‌هایی از ظرفیت‌های استان هستند و فهرست کامل تولیدات و هنرهای همه مناطق نیستند.</p></section>
+<section id="sources"><h2>۷. منابع و مطالعه بیشتر</h2><p>منابع زیر برای آغاز بررسی موضوعات این صفحه به کار رفته‌اند. جزئیات محلی و نسبت‌دادن هر پوشش یا رسم به منطقه‌ای مشخص، نیازمند بررسی منابع تخصصی و تأیید محلی است.</p><ul class="source-list"><li><a href="https://isnac.ir/AACH-AACEBH" target="_blank" rel="noopener">پژوهش پوشاک سنتی زنان جنوب ایران؛ مطالعه موردی بوشهر و خوزستان</a> — بررسی پوشاک زنان عرب و عناصر سرپوش، تن‌پوش و آرایه‌ها.</li><li><a href="https://iran.un.org/sites/default/files/2021-08/IRAN%2C_FLOODS_2019_%28Final_Report%29_Fa_-_2019-12-09_%28low_quality%29.pdf" target="_blank" rel="noopener">گزارش سازمان ملل درباره سیلاب ۲۰۱۹ ایران</a> — در بخش صنایع دستی و کار خانگی به برخی مهارت‌های تولیدی استان اشاره دارد.</li><li><a href="https://whc.unesco.org/" target="_blank" rel="noopener">مرکز میراث جهانی یونسکو</a> — برای مطالعه پرونده‌های میراث جهانی مانند چغازنبیل و سازه‌های آبی شوشتر.</li></ul><p class="section-note">وجود یک منبع در این فهرست به معنی تأیید همه جزئیات صفحه از سوی آن منبع نیست؛ پژوهش محلی همچنان ضروری است.</p></section>
+<section id="continuing-research" class="closing-note"><h2>ادامه روایت این سرزمین</h2><p>مطالب ارائه‌شده در این صفحه بخشی از روایت فرهنگی و تصویری استان است. تکمیل این روایت نیازمند پژوهش میدانی، مراجعه به منابع معتبر و گفت‌وگو با آگاهان و ساکنان هر منطقه است.</p></section><div class="map-return"><a href="index.html"><span aria-hidden="true">⌖</span><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a></div></main>
+<footer><div><span class="fa">هنرمند و خالق آثار: مریم ساعی</span><span class="en">Artist and creator: Maryam Saei</span></div><div><span class="fa">طراحی وب‌سایت و پژوهش فرهنگی: مرجان ساعی</span><span class="en">Website design and cultural research: Marjan Saei</span></div><div class="footer-contact"><a href="tel:09109572003"><span class="fa">تماس: ۰۹۱۰۹۵۷۲۰۰۳</span><span class="en">Phone: 09109572003</span></a><span><span class="fa">اینستاگرام: به‌زودی</span><span class="en">Instagram: Coming soon</span></span></div><div class="license-reserve" aria-label="فضای رزرو شده برای مشخصات مجوز"></div><div class="copyright-note"><span class="fa">تمامی حقوق مادی و معنوی آثار هنری، تصاویر و محتوای اختصاصی نمایشگاه «ایران، هزار رنگ» محفوظ است. هرگونه کپی‌برداری، بازنشر، انتشار، اقتباس یا استفاده بدون اجازه کتبی صاحبان حقوق اثر ممنوع است.</span><span class="en">All material and intellectual rights to the original artworks, images, and exhibition content of “Iran, A Thousand Colors” are reserved. Copying, republication, distribution, adaptation, or use without written permission from the rights holders is prohibited.</span></div><div style="margin-top:8px">© Iran, a Thousand Colors</div></footer>
 <script>
-const langSwitch = document.getElementById("langSwitch");
-langSwitch.addEventListener("click", () => {
-  const english = !document.body.classList.contains("english");
-  document.body.classList.toggle("english", english);
-  document.documentElement.lang = english ? "en" : "fa";
-  document.documentElement.dir = english ? "ltr" : "rtl";
-  langSwitch.textContent = english ? "FA | EN" : "FA | EN";
-});
-
-const homeDropdown = document.getElementById("homeDropdown");
-const homeButton = homeDropdown.querySelector(".dropbtn");
-homeButton.addEventListener("click", (event) => {
-  event.preventDefault();
-  const opened = homeDropdown.classList.toggle("open");
-  homeButton.setAttribute("aria-expanded", String(opened));
-});
-
-document.addEventListener("click", (event) => {
-  if (!homeDropdown.contains(event.target)) {
-    homeDropdown.classList.remove("open");
-    homeButton.setAttribute("aria-expanded", "false");
-  }
-});
-
-if (window.matchMedia("(max-width:850px)").matches) {
-  const menu = document.querySelector(".main-menu");
-  const menuButton = document.createElement("button");
-  menuButton.type = "button";
-  menuButton.className = "mobile-menu-button";
-  menuButton.setAttribute("aria-label", "Open menu");
-  menuButton.innerHTML = "☰";
-  menuButton.style.cssText = "order:2;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:9px;width:40px;height:38px;font-size:20px";
-  document.querySelector(".header-main").insertBefore(menuButton, menu);
-  menuButton.addEventListener("click", () => {
-    const opened = menu.classList.toggle("mobile-open");
-    menuButton.setAttribute("aria-expanded", String(opened));
-  });
-}
-</script>
-</body>
-</html>
+const langSwitch=document.getElementById('langSwitch');langSwitch.addEventListener('click',()=>{const english=!document.body.classList.contains('english');document.body.classList.toggle('english',english);document.documentElement.lang=english?'en':'fa';document.documentElement.dir=english?'ltr':'rtl';});
+const dropdown=document.getElementById('homeDropdown');if(dropdown){const btn=dropdown.querySelector('button');btn.addEventListener('click',()=>{const open=dropdown.classList.toggle('open');btn.setAttribute('aria-expanded',String(open));});document.addEventListener('click',e=>{if(!dropdown.contains(e.target)){dropdown.classList.remove('open');btn.setAttribute('aria-expanded','false');}});}
+</script></body></html>
