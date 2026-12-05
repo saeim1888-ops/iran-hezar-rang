@@ -1,32 +1,92 @@
 <!DOCTYPE html>
-<!DOCTYPE html>
 
 <html dir="rtl" lang="fa">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="سمنان؛ روایت تصویری پوشش زنان، فرهنگ روستاها، تاریخ، طبیعت و خوراکی‌های محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
+<meta content="ایران؛ روایت تصویری پوشش زنان، روستاها، تاریخ، طبیعت و خوراک محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
 <title>یزد | ایران، هزار رنگ</title>
 <style>
 :root{--cream:#f8f1e3;--paper:#fffaf0;--olive:#596447;--dark:#292b25;--gold:#b08b48;--rust:#b94e27;--teal:#245b60;--line:#dfd2b9}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{overflow-x:hidden}
 body{margin:0;background:var(--cream);color:var(--dark);font-family:Tahoma,Arial,sans-serif;line-height:1.95}
 a{color:inherit;text-decoration:none}
-.site-header{position:sticky;top:0;z-index:20;background:rgba(255,250,240,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 4px 18px #49351a12}
-.topline{height:5px;background:linear-gradient(90deg,var(--teal),var(--gold),var(--rust))}
-.header-main{max-width:1200px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{display:flex;align-items:center;gap:11px;font-weight:bold;color:var(--teal);font-size:19px;white-space:nowrap}
-.brand-mark{width:38px;height:38px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--rust);font-size:20px}
-.main-menu{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap}
-.main-menu>a,.dropbtn{font:inherit;font-size:13px;color:var(--dark);background:none;border:0;padding:8px 3px;cursor:pointer}
-.main-menu>a:hover,.dropbtn:hover{color:var(--rust)}
-.dropdown{position:relative}.dropdown-content{display:none;position:absolute;top:100%;right:0;min-width:210px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:8px;box-shadow:0 12px 30px #30251520}
-.dropdown.open .dropdown-content{display:block}.dropdown-content a{display:block;padding:8px 12px;border-radius:8px;font-size:13px}.dropdown-content a:hover{background:#efe4d0;color:var(--rust)}
-.lang-switch{border:1px solid var(--gold);border-radius:22px;background:transparent;color:var(--teal);padding:7px 13px;font-weight:bold;cursor:pointer;white-space:nowrap}
-.province-nav{background:#245b60;color:#fff;padding:9px 16px}
-.province-nav-inner{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap}
-.province-nav a,.province-nav span{font-size:12px;padding:5px 10px;border:1px solid #ffffff45;border-radius:20px}
-.province-nav a:hover{background:#ffffff20}
+
+.site-header{
+  position:relative;top:0;z-index:1000;width:100%;
+  background:#f4ead8;border-bottom:1px solid #dfd2b9;
+  box-shadow:0 4px 16px rgba(57,46,36,.08);
+}
+.topline{display:none}
+.header-main{
+  max-width:1320px;min-height:72px;margin:auto;padding:10px 28px;
+  display:flex;align-items:center;justify-content:space-between;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:#153f3b;font-size:17px;white-space:nowrap;order:3}
+.brand-mark{
+  width:40px;height:40px;border:2px solid #c79a4a;border-radius:50%;
+  display:grid;place-items:center;color:#fff4df;background:#963c25;font-size:19px;
+}
+.main-menu{display:flex;align-items:center;justify-content:center;gap:clamp(14px,2vw,27px);flex:1;order:2}
+.main-menu>a,.dropbtn{
+  font:inherit;font-size:13px;font-weight:700;color:#153f3b;background:none;
+  border:0;padding:9px 2px;cursor:pointer;white-space:nowrap;
+}
+.main-menu>a:hover,.dropbtn:hover{color:#963c25}
+.dropdown{position:relative}
+.dropdown-content{
+  display:none;position:absolute;top:100%;right:0;min-width:220px;
+  background:#fff8eb;border:1px solid #c79a4a;border-radius:11px;padding:8px;
+  box-shadow:0 10px 25px rgba(57,46,36,.17)
+}
+.dropdown.open .dropdown-content{display:block}
+.dropdown-content a{display:block;padding:10px 12px;border-radius:7px;font-size:13px;color:#153f3b}
+.dropdown-content a:hover{background:#f0dfc1;color:#963c25}
+.lang-switch{
+  order:1;border:1px solid #b7aa8e;border-radius:0;background:#fff8eb;
+  color:#153f3b;padding:10px 16px;font-weight:700;cursor:pointer;white-space:nowrap;
+  min-width:72px
+}
+.province-nav{background:#153f3b;color:#fff4df;padding:8px 16px}
+.map-shortcut{display:inline-flex;align-items:center;gap:7px;background:#b08b48;color:#fffaf0!important;padding:7px 14px!important;border-radius:20px;font-weight:700}
+.header-tools{display:flex;align-items:center;gap:10px;order:1}
+.visit-counter{display:inline-flex;align-items:center;gap:6px;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:30px;padding:7px 11px;font-size:11px;white-space:nowrap}
+.visit-counter strong{font-size:13px}
+.mobile-menu-button{display:none}
+.art-grid{grid-template-columns:minmax(0, .72fr) minmax(0,1.28fr);gap:26px}
+.art-grid>div:first-child{text-align:center}
+.art-grid img,.art-image{width:100%;max-width:330px;max-height:430px;object-fit:contain;margin-inline:auto;cursor:zoom-in}
+#art .art-image{max-width:330px;max-height:290px}
+#clothing .art-image{max-width:250px;max-height:340px}
+#art .art-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.closing-note{background:linear-gradient(135deg,#f7efdf,#fffaf0);border:1px solid #d8c6a5;border-right:4px solid #b08b48}
+.closing-note p{font-size:14px;line-height:2.2}
+.section-note{margin:18px 0 0;padding:10px 13px;border-right:3px solid #b08b48;background:#f7efdf;border-radius:8px;color:#756b58;font-size:11px;line-height:2.1}
+body.english .section-note{border-right:0;border-left:3px solid #b08b48}
+.map-return{display:flex;justify-content:center;margin:12px auto 28px}
+.map-return a{display:inline-flex;align-items:center;gap:9px;background:#153f3b;color:#fff4df;padding:12px 24px;border-radius:28px;font-weight:700;box-shadow:0 5px 15px #153f3b22}
+.footer-contact{margin:14px auto 8px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.footer-contact a{color:#245b60;text-decoration:underline;text-underline-offset:3px}
+.license-reserve{width:min(340px,90%);height:48px;margin:15px auto 8px;border:1px dashed #b9a783;border-radius:8px;background:#f2e9d8}
+.copyright-note{max-width:900px;margin:12px auto;padding:12px 16px;border-top:1px solid #d1c2a6;font-size:11px;line-height:2.1}
+.image-viewer{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);max-height:92vh}
+.image-viewer::backdrop{background:#17130fe8}
+.image-viewer img{display:block;max-width:90vw;max-height:88vh;object-fit:contain;border-radius:8px}
+.image-viewer button{position:absolute;top:8px;left:8px;border:0;border-radius:50%;width:38px;height:38px;background:#fff;color:#222;font-size:23px;cursor:pointer}
+.province-nav-inner{
+  max-width:1200px;margin:auto;display:flex;align-items:center;
+  justify-content:center;gap:20px;flex-wrap:wrap
+}
+.province-nav a,.province-nav span{
+  font-size:12px;padding:3px 4px;border:0;border-radius:0;color:#f4d79d
+}
+.province-nav span{font-weight:800;color:#fff4df}
+.province-nav a:hover{color:#fff;text-decoration:underline}
+html[dir="ltr"] .header-main{direction:ltr}
+html[dir="ltr"] .dropdown-content{right:auto;left:0}
+html[dir="ltr"] .province-nav-inner{direction:ltr}
+
 .hero{max-width:1100px;margin:34px auto 24px;padding:44px 28px;text-align:center;background:linear-gradient(135deg,#fffaf0,#f0e3cb);border:1px solid var(--line);border-radius:22px;box-shadow:0 12px 35px #5c452015;position:relative;overflow:hidden}
 .hero:before,.hero:after{content:"";position:absolute;width:170px;height:170px;border:1px solid #b08b4833;border-radius:50%}
 .hero:before{top:-105px;right:-65px}.hero:after{bottom:-120px;left:-60px}
@@ -53,34 +113,67 @@ footer{text-align:center;padding:25px 16px;background:#e9dec9;color:#5d584b;font
 .en{display:none}body.english{direction:ltr}body.english .en{display:initial}body.english .fa{display:none}
 body.english .quote{border-right:0;border-left:3px solid var(--gold)}body.english ul{padding-right:0;padding-left:22px}
 body.english .dropdown-content{right:auto;left:0}
-@media(max-width:780px){.header-main{flex-wrap:wrap;justify-content:center}.main-menu{order:3;width:100%;gap:9px}.main-menu>a,.dropbtn{font-size:12px}.brand{font-size:17px}.hero{margin:18px 12px;padding:30px 17px}.page-nav{padding:8px 12px}main{padding:0 12px 28px}section{padding:19px}.art-grid,.tiles{grid-template-columns:1fr}}
+@media(max-width:850px){
+ .mobile-menu-button{display:block;flex:0 0 auto}
+ .header-main{min-height:66px;padding:9px 14px;flex-wrap:wrap;gap:10px}
+ .brand{font-size:14px;order:2}
+ .brand-mark{width:35px;height:35px;font-size:17px}
+ .header-tools{order:1;margin-inline-start:auto;gap:6px}
+ .visit-counter{font-size:10px;padding:6px 8px}
+ .lang-switch{order:2;margin-inline-start:0;padding:8px 10px;min-width:65px}
+ .main-menu{display:none;order:4;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
+ .main-menu.mobile-open{display:flex}
+ .main-menu>a,.dropbtn{display:block;width:100%;padding:11px 12px;text-align:right;white-space:normal}
+ html[dir="ltr"] .main-menu>a,html[dir="ltr"] .dropbtn{text-align:left}
+ .dropdown-content{position:static;min-width:0;margin:0 10px 7px;box-shadow:none;background:#f0dfc1}
+ .dropdown.open .dropdown-content{display:block}
+ .hero{margin:18px 12px;padding:26px 17px}
+ .page-nav{padding:8px 12px}
+ main{padding:0 12px 28px}
+ section{padding:19px}
+ .art-grid,.tiles{grid-template-columns:1fr}
+ .art-grid img,.art-image{max-width:min(78vw,300px);max-height:360px}
+ #art .art-image{max-height:250px}
+ #clothing .art-image{max-height:300px}
+ .province-nav-inner{gap:8px;font-size:11px}
+ .province-nav a,.province-nav span{font-size:11px}
+ .map-return a{width:100%;justify-content:center}
+ .footer-contact{gap:8px 16px}
+}
+@media(min-width:851px){
+ .main-menu{display:flex!important}
+}
 </style>
 </head>
 <body>
 <div class="site-header">
-<div class="topline"></div>
 <div class="header-main">
-<a class="brand" href="index.html"><span class="brand-mark">✺</span><span class="fa">ایران، هزار رنگ</span><span class="en">Iran, a Thousand Colors</span></a>
+<a class="brand" href="index.html">
+<span class="brand-mark">ه</span>
+<span class="fa">ایران، هزار رنگ</span><span class="en">Iran, a Thousand Colors</span>
+</a>
 <nav aria-label="منوی اصلی" class="main-menu">
 <div class="dropdown" id="homeDropdown">
-<button aria-expanded="false" class="dropbtn" type="button"><span class="fa">صفحه اصلی ▾</span><span class="en">Home ▾</span></button>
+<button aria-expanded="false" class="dropbtn" type="button">
+<span class="fa">صفحه اصلی</span><span class="en">Home</span>
+</button>
 <div class="dropdown-content">
-<a href="regions.html"><span class="fa">معرفی مناطق</span><span class="en">Explore regions</span></a>
+<a href="regions.html"><span class="fa">صفحه مناطق | استان‌ها</span><span class="en">Regions | Provinces</span></a>
 <a href="gallery-3d.html"><span class="fa">گالری سه‌بعدی</span><span class="en">3D Gallery</span></a>
-<a href="gallery.html"><span class="fa">گالری آنلاین</span><span class="en">Online Gallery</span></a>
-<a href="in-person-gallery.html"><span class="fa">تصاویر نمایشگاه حضوری</span><span class="en">In-person exhibition photos</span></a>
+<a href="hezar-rang-cinematic-entry-final.html"><span class="fa">گالری حضوری</span><span class="en">Physical Exhibition</span></a>
 </div>
 </div>
-<a href="about.html"><span class="fa">درباره نمایشگاه</span><span class="en">About</span></a>
-<a href="team.html"><span class="fa">عوامل پروژه</span><span class="en">Project team</span></a>
-<a href="contact.html"><span class="fa">تماس با ما</span><span class="en">Contact</span></a>
+<a href="regions.html#about"><span class="fa">درباره نمایشگاه</span><span class="en">About the Exhibition</span></a>
+<a href="regions.html#team"><span class="fa">عوامل پروژه</span><span class="en">Project Team</span></a>
+<a href="regions.html#contact"><span class="fa">تماس با ما</span><span class="en">Contact Us</span></a>
 </nav>
-<button class="lang-switch" id="langSwitch" type="button">EN</button>
+<div class="header-tools"><span aria-label="شمارنده بازدیدکنندگان" class="visit-counter"><span class="fa">بازدید</span><span class="en">Visits</span><strong id="visitCount">—</strong></span><button class="lang-switch" id="langSwitch" type="button">FA | EN</button></div>
 </div>
 <div class="province-nav"><div class="province-nav-inner">
-<a href="hormozgan.html"><span class="fa">← هرمزگان</span><span class="en">← Hormozgan</span></a>
-<span><span class="fa">۱۱ | یزد</span><span class="en">11 | Yazd</span></span>
-<a href="isfahan.html"><span class="fa">اصفهان →</span><span class="en">Isfahan →</span></a>
+<a href="kerman.html"><span class="fa">← استان قبلی</span><span class="en">← Previous Province</span></a>
+<span><span class="fa">۱۲ | یزد</span><span class="en">۱۲ | Yazd</span></span>
+<a href="isfahan.html"><span class="fa">استان بعدی →</span><span class="en">Next Province →</span></a>
+<a class="map-shortcut" href="index.html"><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a>
 </div></div>
 </div>
 <header class="hero">
@@ -88,18 +181,9 @@ body.english .dropdown-content{right:auto;left:0}
 <span class="fa">ایران، هزار رنگ | روایت تصویری پوشش زنان ایران</span>
 <span class="en">Iran, A Thousand Colors | A visual story of women's dress in Iran</span>
 </div>
-<h1>
-<span class="fa">یزد؛ روایت تاریخ، هنر و زندگی</span>
-<span class="en">Yazd: A Story of History, Art and Life</span>
-</h1>
-<p class="slogan">
-<span class="fa">«یزد؛ نقشِ ماندگار در دلِ کویر»</span>
-<span class="en">“Yazd: Timeless Patterns in the Heart of the Desert”</span>
-</p>
-<p class="subtitle">
-<span class="fa">سفری تصویری میان پوشش زنان، فرهنگ زرتشتی، روستاهای کهن، بادگیرها، بناهای تاریخی و طعم‌های به‌یادماندنی سرزمین یزد</span>
-<span class="en">A visual journey through women's dress, Zoroastrian culture, historic villages, windcatchers, architecture, and the memorable flavors of Yazd.</span>
-</p>
+<h1><span class="fa">یزد؛ روایت پوشش، فرهنگ و زندگی</span><span class="en">Yazd: Clothing, Culture and Life</span></h1>
+<p class="subtitle"><span class="fa">سفری تصویری در شهرهای خشتی، آبادی‌های کویری و میراث زرتشتی و بومی یزد</span><span class="en">A visual journey through the landscapes, clothing, heritage and everyday life of Yazd.</span></p>
+<p><span class="fa">استان یزد با اقلیم خشک، شهرهای تاریخی، آب‌انبارها، قنات‌ها و تنوع فرهنگی شناخته می‌شود. پوشاک زنان در شهرها، روستاها و جامعه زرتشتی یکسان نبوده و در دوره‌های مختلف تغییر کرده است.</span><span class="en">This page presents selected aspects of the cultural diversity, traditional clothing, settlements and heritage of Yazd.</span></p>
 </header>
 <nav class="page-nav">
 <a href="#art"><span class="fa">اثر هنری</span><span class="en">Artwork</span></a>
@@ -111,385 +195,90 @@ body.english .dropdown-content{right:auto;left:0}
 <a href="#sources"><span class="fa">منابع</span><span class="en">Sources</span></a>
 </nav>
 <main>
-<section id="art">
-<h2>
-<span class="fa">۱. تصویر یزد؛ روایت یک سرزمین</span>
-<span class="en">1. Yazd in Art: A Land's Story</span>
-</h2>
-<div class="art-grid"><div><img alt="اثر هنری یزد با پوشش سنتی زنان و معماری کویری" src="yazd.png"/><p class="caption">
-<span class="fa">اثر تصویری یزد از مجموعهٔ «ایران، هزار رنگ»</span>
-<span class="en">The Yazd artwork from “Iran, A Thousand Colors”</span>
-</p><img alt="لیبل تصویری معرفی پوشش محلی زنان و فرهنگ یزد" src="province-labels/yazd-label.webp"/ loading="lazy decoding="async"<p class="caption">
-<span class="fa">لیبل اختصاصی یزد؛ راهنمای تصویری پوشش، جاذبه‌ها و خوراک محلی</span>
-<span class="en">Yazd's exhibition label: a visual guide to clothing, landmarks, and local food</span>
-</p></div><div><p>
-<span class="fa">در این اثر، پوشش سنتی زنان، معماری خشتی، بادگیرها و نقش‌مایه‌های کاشی در کنار هم قرار گرفته‌اند؛ عناصری که هرکدام بخشی از حافظهٔ فرهنگی یزد را روایت می‌کنند. رنگ‌های خاکی و آجری در کنار فیروزه‌ای، یادآور پیوند زندگی با کویر و هنر معماری این سرزمین‌اند.</span>
-<span class="en">This artwork brings together traditional women's clothing, adobe architecture, windcatchers, and tile motifs. Each element tells part of Yazd's cultural memory. Earthy tones alongside turquoise reflect the relationship between desert life and the region's architectural art.</span>
-</p><div class="quote">
-<span class="fa">در سرزمین بادگیرها، هر نقش بر پارچه و هر سایه بر دیوار خشتی، قصه‌ای از سازگاری، زیبایی و ماندگاری را بازگو می‌کند.</span>
-<span class="en">In the land of windcatchers, every textile pattern and every shadow on an adobe wall tells a story of adaptation, beauty, and endurance.</span>
-</div><p class="small">
-<span class="fa">این تصویر، اثر هنری مجموعه است؛ توضیحات این صفحه برای معرفی فرهنگی و تاریخی استان ارائه شده‌اند.</span>
-<span class="en">This is the artwork created for the collection. The descriptions on this page provide cultural and historical context about the province.</span>
-</p></div></div>
+<section id="art"><h2><span class="fa">۱. تصویر یزد؛ روایت یک سرزمین</span><span class="en">1. Yazd in Art: A Land's Story</span></h2><div class="art-grid"><div><div class="art-image image-placeholder" role="img">جایگاه تصویر پوستر استان؛ به‌زودی</div><p class="caption"><span class="fa">جایگاه اثر تصویری یزد از مجموعه «ایران، هزار رنگ»</span><span class="en">Yazd artwork placeholder from “Iran, A Thousand Colors”</span></p></div><div><p><span class="fa">این بخش برای معرفی تصویری بخشی از فرهنگ، پوشش زنان، طبیعت و میراث یزد در نظر گرفته شده است. پوستر اختصاصی استان در مرحله بعد به این جایگاه افزوده خواهد شد.</span><span class="en">This section is reserved for a visual introduction to the clothing, landscapes and heritage of Yazd. The province artwork will be added here later.</span></p></div></div><p class="section-note"><span class="fa">استان یزد گستره‌ای پهناور با اقلیم‌ها و فرهنگ‌های گوناگون است؛ از نواحی کویری و شهرهای تاریخی تا مناطق کوهستانی، روستاهای کشاورزی و بخش‌هایی با فرهنگ بلوچ و زرتشتی. پوشاک سنتی زنان نیز متنوع است و نباید آن را به یک نمونه واحد فروکاست.</span><span class="en">This artwork will introduce selected cultural and visual elements of Yazd.</span></p>
 </section>
-<section id="clothing">
-<h2>
-<span class="fa">۲. پوشش زنان یزد؛ زیبایی در جزئیات</span>
-<span class="en">2. Women's Dress in Yazd: Beauty in the Details</span>
-</h2>
-<div class="art-grid"><div><img alt="لیبل تصویری معرفی پوشش محلی زنان و فرهنگ یزد" src="province-labels/yazd-label.webp"/ loading="lazy decoding="async"</div><div><p>
-<span class="fa">پوشاک سنتی زنان یزد در همهٔ شهرها، روستاها و دوره‌های تاریخی یکسان نبوده است. جنس پارچه، رنگ، طرح، شیوهٔ بستن روسری و ترکیب لباس‌ها می‌توانسته با توجه به محل زندگی، شرایط اقلیمی، شیوهٔ زندگی و سنت‌های خانوادگی تفاوت داشته باشد. برای شناخت دقیق این پوشش‌ها، عکس‌های تاریخی، روایت‌های محلی و پژوهش‌های مردم‌شناختی اهمیت دارند.</span>
-<span class="en">Traditional women's clothing in Yazd was not uniform across all towns, villages, or historical periods. Fabrics, colors, patterns, headscarf styles, and garment combinations varied with locality, climate, lifestyle, and family traditions. Historical photographs, local accounts, and ethnographic research are important for understanding these styles accurately.</span>
-</p><div class="tiles">
-<article class="tile">
-<h3>
-<span class="fa">پیراهن، شلوار و دامن</span>
-<span class="en">Shirts, Trousers and Skirts</span>
-</h3>
-<p>
-<span class="fa">در برخی نمونه‌های تاریخی پوشاک زنان این منطقه، پیراهن، شلوار و دامن‌های چین‌دار دیده می‌شود. شکل و اندازهٔ لباس‌ها با توجه به دوره و موقعیت اجتماعی متفاوت بوده و نباید یک نمونه را نمایندهٔ همهٔ پوشش‌های یزد دانست.</span>
-<span class="en">Some historical examples of women's clothing in the region include shirts, trousers, and gathered skirts. Garment shapes and sizes varied by period and social context, so one example should not be treated as representative of all Yazdi dress.</span>
-</p>
-</article>
-<article class="tile">
-<h3>
-<span class="fa">چارقد و پوشش سر</span>
-<span class="en">Headscarves and Head Coverings</span>
-</h3>
-<p>
-<span class="fa">روسری و چارقد از اجزای مهم پوشش زنان در بسیاری از مناطق ایران بوده‌اند. رنگ، جنس و شیوهٔ بستن آن‌ها در نمونه‌های مختلف تفاوت دارد؛ ثبت این جزئیات به شناخت دقیق‌تر پوشاک محلی کمک می‌کند.</span>
-<span class="en">Headscarves have been important elements of women's clothing across many parts of Iran. Their colors, fabrics, and tying methods differ between examples, and documenting these details helps preserve local clothing traditions.</span>
-</p>
-</article>
-</div><h3>
-<span class="fa">پوشش زنان زرتشتی یزد</span>
-<span class="en">Clothing of Zoroastrian Women in Yazd</span>
-</h3><p>
-<span class="fa">جامعهٔ زرتشتی یزد بخشی مهم از تاریخ و فرهنگ این استان است. در برخی نمونه‌های تاریخی پوشاک زنان زرتشتی، دامن‌های رنگی یا راه‌راه، پیراهن، شلوار و پوشش‌های سر با نام‌هایی مانند لچک و مکنی گزارش شده‌اند. شکل، جنس و ترکیب این اجزا در دوره‌ها و خانواده‌های مختلف یکسان نبوده است.</span>
-<span class="en">Yazd's Zoroastrian community is an important part of the province's history and culture. Some historical examples of Zoroastrian women's clothing describe colorful or striped skirts, shirts, trousers, and head coverings referred to as lachaks and maknis. The form, fabric, and combination of these elements varied across periods and families.</span>
-</p><div class="tiles">
-<article class="tile">
-<h3>
-<span class="fa">رنگ و نقش پارچه</span>
-<span class="en">Textile Colors and Patterns</span>
-</h3>
-<p>
-<span class="fa">رنگ‌های شاد و پارچه‌های نقش‌دار در برخی لباس‌های محلی جلوه‌ای چشمگیر دارند. برای بازسازی دقیق لباس زرتشتیان، باید نمونهٔ تاریخی مشخصی انتخاب شود و از ترکیب جزئیات متعلق به دوره‌های مختلف خودداری کرد.</span>
-<span class="en">Bright colors and patterned fabrics are striking features of some local garments. Accurate reconstruction of Zoroastrian clothing should be based on a specific historical example rather than combining details from different periods.</span>
-</p>
-</article>
-<article class="tile">
-<h3>
-<span class="fa">لچک و مکنی</span>
-<span class="en">Lachak and Makni</span>
-</h3>
-<p>
-<span class="fa">این نام‌ها در توصیف برخی نمونه‌های پوشش سر زنان زرتشتی به کار می‌روند. شکل و شیوهٔ استفاده از پوشش سر باید بر اساس تصویر یا سندی که به همان دوره و جامعه مربوط است بررسی شود.</span>
-<span class="en">These terms appear in descriptions of some Zoroastrian women's head coverings. Their shape and use should be examined through images or records relating to the relevant period and community.</span>
-</p>
-</article>
-</div><div class="quote">
-<span class="fa">پوشش زنان یزد و پوشش زنان زرتشتی دو روایت مرتبط اما متمایزند؛ ثبت تفاوت‌های آن‌ها، بخشی از احترام به تنوع فرهنگی ایران است.</span>
-<span class="en">Women's clothing in Yazd and Zoroastrian women's dress are related but distinct stories. Documenting their differences is part of respecting Iran's cultural diversity.</span>
-</div><p class="small">
-<span class="fa">برای نسبت‌دادن هر مدل لباس به جامعه یا دوره‌ای مشخص، استفاده از منابع مردم‌شناختی، تصاویر تاریخی یا مجموعه‌های موزه‌ای ضروری است.</span>
-<span class="en">Ethnographic sources, historical photographs, or museum collections are necessary when linking a particular garment to a specific community or period.</span>
-</p></div></div>
+<section id="clothing"><h2><span class="fa">۲. پوشش زنان یزد؛ تنوع در جزئیات</span><span class="en">2. Women's Dress in Yazd: Diversity in Detail</span></h2><div class="art-grid"><div><div class="art-image image-placeholder" role="img">جایگاه تصویر لیبل استان؛ به‌زودی</div><p class="caption"><span class="fa">جایگاه لیبل معرفی پوشش و فرهنگ یزد؛ تصویر در نسخه بعدی افزوده می‌شود</span><span class="en">Exhibition label placeholder for Yazd — image to be added later.</span></p></div><div><p><span class="fa">در پژوهش‌های مربوط به پوشاک مناطق کویری، یزد در کنار اصفهان، ابیانه، سمنان و کرمان بررسی شده است. برای معرفی پوشش زنان یزد باید میان پوشش شهری، روستایی و سنت‌های جامعه زرتشتی تمایز گذاشت؛ نام و شکل اجزا نیز نیازمند بررسی نمونه‌های محلی و اسناد تصویری است.</span><span class="en">Women’s clothing varies across local communities, geography and generations.</span></p><article class="tile"><h3><span class="fa">پوشش شهری تاریخی</span></h3><p><span class="fa">در تصاویر و اسناد تاریخی، پوشش زنان شهرهای کویری با سرپوش‌ها و پوشش‌های بلند و متناسب با هنجارهای اجتماعی زمان دیده می‌شود. جزئیات آن در دوره‌های مختلف یکسان نبوده است.</span><span class="en">در تصاویر و اسناد تاریخی، پوشش زنان شهرهای کویری با سرپوش‌ها و پوشش‌های بلند و متناسب با هنجارهای اجتماعی زمان دیده می‌شود. جزئیات آن در دوره‌های مختلف یکسان نبوده است.</span></p></article><article class="tile"><h3><span class="fa">پوشش روستایی</span></h3><p><span class="fa">در آبادی‌های استان، نوع پارچه و شیوه پوشش با اقلیم، دسترسی به منسوجات و شیوه زندگی خانوادگی پیوند داشته است.</span><span class="en">در آبادی‌های استان، نوع پارچه و شیوه پوشش با اقلیم، دسترسی به منسوجات و شیوه زندگی خانوادگی پیوند داشته است.</span></p></article><article class="tile"><h3><span class="fa">جامعه زرتشتی یزد</span></h3><p><span class="fa">پوشاک و آیین‌های پوششی زنان زرتشتی باید در بستر تاریخ و سنت‌های همان جامعه معرفی شود و نباید به همه زنان استان تعمیم داده شود.</span><span class="en">پوشاک و آیین‌های پوششی زنان زرتشتی باید در بستر تاریخ و سنت‌های همان جامعه معرفی شود و نباید به همه زنان استان تعمیم داده شود.</span></p></article><article class="tile"><h3><span class="fa">پژوهش و مستندسازی</span></h3><p><span class="fa">برای ثبت نام‌های بومی و جزئیات دوخت، گفت‌وگو با زنان سالخورده و بررسی عکس‌ها و نمونه‌های موزه‌ای ضروری است.</span><span class="en">برای ثبت نام‌های بومی و جزئیات دوخت، گفت‌وگو با زنان سالخورده و بررسی عکس‌ها و نمونه‌های موزه‌ای ضروری است.</span></p></article></div></div><p class="section-note"><span class="fa">مطالب این بخش، بخشی از معرفی پوشش زنان استان یزد است؛ برای شناخت کامل‌تر، باید پوشش هر منطقه و روستا جداگانه و با بررسی منابع معتبر و روایت‌های محلی مطالعه شود.</span><span class="en">This section is one part of the introduction to women’s dress in Iran. A fuller understanding requires studying each area and village separately through reliable sources and local accounts.</span></p>
 </section>
-<section id="villages">
-<h2>
-<span class="fa">۳. شهرها و روستاهای یزد؛ تنوع در دل کویر</span>
-<span class="en">3. Yazd's Towns and Villages: Diversity in the Desert</span>
-</h2>
-<div class="tiles"><article class="tile"><h3><span class="fa">چشم‌انداز فرهنگی یزد</span><span class="en">Yazd Cultural Landscape</span></h3><p>
-<span class="fa">استان یزد تنها به بافت تاریخی شهر یزد محدود نیست. از شهرهای تاریخی و روستاهای خشتی تا نواحی کوهپایه‌ای، هر منطقه ویژگی‌های طبیعی، معماری و فرهنگی خود را دارد. معرفی این مناطق فرصتی برای شناخت شیوه‌های زندگی، مهارت‌های بومی و روایت‌های محلی است.</span>
-<span class="en">Yazd Province extends beyond the historic city center. From historic towns and adobe villages to foothill settlements, each area has its own natural, architectural, and cultural character. These places offer insight into local lifestyles, traditional skills, and community stories.</span>
-</p></article><article class="tile">
-<h3>
-<span class="fa">میبد</span>
-<span class="en">Meybod</span>
-</h3>
-<p>
-<span class="fa">میبد با نارین‌قلعه، بافت تاریخی، سفال و سرامیک و زیلوبافی شناخته می‌شود. نقش‌های هندسی و هنرهای دست‌ساز این شهر بخشی از هویت فرهنگی آن هستند.</span>
-<span class="en">Meybod is known for Narin Castle, its historic fabric, pottery, ceramics, and zilu weaving. Geometric patterns and handmade crafts form part of the town's cultural identity.</span>
-</p>
-</article><article class="tile">
-<h3>
-<span class="fa">خرانق</span>
-<span class="en">Kharanaq</span>
-</h3>
-<p>
-<span class="fa">خرانق روستایی تاریخی با خانه‌های خشتی، گذرهای قدیمی و چشم‌اندازی کویری است. معماری این روستا نمونه‌ای از سازگاری سکونتگاه‌های سنتی با محیط خشک منطقه به شمار می‌رود.</span>
-<span class="en">Kharanaq is a historic village with adobe houses, old passages, and a desert landscape. Its architecture illustrates how traditional settlements adapted to the region's arid environment.</span>
-</p>
-</article><article class="tile">
-<h3>
-<span class="fa">فهرج</span>
-<span class="en">Fahraj</span>
-</h3>
-<p>
-<span class="fa">فهرج با بافت تاریخی و مسجد کهن خود از نقاط مهم پیرامون شهر یزد است. معماری خشتی و فضای روستایی آن برای شناخت تاریخ سکونت در این منطقه اهمیت دارد.</span>
-<span class="en">Fahraj is known for its historic settlement and ancient mosque near Yazd. Its adobe architecture and rural setting are important to understanding settlement history in the region.</span>
-</p>
-</article><article class="tile">
-<h3>
-<span class="fa">تفت</span>
-<span class="en">Taft</span>
-</h3>
-<p>
-<span class="fa">تفت در نزدیکی دامنه‌های شیرکوه قرار دارد و باغ‌ها و چشم‌اندازهای آن با بخش‌های خشک‌تر استان تفاوت دارد. این منطقه چهره‌ای دیگر از تنوع طبیعی یزد را نشان می‌دهد.</span>
-<span class="en">Taft lies near the foothills of Shirkuh. Its orchards and landscapes differ from the drier parts of the province, revealing another side of Yazd's natural diversity.</span>
-</p>
-</article><article class="tile">
-<h3>
-<span class="fa">چک‌چک</span>
-<span class="en">Chak Chak</span>
-</h3>
-<p>
-<span class="fa">چک‌چک، زیارتگاهی مهم برای زرتشتیان، در محیط کوهستانی استان قرار دارد. این مکان پیوند آیین، جغرافیا و حافظهٔ فرهنگی جامعهٔ زرتشتی را بازتاب می‌دهد.</span>
-<span class="en">Chak Chak, an important Zoroastrian pilgrimage site, lies in the province's mountainous landscape. It reflects the relationship between religious tradition, geography, and Zoroastrian cultural memory.</span>
-</p>
-</article></div>
-<p class="small">
-<span class="fa">در نسخه‌های بعدی می‌توان این بخش را با نام روستاهای بیشتر، تصاویر مستند و روایت مستقیم ساکنان تکمیل کرد.</span>
-<span class="en">Future versions can expand this section with more village names, documentary photographs, and first-hand accounts from residents.</span>
-</p></section>
-<section id="history">
-<h2>
-<span class="fa">۴. تاریخ، معماری و طبیعت</span>
-<span class="en">4. History, Architecture, and Nature</span>
-</h2>
-<div class="tiles"><article class="tile"><h3>
-<span class="fa">بافت تاریخی یزد و بادگیرها</span>
-<span class="en">Historic Yazd and Windcatchers</span>
-</h3><p>
-<span class="fa">بافت تاریخی یزد با خانه‌های خشتی، کوچه‌های باریک، ساباط‌ها و بادگیرها شناخته می‌شود. بادگیرها به تهویهٔ طبیعی ساختمان‌ها کمک می‌کردند و بخشی از دانش معماری بومی در اقلیم گرم و خشک هستند. بافت تاریخی یزد در فهرست میراث جهانی یونسکو ثبت شده است.</span>
-<span class="en">Historic Yazd is known for its adobe houses, narrow alleys, shaded passages, and windcatchers. Windcatchers helped ventilate buildings naturally and represent local architectural knowledge in a hot, dry climate. The Historic City of Yazd is a UNESCO World Heritage Site.</span>
-</p></article><article class="tile"><h3>
-<span class="fa">مجموعهٔ امیرچخماق</span>
-<span class="en">Amir Chakhmaq Complex</span>
-</h3><p>
-<span class="fa">مجموعهٔ امیرچخماق از شناخته‌شده‌ترین نشانه‌های شهر یزد است. نمای طاق‌دار و ساختار متقارن آن، جلوه‌ای شاخص از معماری تاریخی شهر به وجود آورده است.</span>
-<span class="en">The Amir Chakhmaq Complex is one of Yazd's best-known landmarks. Its arched facade and symmetrical composition create a distinctive example of the city's historic architecture.</span>
-</p></article><article class="tile"><h3>
-<span class="fa">باغ دولت‌آباد</span>
-<span class="en">Dowlat Abad Garden</span>
-</h3><p>
-<span class="fa">باغ دولت‌آباد با عمارت تاریخی، فضای سبز و بادگیر بلند خود، نمونه‌ای از پیوند معماری، آب و طبیعت در اقلیم کویری است. تضاد رنگ سبز باغ با دیوارهای خاکی، تصویری به‌یادماندنی از یزد می‌سازد.</span>
-<span class="en">Dowlat Abad Garden, with its historic pavilion, greenery, and tall windcatcher, illustrates the relationship between architecture, water, and nature in a desert climate. The contrast between the garden's greenery and its earthen walls creates a memorable image of Yazd.</span>
-</p></article><article class="tile"><h3>
-<span class="fa">مسجد جامع یزد</span>
-<span class="en">Jameh Mosque of Yazd</span>
-</h3><p>
-<span class="fa">مسجد جامع یزد با کاشی‌کاری‌های فیروزه‌ای و لاجوردی، کتیبه‌ها و مناره‌های بلند شناخته می‌شود. رنگ و نقش در این بنا، جلوه‌ای از هنر معماری و کاشی‌کاری ایران را به نمایش می‌گذارد.</span>
-<span class="en">Jameh Mosque of Yazd is known for its turquoise and cobalt tilework, inscriptions, and tall minarets. Its colors and patterns showcase the art of Iranian architecture and tilework.</span>
-</p></article><article class="tile"><h3>
-<span class="fa">آتشکده و میراث زرتشتی</span>
-<span class="en">Fire Temple and Zoroastrian Heritage</span>
-</h3><p>
-<span class="fa">آتشکدهٔ زرتشتیان یزد و مکان‌های مرتبط با تاریخ این جامعه، بخش مهمی از میراث فرهنگی استان هستند. این آثار فرصتی برای آشنایی با تاریخ، آیین‌ها و حضور دیرپای جامعهٔ زرتشتی در منطقه فراهم می‌کنند.</span>
-<span class="en">Yazd's Zoroastrian Fire Temple and sites associated with the community's history are important parts of the province's cultural heritage. They offer opportunities to learn about Zoroastrian history, traditions, and long-standing presence in the region.</span>
-</p></article><article class="tile"><h3>
-<span class="fa">قنات‌ها و دانش بومی</span>
-<span class="en">Qanats and Local Knowledge</span>
-</h3><p>
-<span class="fa">قنات‌ها برای انتقال آب در سرزمین خشک اهمیت داشته‌اند. ساخت و نگهداری آن‌ها به دانش دقیق دربارهٔ زمین، آب و شیب مسیر نیاز داشت. قنات‌ها و بادگیرها در کنار هم، بخشی از راهکارهای سنتی زندگی در اقلیم کویری را نشان می‌دهند.</span>
-<span class="en">Qanats have been important for carrying water through arid landscapes. Building and maintaining them required detailed knowledge of the land, water, and slope. Together, qanats and windcatchers illustrate traditional approaches to living in a desert climate.</span>
-</p></article></div>
+<section id="villages"><h2><span class="fa">۳. روستاها و زیست‌بوم یزد</span><span class="en">3. Villages and Landscapes of Yazd</span></h2><p><span class="fa">پهنه یزد از آبادی‌های کویری و واحه‌های کشاورزی تا روستاهای کوهستانی و مناطق عشایری گسترده است. هر ناحیه تاریخ و شیوه زیست خاص خود را دارد.</span><span class="en">The settlements and landscapes of Yazd reflect a range of local environments and ways of life.</span></p><div class="tiles"><article class="tile"><h3><span class="fa">میبد</span></h3><p><span class="fa">بافت تاریخی میبد، نارین‌قلعه و زیست‌بوم پیرامون آن بخشی از تاریخ سکونت در اقلیم کویری را نشان می‌دهد.</span><span class="en">بافت تاریخی میبد، نارین‌قلعه و زیست‌بوم پیرامون آن بخشی از تاریخ سکونت در اقلیم کویری را نشان می‌دهد.</span></p></article><article class="tile"><h3><span class="fa">فهرج</span></h3><p><span class="fa">روستای تاریخی فهرج با مسجد جامع و بافت خشتی از نمونه‌های مهم معماری بومی استان است.</span><span class="en">روستای تاریخی فهرج با مسجد جامع و بافت خشتی از نمونه‌های مهم معماری بومی استان است.</span></p></article><article class="tile"><h3><span class="fa">خَرانَق</span></h3><p><span class="fa">بافت پلکانی و تاریخی خرانق با سازگاری معماری با محیط خشک شناخته می‌شود.</span><span class="en">بافت پلکانی و تاریخی خرانق با سازگاری معماری با محیط خشک شناخته می‌شود.</span></p></article></div></section>
+<section id="history"><h2><span class="fa">۴. تاریخ، معماری و طبیعت یزد</span><span class="en">4. History, Architecture and Nature of Yazd</span></h2><article class="tile"><h3><span class="fa">بافت تاریخی یزد</span></h3><p><span class="fa">بافت خشتی یزد و سازه‌های سازگار با گرما و کم‌آبی، از ویژگی‌های برجسته معماری منطقه‌اند.</span><span class="en">بافت خشتی یزد و سازه‌های سازگار با گرما و کم‌آبی، از ویژگی‌های برجسته معماری منطقه‌اند.</span></p></article><article class="tile"><h3><span class="fa">قنات و آب‌انبار</span></h3><p><span class="fa">سامانه‌های سنتی آب‌رسانی، از جمله قنات‌ها و آب‌انبارها، نقش مهمی در شکل‌گیری سکونتگاه‌ها داشته‌اند.</span><span class="en">سامانه‌های سنتی آب‌رسانی، از جمله قنات‌ها و آب‌انبارها، نقش مهمی در شکل‌گیری سکونتگاه‌ها داشته‌اند.</span></p></article><article class="tile"><h3><span class="fa">باغ دولت‌آباد</span></h3><p><span class="fa">باغ دولت‌آباد و بادگیر بلند آن نمونه‌ای شاخص از پیوند باغ ایرانی با دانش اقلیمی است.</span><span class="en">باغ دولت‌آباد و بادگیر بلند آن نمونه‌ای شاخص از پیوند باغ ایرانی با دانش اقلیمی است.</span></p></article></section>
+<section id="food"><h2><span class="fa">۵. طعم‌های محلی یزد</span><span class="en">5. Local Flavours of Yazd</span></h2><p><span class="fa">خوراک یزد با محصولات کشاورزی، اقلیم خشک و سنت‌های شهری و روستایی پیوند دارد؛ شیرینی‌ها و فرآورده‌های خرما، پسته و زیره از جلوه‌های شناخته‌شده آن‌اند.</span><span class="en">Local food in Yazd reflects the region's climate, produce, livelihoods and family traditions.</span></p><div class="tiles"><article class="tile"><h3><span class="fa">قیمه یزدی</span></h3><p><span class="fa">خوراکی محلی با شیوه پخت و ترکیب مواد ویژه که در سفره‌های یزدی شناخته شده است.</span><span class="en">خوراکی محلی با شیوه پخت و ترکیب مواد ویژه که در سفره‌های یزدی شناخته شده است.</span></p></article><article class="tile"><h3><span class="fa">آش شولی</span></h3><p><span class="fa">آش محلی یزد که با سبزی و چغندر و چاشنی‌های متنوع تهیه می‌شود.</span><span class="en">آش محلی یزد که با سبزی و چغندر و چاشنی‌های متنوع تهیه می‌شود.</span></p></article><article class="tile"><h3><span class="fa">قطاب و باقلوا</span></h3><p><span class="fa">شیرینی‌های شناخته‌شده یزد که در سنت قنادی و پذیرایی جایگاه دارند.</span><span class="en">شیرینی‌های شناخته‌شده یزد که در سنت قنادی و پذیرایی جایگاه دارند.</span></p></article></div></section>
+<section id="products"><h2><span class="fa">۶. هنرها و محصولات بومی یزد</span><span class="en">6. Local Crafts and Products of Yazd</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">ترمه‌بافی</span></h3><p><span class="fa">ترمه از منسوجات نفیس و شناخته‌شده یزد است.</span><span class="en">ترمه از منسوجات نفیس و شناخته‌شده یزد است.</span></p></article><article class="tile"><h3><span class="fa">دارایی‌بافی</span></h3><p><span class="fa">گونه‌ای پارچه‌بافی سنتی با نقش‌های رنگی که در یزد شناخته می‌شود.</span><span class="en">گونه‌ای پارچه‌بافی سنتی با نقش‌های رنگی که در یزد شناخته می‌شود.</span></p></article><article class="tile"><h3><span class="fa">زیلوبافی میبد</span></h3><p><span class="fa">زیلوبافی از هنرهای سنتی میبد است و با الیاف طبیعی و نقش‌های هندسی بافته می‌شود.</span><span class="en">زیلوبافی از هنرهای سنتی میبد است و با الیاف طبیعی و نقش‌های هندسی بافته می‌شود.</span></p></article></div></section>
+<section id="sources">
+<h2><span class="fa">۷. منابع و مطالعه بیشتر</span><span class="en">7. Sources and Further Reading</span></h2>
+<p><span class="fa">برای تدوین این معرفی از منابع پژوهشی و فرهنگی درباره یزد استفاده شده است. نام‌گذاری‌های محلی و تفاوت‌های منطقه‌ای باید در پژوهش‌های بعدی و با گفت‌وگو با آگاهان هر منطقه تکمیل شوند.</span><span class="en">This introduction draws on research and cultural sources about Yazd. Local terminology and regional differences should be further documented through field research and consultation with local knowledge holders.</span></p>
+<ul class="source-list"><li><a href="https://www.magiran.com/paper/1710505/" rel="noopener" target="_blank">پژوهش پوشاک سنتی زنان مناطق کویری ایران</a></li><li><a href="https://isnac.ir/AAHF-ABAHEG" rel="noopener" target="_blank">بررسی پوشاک و هویت فرهنگی بانوان شهر یزد</a></li><li><a href="https://whc.unesco.org/en/list/1544/" rel="noopener" target="_blank">پرونده ثبت جهانی شهر تاریخی یزد</a></li></ul>
+<p class="small"><span class="fa">این منابع نقطه شروع پژوهش‌اند؛ ذکر نام یک وب‌سایت به معنی تأیید تک‌تک جزئیات این صفحه از سوی آن وب‌سایت نیست. برای نسبت‌دادن یک نوع پوشش به روستایی مشخص، منبع تخصصی یا تأیید محلی جداگانه لازم است.</span><span class="en">These resources are starting points for research; listing a website does not mean it verifies every detail on this page. Assigning a specific clothing style to a particular village requires a specialized source or local confirmation.</span></p>
+<p class="section-note"><span class="fa">این فهرست، بخشی از منابع پیشنهادی برای مطالعه استان یزد است؛ بررسی دقیق هر موضوع به منابع تخصصی و محلی بیشتری نیاز دارد.</span><span class="en">This list is only a selection of suggested resources for studying Iran. Each topic may require further specialized and local sources.</span></p>
 </section>
-<section id="food">
-<h2>
-<span class="fa">۵. طعم‌های اصیل یزد</span>
-<span class="en">5. The Flavors of Yazd</span>
-</h2>
-<div class="tiles"><article class="tile"><h3><span class="fa">خوراک محلی یزد</span><span class="en">Yazd Local Cuisine</span></h3><p>
-<span class="fa">خوراک‌های محلی و شیرینی‌پزی سنتی در کنار معماری و پوشاک، بخشی از هویت فرهنگی یزد هستند. غذاهای این منطقه با مواد اولیهٔ محلی، ذائقهٔ خانوادگی و سنت‌های آشپزی شکل گرفته‌اند؛ شیرینی‌های یزد نیز در میان سوغات شناخته‌شدهٔ ایران جایگاه ویژه‌ای دارند.</span>
-<span class="en">Local food and traditional confectionery, alongside architecture and clothing, form part of Yazd's cultural identity. Regional dishes reflect local ingredients, family tastes, and cooking traditions, while Yazdi sweets are among Iran's best-known edible souvenirs.</span>
-</p></article><article class="tile">
-<h3>
-<span class="fa">آش شولی</span>
-<span class="en">Shooli Soup</span>
-</h3>
-<p>
-<span class="fa">آش شولی از غذاهای شناخته‌شدهٔ یزد است که معمولاً با سبزی، چغندر و مواد محلی تهیه می‌شود. در برخی دستورها از سرکه یا چاشنی‌های دیگر برای ایجاد طعمی ملس استفاده می‌کنند.</span>
-<span class="en">Shooli is a well-known Yazdi soup, usually made with herbs, beetroot, and local ingredients. Some recipes use vinegar or other seasonings to create a tangy flavor.</span>
-</p>
-</article><article class="tile">
-<h3>
-<span class="fa">قیمهٔ نخود یزدی</span>
-<span class="en">Yazdi Chickpea Stew</span>
-</h3>
-<p>
-<span class="fa">قیمهٔ نخود از خوراک‌های محلی یزد است که نخود در آن نقش اصلی دارد. دستور پخت و چاشنی‌ها ممکن است در خانواده‌ها و مناطق مختلف تفاوت داشته باشند.</span>
-<span class="en">Yazdi chickpea stew is a regional dish in which chickpeas play a central role. Recipes and seasonings may vary between families and localities.</span>
-</p>
-</article><article class="tile">
-<h3>
-<span class="fa">قطاب</span>
-<span class="en">Qottab</span>
-</h3>
-<p>
-<span class="fa">قطاب شیرینی‌ای مغزدار است که معمولاً با مغزهایی مانند بادام، شکر و عطر هل تهیه می‌شود و از مشهورترین سوغات خوراکی یزد به شمار می‌رود.</span>
-<span class="en">Qottab is a filled pastry commonly made with nuts such as almonds, sugar, and cardamom. It is one of Yazd's best-known edible souvenirs.</span>
-</p>
-</article><article class="tile">
-<h3>
-<span class="fa">باقلوا و حاجی‌بادام</span>
-<span class="en">Baklava and Haji Badam</span>
-</h3>
-<p>
-<span class="fa">باقلوا یزدی با لایه‌های شیرین و مغزدار و حاجی‌بادام با اندازهٔ کوچک و عطر بادام و هل، از شیرینی‌های شناخته‌شدهٔ قنادی‌های یزد هستند.</span>
-<span class="en">Yazdi baklava, with its sweet nut-filled layers, and small haji badam sweets flavored with almond and cardamom are well-known local confectionery.</span>
-</p>
-</article><article class="tile">
-<h3>
-<span class="fa">کیک یزدی</span>
-<span class="en">Yazdi Cake</span>
-</h3>
-<p>
-<span class="fa">کیک یزدی با عطر هل و گلاب شناخته می‌شود. این کیک کوچک در قنادی‌ها و سفره‌های پذیرایی جایگاه ویژه‌ای دارد و امروزه در بسیاری از شهرهای ایران نیز تهیه می‌شود.</span>
-<span class="en">Yazdi cake is known for its cardamom and rosewater aroma. This small cake is served in bakeries and at gatherings and is now made in many Iranian cities.</span>
-</p>
-</article><article class="tile">
-<h3>
-<span class="fa">پشمک و لوز</span>
-<span class="en">Pashmak and Loz</span>
-</h3>
-<p>
-<span class="fa">پشمک با بافت لطیف و رشته‌ای و لوز با ترکیب مغزها یا مواد شیرین، از دیگر شیرینی‌های سنتی و سوغات خوراکی یزد هستند.</span>
-<span class="en">Pashmak, with its delicate strand-like texture, and loz sweets made with nuts or other sweet ingredients are among Yazd's traditional confections.</span>
-</p>
-</article></div>
-<p class="small">
-<span class="fa">دستور پخت غذاها و شیرینی‌ها ممکن است در خانواده‌ها و قنادی‌های مختلف تفاوت داشته باشد.</span>
-<span class="en">Recipes for local dishes and sweets may vary between families and confectioners.</span>
-</p></section>
-<section id="products">
-<h2>
-<span class="fa">۶. محصولات محلی و صنایع‌دستی</span>
-<span class="en">6. Local Products and Handicrafts</span>
-</h2>
-<div class="tiles"><article class="tile">
-<h3>
-<span class="fa">زیلوبافی میبد</span>
-<span class="en">Meybod Zilu Weaving</span>
-</h3>
-<p>
-<span class="fa">زیلو زیراندازی دست‌باف با نقش‌های هندسی است که با زندگی در مناطق گرم و خشک پیوند دارد. میبد از مراکز شناخته‌شدهٔ این هنر سنتی به شمار می‌رود.</span>
-<span class="en">Zilu is a handwoven floor covering with geometric patterns, associated with life in hot, dry regions. Meybod is a well-known center for this traditional craft.</span>
-</p>
-</article><article class="tile">
-<h3>
-<span class="fa">ترمه‌بافی</span>
-<span class="en">Termeh Weaving</span>
-</h3>
-<p>
-<span class="fa">ترمه پارچه‌ای ظریف و نقش‌دار است که در محصولات تزئینی و کاربردهای گوناگون به کار می‌رود. طرح‌های پیچیده و رنگ‌های هماهنگ، از ویژگی‌های بصری آن هستند.</span>
-<span class="en">Termeh is a finely patterned textile used in decorative and practical products. Intricate designs and coordinated colors are among its visual features.</span>
-</p>
-</article><article class="tile">
-<h3>
-<span class="fa">سفال و سرامیک میبد</span>
-<span class="en">Meybod Pottery and Ceramics</span>
-</h3>
-<p>
-<span class="fa">سفال و سرامیک از هنرهای شناخته‌شدهٔ میبد هستند. برخی نمونه‌ها با نقش‌های هندسی، پرندگان و طرح‌های الهام‌گرفته از طبیعت تزئین می‌شوند.</span>
-<span class="en">Pottery and ceramics are well-known crafts in Meybod. Some pieces feature geometric patterns, birds, and designs inspired by nature.</span>
-</p>
-</article><article class="tile">
-<h3>
-<span class="fa">دارایی‌بافی و شمدبافی</span>
-<span class="en">Daraei and Shamad Weaving</span>
-</h3>
-<p>
-<span class="fa">این بافت‌های سنتی نمونه‌هایی از مهارت نساجی منطقه‌اند و در رنگ، بافت و کاربرد، جلوه‌های متنوعی دارند.</span>
-<span class="en">These traditional textiles reflect local weaving skills and offer a variety of colors, textures, and uses.</span>
-</p>
-</article><article class="tile">
-<h3>
-<span class="fa">شیرینی‌های سنتی</span>
-<span class="en">Traditional Sweets</span>
-</h3>
-<p>
-<span class="fa">قطاب، باقلوا، حاجی‌بادام، پشمک و کیک یزدی از سوغات خوراکی شناخته‌شدهٔ این استان‌اند و در بسیاری از قنادی‌های شهر عرضه می‌شوند.</span>
-<span class="en">Qottab, baklava, haji badam, pashmak, and Yazdi cake are among the province's well-known edible souvenirs, sold in many local confectioneries.</span>
-</p>
-</article></div>
+<section class="closing-note" id="continuing-research">
+<h2><span class="fa">ادامه روایت این سرزمین</span><span class="en">The Story Continues</span></h2>
+<p><span class="fa">مطالب این صفحه بخشی از روایت فرهنگی و تصویری استان یزد است و همه تنوع تاریخی، قومی و محلی آن را در بر نمی‌گیرد. برای شناخت دقیق‌تر پوشاک و شیوه‌های زندگی هر ناحیه، پژوهش میدانی، بررسی منابع معتبر و گفت‌وگو با زنان و آگاهان محلی ضروری است. نام‌ها و جزئیات پوشاک نیز ممکن است از شهری به شهر و از روستایی به روستای دیگر تفاوت داشته باشد.</span><span class="en">This page presents only selected aspects of Yazd's cultural story. A fuller account requires field research, reliable references and conversations with local women and knowledge holders. Clothing names and details may vary from one community to another.</span></p>
 </section>
-<section id="sources"><h2>
-<span class="fa">۷. منابع و مطالعهٔ بیشتر</span>
-<span class="en">7. Sources and Further Reading</span>
-</h2><ul class="source-list">
-<li>
-<a href="https://whc.unesco.org/en/list/1544/" rel="noopener" target="_blank">
-        UNESCO — Historic City of Yazd
-      </a>
-<span class="fa"> — اطلاعات مربوط به بافت تاریخی یزد و ثبت جهانی آن.</span>
-<span class="en"> — Information on Yazd's historic city and World Heritage status.</span>
-</li>
-<li>
-<a href="https://ich.unesco.org/" rel="noopener" target="_blank">
-        UNESCO — Intangible Cultural Heritage
-      </a>
-<span class="fa"> — آشنایی با میراث زنده، مهارت‌ها و سنت‌های فرهنگی.</span>
-<span class="en"> — Information on living heritage, traditional skills, and cultural practices.</span>
-</li>
-<li>
-<a href="https://www.iranicaonline.org/" rel="noopener" target="_blank">
-        Encyclopaedia Iranica
-      </a>
-<span class="fa"> — دانشنامهٔ پژوهشی دربارهٔ تاریخ و فرهنگ ایران.</span>
-<span class="en"> — An academic encyclopedia of Iranian history and culture.</span>
-</li>
-<li>
-<a href="https://www.visitiran.ir/" rel="noopener" target="_blank">
-        Visit Iran
-      </a>
-<span class="fa"> — اطلاعات گردشگری و معرفی جاذبه‌های ایران.</span>
-<span class="en"> — Tourism information and introductions to Iranian attractions.</span>
-</li>
-<li>
-<a href="https://www.trc-leiden.nl/" rel="noopener" target="_blank">
-        Textile Research Centre, Leiden
-      </a>
-<span class="fa"> — پژوهش دربارهٔ پوشاک، منسوجات و تاریخ لباس.</span>
-<span class="en"> — Research on clothing, textiles, and dress history.</span>
-</li>
-</ul><p class="caption">
-<span class="fa">برای شناخت دقیق‌تر تاریخ، معماری، پوشاک و میراث فرهنگی یزد، می‌توان از منابع زیر آغاز کرد. برای جزئیات پوشش زنان زرتشتی، بهتر است منابع تخصصی پوشاک و مجموعه‌های موزه‌ای نیز بررسی شوند.</span>
-<span class="en">The following resources are starting points for learning more about Yazd's history, architecture, clothing, and cultural heritage. Specialized clothing studies and museum collections should also be consulted for details about Zoroastrian women's dress.</span>
-</p><p class="caption">
-<span class="fa">این فهرست نقطهٔ شروع پژوهش است و به معنی تأیید تک‌تک جزئیات صفحه از سوی منابع یادشده نیست. برای انتساب دقیق هر نوع لباس به روستا یا جامعه‌ای مشخص، منبع تخصصی یا تأیید محلی جداگانه لازم است.</span>
-<span class="en">This list is a starting point for research and does not mean that every detail on this page is verified by the listed sources. Attributing a garment to a specific village or community requires a specialized source or local confirmation.</span>
-</p></section>
-<div style="text-align:center"><a class="back" href="index.html"><span class="fa">بازگشت به صفحه اصلی</span><span class="en">Back to Home</span></a></div>
+<div class="map-return"><a href="index.html"><span aria-hidden="true">⌖</span><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a></div>
 </main>
 <footer>
 <div><span class="fa">هنرمند و خالق آثار: مریم ساعی</span><span class="en">Artist and creator: Maryam Saei</span></div>
 <div><span class="fa">طراحی وب‌سایت و پژوهش فرهنگی: مرجان ساعی</span><span class="en">Website design and cultural research: Marjan Saei</span></div>
+<div class="footer-contact"><a href="tel:09109572003"><span class="fa">تماس: ۰۹۱۰۹۵۷۲۰۰۳</span><span class="en">Phone: 09109572003</span></a><span><span class="fa">اینستاگرام: به‌زودی</span><span class="en">Instagram: Coming soon</span></span></div>
+<div aria-label="فضای رزرو شده برای مشخصات مجوز" class="license-reserve"></div>
+<div class="copyright-note"><span class="fa">تمامی حقوق مادی و معنوی آثار هنری، تصاویر و محتوای اختصاصی نمایشگاه «ایران، هزار رنگ» محفوظ است. هرگونه کپی‌برداری، بازنشر، انتشار، اقتباس یا استفاده بدون اجازه کتبی صاحبان حقوق اثر ممنوع است.</span><span class="en">All material and intellectual rights to the original artworks, images, and exhibition content of “Iran, A Thousand Colors” are reserved. Copying, republication, distribution, adaptation, or use without written permission from the rights holders is prohibited.</span></div>
 <div style="margin-top:8px">© Iran, a Thousand Colors</div>
 </footer>
+<dialog class="image-viewer" id="imageViewer"><button aria-label="Close" id="closeViewer" type="button">×</button><img alt="نمایش بزرگ تصویر" id="viewerImage"/></dialog>
 <script>
-const langSwitch=document.getElementById("langSwitch");
-langSwitch.addEventListener("click",()=>{
- const english=!document.body.classList.contains("english");
- document.body.classList.toggle("english",english);
- document.documentElement.lang=english?"en":"fa";
- document.documentElement.dir=english?"ltr":"rtl";
- langSwitch.textContent=english?"FA":"EN";
+const langSwitch = document.getElementById("langSwitch");
+langSwitch.addEventListener("click", () => {
+  const english = !document.body.classList.contains("english");
+  document.body.classList.toggle("english", english);
+  document.documentElement.lang = english ? "en" : "fa";
+  document.documentElement.dir = english ? "ltr" : "rtl";
+  langSwitch.textContent = english ? "FA | EN" : "FA | EN";
 });
-const homeDropdown=document.getElementById("homeDropdown");
-homeDropdown.querySelector(".dropbtn").addEventListener("click",()=>{
- const opened=homeDropdown.classList.toggle("open");
- homeDropdown.querySelector(".dropbtn").setAttribute("aria-expanded",String(opened));
+
+// بزرگ‌نمایی تصویر پوستر و لیبل با کلیک؛ فایل اصلی دست‌نخورده می‌ماند.
+const imageViewer = document.getElementById("imageViewer");
+const viewerImage = document.getElementById("viewerImage");
+document.querySelectorAll(".zoomable").forEach((img) => {
+  img.addEventListener("click", () => {
+    viewerImage.src = img.currentSrc || img.src;
+    viewerImage.alt = img.alt;
+    imageViewer.showModal();
+  });
 });
-document.addEventListener("click",e=>{
- if(!homeDropdown.contains(e.target)){
-  homeDropdown.classList.remove("open");
-  homeDropdown.querySelector(".dropbtn").setAttribute("aria-expanded","false");
- }
+document.getElementById("closeViewer").addEventListener("click", () => imageViewer.close());
+imageViewer.addEventListener("click", (event) => { if (event.target === imageViewer) imageViewer.close(); });
+
+// شمارنده مشترک بازدید پس از اتصال سرویس شمارش سایت فعال می‌شود؛ عدد ساختگی نمایش داده نمی‌شود.
+
+const homeDropdown = document.getElementById("homeDropdown");
+const homeButton = homeDropdown.querySelector(".dropbtn");
+homeButton.addEventListener("click", (event) => {
+  event.preventDefault();
+  const opened = homeDropdown.classList.toggle("open");
+  homeButton.setAttribute("aria-expanded", String(opened));
 });
+
+document.addEventListener("click", (event) => {
+  if (!homeDropdown.contains(event.target)) {
+    homeDropdown.classList.remove("open");
+    homeButton.setAttribute("aria-expanded", "false");
+  }
+});
+
+if (window.matchMedia("(max-width:850px)").matches) {
+  const menu = document.querySelector(".main-menu");
+  const menuButton = document.createElement("button");
+  menuButton.type = "button";
+  menuButton.className = "mobile-menu-button";
+  menuButton.setAttribute("aria-label", "باز و بسته کردن منو");
+  menuButton.innerHTML = "☰";
+  menuButton.style.cssText = "order:2;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:9px;width:40px;height:38px;font-size:20px";
+  document.querySelector(".header-main").insertBefore(menuButton, menu);
+  menuButton.addEventListener("click", () => {
+    const opened = menu.classList.toggle("mobile-open");
+    menuButton.setAttribute("aria-expanded", String(opened));
+  });
+}
 </script>
 </body>
 </html>
