@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<!DOCTYPE html>
 
 <html dir="rtl" lang="fa">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="سمنان؛ روایت تصویری پوشش زنان، فرهنگ روستاها، تاریخ، طبیعت و خوراکی‌های محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
+<meta content="کرمانشاه؛ روایت تصویری پوشش زنان، فرهنگ بومی، تاریخ، طبیعت و خوراک محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
 <title>کرمانشاه | ایران، هزار رنگ</title>
 <style>
 :root{--cream:#f8f1e3;--paper:#fffaf0;--olive:#596447;--dark:#292b25;--gold:#b08b48;--rust:#b94e27;--teal:#245b60;--line:#dfd2b9}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{overflow-x:hidden}
 body{margin:0;background:var(--cream);color:var(--dark);font-family:Tahoma,Arial,sans-serif;line-height:1.95}
 a{color:inherit;text-decoration:none}
 
@@ -49,6 +49,31 @@ a{color:inherit;text-decoration:none}
   min-width:72px
 }
 .province-nav{background:#153f3b;color:#fff4df;padding:8px 16px}
+.map-shortcut{display:inline-flex;align-items:center;gap:7px;background:#b08b48;color:#fffaf0!important;padding:7px 14px!important;border-radius:20px;font-weight:700}
+.header-tools{display:flex;align-items:center;gap:10px;order:1}
+.visit-counter{display:inline-flex;align-items:center;gap:6px;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:30px;padding:7px 11px;font-size:11px;white-space:nowrap}
+.visit-counter strong{font-size:13px}
+.mobile-menu-button{display:none}
+.art-grid{grid-template-columns:minmax(0, .72fr) minmax(0,1.28fr);gap:26px}
+.art-grid>div:first-child{text-align:center}
+.art-grid img,.art-image{width:100%;max-width:330px;max-height:430px;object-fit:contain;margin-inline:auto;cursor:zoom-in}
+#art .art-image{max-width:330px;max-height:290px}
+#clothing .art-image{max-width:250px;max-height:340px}
+#art .art-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.closing-note{background:linear-gradient(135deg,#f7efdf,#fffaf0);border:1px solid #d8c6a5;border-right:4px solid #b08b48}
+.closing-note p{font-size:14px;line-height:2.2}
+.section-note{margin:18px 0 0;padding:10px 13px;border-right:3px solid #b08b48;background:#f7efdf;border-radius:8px;color:#756b58;font-size:11px;line-height:2.1}
+body.english .section-note{border-right:0;border-left:3px solid #b08b48}
+.map-return{display:flex;justify-content:center;margin:12px auto 28px}
+.map-return a{display:inline-flex;align-items:center;gap:9px;background:#153f3b;color:#fff4df;padding:12px 24px;border-radius:28px;font-weight:700;box-shadow:0 5px 15px #153f3b22}
+.footer-contact{margin:14px auto 8px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.footer-contact a{color:#245b60;text-decoration:underline;text-underline-offset:3px}
+.license-reserve{width:min(340px,90%);height:48px;margin:15px auto 8px;border:1px dashed #b9a783;border-radius:8px;background:#f2e9d8}
+.copyright-note{max-width:900px;margin:12px auto;padding:12px 16px;border-top:1px solid #d1c2a6;font-size:11px;line-height:2.1}
+.image-viewer{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);max-height:92vh}
+.image-viewer::backdrop{background:#17130fe8}
+.image-viewer img{display:block;max-width:90vw;max-height:88vh;object-fit:contain;border-radius:8px}
+.image-viewer button{position:absolute;top:8px;left:8px;border:0;border-radius:50%;width:38px;height:38px;background:#fff;color:#222;font-size:23px;cursor:pointer}
 .province-nav-inner{
   max-width:1200px;margin:auto;display:flex;align-items:center;
   justify-content:center;gap:20px;flex-wrap:wrap
@@ -89,26 +114,36 @@ footer{text-align:center;padding:25px 16px;background:#e9dec9;color:#5d584b;font
 body.english .quote{border-right:0;border-left:3px solid var(--gold)}body.english ul{padding-right:0;padding-left:22px}
 body.english .dropdown-content{right:auto;left:0}
 @media(max-width:850px){
+ .mobile-menu-button{display:block;flex:0 0 auto}
  .header-main{min-height:66px;padding:9px 14px;flex-wrap:wrap;gap:10px}
- .brand{font-size:14px;order:1}
+ .brand{font-size:14px;order:2}
  .brand-mark{width:35px;height:35px;font-size:17px}
- .lang-switch{order:3;margin-inline-start:0}
- .main-menu{display:none;order:3;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
+ .header-tools{order:1;margin-inline-start:auto;gap:6px}
+ .visit-counter{font-size:10px;padding:6px 8px}
+ .lang-switch{order:2;margin-inline-start:0;padding:8px 10px;min-width:65px}
+ .main-menu{display:none;order:4;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
  .main-menu.mobile-open{display:flex}
  .main-menu>a,.dropbtn{display:block;width:100%;padding:11px 12px;text-align:right;white-space:normal}
  html[dir="ltr"] .main-menu>a,html[dir="ltr"] .dropbtn{text-align:left}
  .dropdown-content{position:static;min-width:0;margin:0 10px 7px;box-shadow:none;background:#f0dfc1}
  .dropdown.open .dropdown-content{display:block}
- .hero{margin:18px 12px;padding:30px 17px}
+ .hero{margin:18px 12px;padding:26px 17px}
  .page-nav{padding:8px 12px}
  main{padding:0 12px 28px}
  section{padding:19px}
  .art-grid,.tiles{grid-template-columns:1fr}
- .province-nav-inner{gap:10px;font-size:11px}
+ .art-grid img,.art-image{max-width:min(78vw,300px);max-height:360px}
+ #art .art-image{max-height:250px}
+ #clothing .art-image{max-height:300px}
+ .province-nav-inner{gap:8px;font-size:11px}
+ .province-nav a,.province-nav span{font-size:11px}
+ .map-return a{width:100%;justify-content:center}
+ .footer-contact{gap:8px 16px}
 }
 @media(min-width:851px){
  .main-menu{display:flex!important}
 }
+.province-image-placeholder{width:100%;max-width:330px;min-height:250px;margin:0 auto 8px;padding:28px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px dashed #b9a783;border-radius:12px;background:linear-gradient(135deg,#f7efdf,#fffaf0);color:#756b58;font-size:14px}.province-image-placeholder small{display:block;margin-top:10px;font-size:10px;direction:ltr;color:#8a806e;overflow-wrap:anywhere}.tiles .tile{height:100%}@media(max-width:700px){.province-image-placeholder{min-height:190px}}
 </style>
 </head>
 <body>
@@ -133,313 +168,57 @@ body.english .dropdown-content{right:auto;left:0}
 <a href="regions.html#team"><span class="fa">عوامل پروژه</span><span class="en">Project Team</span></a>
 <a href="regions.html#contact"><span class="fa">تماس با ما</span><span class="en">Contact Us</span></a>
 </nav>
-<button class="lang-switch" id="langSwitch" type="button">FA | EN</button>
+<div class="header-tools"><span class="visit-counter" aria-label="شمارنده بازدیدکنندگان"><span class="fa">بازدید</span><span class="en">Visits</span><strong id="visitCount">—</strong></span><button class="lang-switch" id="langSwitch" type="button">FA | EN</button></div>
 </div>
 <div class="province-nav"><div class="province-nav-inner">
-<a href="hamedan.html"><span class="fa">← استان قبلی: همدان</span><span class="en">Previous: Hamedan →</span></a>
-<span><span class="fa">کرمانشاه</span><span class="en">Kermanshah</span></span>
-<a href="kurdistan.html"><span class="fa">استان بعدی: کردستان →</span><span class="en">Next: Kurdistan →</span></a>
+<a href="hamedan.html"><span class="fa">← استان قبلی</span><span class="en">← Previous Province</span></a>
+<span><span class="fa">۲۳ | کرمانشاه</span><span class="en">23 | Kermanshah</span></span>
+<a href="kurdistan.html"><span class="fa">استان بعدی →</span><span class="en">Next Province →</span></a>
+<a class="map-shortcut" href="index.html"><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a>
 </div></div>
 </div>
-<header class="hero"><div class="eyebrow"><span class="fa">گالری حضوری و آنلاین | ایران، هزار رنگ</span><span class="en">In-person and online exhibition | Iran, a Thousand Colors</span></div><h1>
-<span class="fa">کرمانشاه؛ سرزمین سنگ، موسیقی و اصالت</span>
-<span class="en">Kermanshah: A Land of Stone, Music and Heritage</span>
-</h1><div class="slogan">
-<span class="fa">«کرمانشاه؛ آواز کوهستان، رنگِ زندگی»</span>
-<span class="en">“Kermanshah: Mountain Songs, Colors of Life”</span>
-</div><p class="">
-<span class="fa">سفری تصویری میان پوشش رنگارنگ زنان، آثار باستانی، روستاهای کوهستانی، نواهای محلی و طعم‌های ماندگار کرمانشاه</span>
-<span class="en">A visual journey through colorful women's dress, ancient monuments, mountain villages, local music, and the memorable flavors of Kermanshah.</span>
-</p></header>
+<header class="hero">
+<div class="eyebrow">
+<span class="fa">ایران، هزار رنگ | روایت تصویری پوشش زنان ایران</span>
+<span class="en">Iran, A Thousand Colors | A visual story of women's dress in Iran</span>
+</div>
+<h1>
+<span class="fa">کرمانشاه؛ روایت تاریخ، هنر و زندگی</span><span class="en">Kermanshah: A Story of History, Art and Life</span>
+</h1>
+<p class="subtitle">
+<span class="fa">سفری تصویری میان پوشش زنان، فرهنگ بومی، بناهای تاریخی، طبیعت و طعم‌های محلی کرمانشاه</span><span class="en">A visual journey through women’s dress, local culture, historic places, nature and local flavors of Kermanshah.</span>
+</p>
+<p><span class="fa">این صفحه نگاهی گزیده به پوشش زنان، فرهنگ بومی، تاریخ، طبیعت و خوراک محلی استان کرمانشاه دارد. تنوع جغرافیایی و فرهنگی این سرزمین در شیوه زندگی و میراث مردم آن بازتاب یافته است.</span><span class="en">This page offers a selective look at women’s dress, local culture, history, nature and food in Kermanshah. Its geographic and cultural diversity is reflected in the lives and heritage of its communities.</span></p>
+</header>
 <nav class="page-nav">
 <a href="#art"><span class="fa">اثر هنری</span><span class="en">Artwork</span></a>
 <a href="#clothing"><span class="fa">پوشش زنان</span><span class="en">Women's clothing</span></a>
 <a href="#villages"><span class="fa">روستاها</span><span class="en">Villages</span></a>
-<a href="#history"><span class="fa">تاریخ، طبیعت و موسیقی</span><span class="en">History, nature &amp; music</span></a>
+<a href="#history"><span class="fa">تاریخ و طبیعت</span><span class="en">History &amp; nature</span></a>
 <a href="#food"><span class="fa">خوراکی‌ها</span><span class="en">Local food</span></a>
 <a href="#products"><span class="fa">محصولات بومی</span><span class="en">Local products</span></a>
 <a href="#sources"><span class="fa">منابع</span><span class="en">Sources</span></a>
 </nav>
 <main>
-<section id="art"><h2>
-<span class="fa">۱. تصویر کرمانشاه؛ روایت یک سرزمین</span>
-<span class="en">1. Kermanshah in Art: A Land's Story</span>
-</h2><div class="art-grid"><div><img alt="اثر هنری استان کرمانشاه" class="hero-art" src="kermanshah.png"/><p class="caption">
-<span class="fa">اثر تصویری کرمانشاه از مجموعه «ایران، هزار رنگ»</span>
-<span class="en">The Kermanshah artwork from “Iran, A Thousand Colors”</span>
-</p></div><div><p>
-<span class="fa">در این اثر، پوشش رنگارنگ زن کُرد در کنار کوهستان، نقش‌برجسته‌های باستانی، معماری تاریخی، گیوه و خوراک‌های محلی قرار گرفته است. کلاژ، پیوند میان طبیعت زاگرس، حافظه تاریخی و زندگی فرهنگی مردم کرمانشاه را روایت می‌کند.</span>
-<span class="en">This artwork places colorful Kurdish women's dress alongside the Zagros mountains, ancient reliefs, historic architecture, traditional footwear, and local food.</span>
-</p><div class="quote">
-<span class="fa">از نقش سنگ‌های باستانی تا رنگ دامن‌های محلی و نوای تنبور، کرمانشاه سرزمینی است که تاریخ و زندگی در آن کنار هم جریان دارند.</span>
-<span class="en">From ancient stone reliefs to colorful local skirts and the sound of the tanbur, Kermanshah brings history and everyday life together.</span>
-</div></div></div></section>
-<section id="clothing"><h2>
-<span class="fa">۲. پوشش زنان کرمانشاه؛ رنگ‌هایی از طبیعت زاگرس</span>
-<span class="en">2. Women's Dress in Kermanshah: Colors of the Zagros</span>
-</h2><div class="art-grid"><div><img alt="لیبل معرفی پوشش زنان کرمانشاه" class="label-art" src="province-labels/kermanshah-label.webp"/ loading="lazy decoding="async"</div><div><p>
-<span class="fa">پوشش سنتی زنان کرمانشاه در مناطق مختلف یکسان نیست و نام لباس‌ها و شیوه استفاده از آن‌ها می‌تواند تفاوت داشته باشد. در گزارش همشهری آنلاین، اجزایی مانند سربند، زیرپیراهن، پیراهن، جلیقه، نیم‌تنه، قبا، روپوش، شلوار و کفش معرفی شده‌اند. پارچه‌های رنگارنگ، مخمل و ساتن و آرایه‌های سکه‌ای یا فلزی در برخی نمونه‌های پوشش محلی دیده می‌شوند.</span>
-<span class="en">Traditional women's dress in Kermanshah varies across towns and communities. A Hamshahri Online report describes head coverings, undershirts, dresses, vests, jackets, outer robes, trousers, and footwear. Some local garments feature vivid fabrics, velvet or satin, and metallic ornaments.</span>
-</p><div class="tiles"><article class="tile">
-<h3><span class="fa">کراس، کُرواس، شِو و شُوی</span><span class="en">Keras, Korvas, Shev and Shov</span></h3>
-<p>
-<span class="fa">این نام‌ها در گزارش پوشاک زنان کرمانشاه به‌عنوان صورت‌های محلی نام لباس در برخی نواحی ثبت شده‌اند. کاربرد دقیق آن‌ها ممکن است با محل و گویش تفاوت داشته باشد.</span>
-<span class="en">These names are recorded as local garment terms in some areas. Their exact use may vary by place and dialect.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">کلنجه، سخمه و جلیزقه</span><span class="en">Kalanjeh, Sakhmeh and Jalzeqeh</span></h3>
-<p>
-<span class="fa">کلنجه و نام‌های نزدیک به آن برای پوشش‌هایی مانند جلیقه یا نیم‌تنه در برخی روایت‌های محلی به کار می‌روند. در نمونه‌هایی از هورامان، نام‌هایی چون جلیزقه و سخمه نیز ذکر شده‌اند.</span>
-<span class="en">Kalanjeh and related terms refer in some local accounts to vests or fitted jackets. Descriptions of Hawraman also mention jalzeqeh and sakhmeh.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">سربند و روسری‌های محلی</span><span class="en">Local Head Coverings and Scarves</span></h3>
-<p>
-<span class="fa">در گزارش همشهری از نام‌هایی مانند گلونی، سرون و کت یاد شده است. نام و شکل سربندها می‌تواند میان نواحی مختلف تفاوت داشته باشد.</span>
-<span class="en">The report mentions local head-covering names such as golvani, sarvan, and kat. Names and styles may differ across areas.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">شلوار جافی</span><span class="en">Jafi Trousers</span></h3>
-<p>
-<span class="fa">شلوار جافی در برخی روایت‌ها از پوشاک زنان روستایی، به‌ویژه هنگام کار، معرفی شده است. شکل و ترکیب آن با دیگر اجزای لباس ممکن است در مناطق مختلف تفاوت داشته باشد.</span>
-<span class="en">Jafi trousers are described in some accounts as clothing worn by rural women, particularly for work. Their style may vary by area.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">گیوه و کلاش</span><span class="en">Giveh and Kalash Footwear</span></h3>
-<p>
-<span class="fa">گیوه و کلاش از انواع کفش‌های دست‌ساز شناخته‌شده در بخش‌هایی از غرب ایران‌اند. در نواحی هورامان و پیرامون شاهو، مهارت ساخت و بافت کفش بخشی از میراث صنایع‌دستی منطقه است.</span>
-<span class="en">Giveh and kalash are handmade footwear traditions in western Iran. Around Hawraman and Mount Shahu, footwear-making is part of the region's craft heritage.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">رنگ و آرایه</span><span class="en">Color and Ornament</span></h3>
-<p>
-<span class="fa">دامن‌های چین‌دار، پارچه‌های رنگین، جلیقه‌های تزئین‌شده و سربندهای نقش‌دار در برخی نمونه‌های لباس محلی دیده می‌شوند. هیچ ترکیب رنگ یا لباسی به‌تنهایی نماینده همه زنان استان نیست.</span>
-<span class="en">Pleated skirts, vivid fabrics, decorated vests, and patterned head coverings appear in some examples of local dress. No single outfit represents all women in the province.</span>
-</p>
-</article></div><p class="small">
-<span class="fa">یادداشت پژوهشی: نام‌ها و توصیف‌های پوشاک بر پایه گزارش منتشرشده درباره لباس زنان کرمانشاه تنظیم شده‌اند؛ تنوع محلی مهم است.</span>
-<span class="en">Research note: Clothing terms are based on a published report about women's dress in Kermanshah. Local diversity matters.</span>
-</p></div></div></section>
-<section id="villages"><h2>
-<span class="fa">۳. روستاها و نواحی؛ هر منطقه، روایتی مستقل</span>
-<span class="en">3. Villages and Areas: Each Place Has Its Own Story</span>
-</h2><p>
-<span class="fa">استان کرمانشاه مجموعه‌ای از دشت‌ها، دره‌ها، کوهستان‌ها و نواحی فرهنگی گوناگون است. نام‌های زیر برای معرفی جغرافیای استان آمده‌اند؛ برای نسبت دادن لباس یا رسم خاص به هر روستا، به منبع محلی جداگانه نیاز است.</span>
-<span class="en">Kermanshah Province includes plains, valleys, mountains, and diverse cultural areas. Attributing a specific garment or custom to an individual village requires a separate local source.</span>
-</p><div class="tiles"><article class="tile">
-<h3><span class="fa">پاوه و نواحی هورامان</span><span class="en">Paveh and Hawraman</span></h3>
-<p>
-<span class="fa">منطقه‌ای کوهستانی با روستاهای پلکانی، معماری سازگار با شیب کوه و سنت‌های فرهنگی شناخته‌شده. هجیج، نودشه و نوسود از نام‌های قابل بررسی برای روایت زندگی روستایی این ناحیه‌اند.</span>
-<span class="en">A mountainous area known for stepped villages, distinctive architecture, and cultural traditions. Hajij, Nowdesheh, and Nowsud are places to explore.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">جوانرود</span><span class="en">Javanrud</span></h3>
-<p>
-<span class="fa">از نواحی کردنشین استان که بازار، زندگی شهری و پیوند با روستاهای اطراف بخشی از هویت معاصر آن است. برای معرفی پوشش زنان این منطقه، تصاویر مستند و روایت‌های محلی اهمیت دارند.</span>
-<span class="en">A Kurdish-majority area where markets, town life, and nearby villages shape contemporary identity. Documented photographs and local accounts help present women's dress here.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">روانسر</span><span class="en">Ravansar</span></h3>
-<p>
-<span class="fa">روانسر با چشم‌اندازهای طبیعی و چشمه‌ها شناخته می‌شود و می‌تواند در روایت پیوند زندگی روزمره با منابع آب و دشت‌های منطقه جای بگیرد.</span>
-<span class="en">Ravansar is known for its natural scenery and springs, connecting everyday life with water and surrounding plains.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">ثلاث باباجانی</span><span class="en">Salas-e Babajani</span></h3>
-<p>
-<span class="fa">ناحیه‌ای در غرب استان با روستاها و چشم‌اندازهای کوهستانی. جزئیات فرهنگی هر روستا باید با منابع معتبر محلی تطبیق داده شوند.</span>
-<span class="en">A western area of the province with mountain villages. Cultural details for individual villages should be checked against reliable local sources.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">سرپل‌ذهاب و قصرشیرین</span><span class="en">Sarpol-e Zahab and Qasr-e Shirin</span></h3>
-<p>
-<span class="fa">این نواحی غربی استان دارای میراث تاریخی و اقلیم متفاوتی نسبت به بخش‌های مرتفع‌ترند. سنگ‌نگاره آنوبانی‌نی در نزدیکی سرپل‌ذهاب از آثار باستانی شاخص این محدوده است.</span>
-<span class="en">These western areas have historic heritage and a different climate from higher parts of the province. The Anubanini rock relief near Sarpol-e Zahab is a notable monument.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">شهرستان کرمانشاه و روستاهای پیرامون</span><span class="en">Kermanshah County and Surrounding Villages</span></h3>
-<p>
-<span class="fa">فهرست روستاهای شهرستان کرمانشاه نقطه شروع بررسی نام آبادی‌هاست. انتخاب روستاهای نهایی برای گالری باید بر اساس شواهد درباره پوشش، صنایع‌دستی یا آیین‌های محلی انجام شود.</span>
-<span class="en">The county's village list is a starting point for checking settlement names. Final selections should be based on evidence about dress, crafts, or local traditions.</span>
-</p>
-</article></div></section>
-<section id="history"><h2>
-<span class="fa">۴. تاریخ و طبیعت؛ از سنگ‌نگاره تا چشمه</span>
-<span class="en">4. History and Nature: From Rock Reliefs to Springs</span>
-</h2><div class="tiles"><article class="tile">
-<h3><span class="fa">طاق‌بستان</span><span class="en">Taq-e Bostan</span></h3>
-<p>
-<span class="fa">مجموعه‌ای از سنگ‌نگاره‌ها و ایوان‌های سنگی دوره ساسانی در شمال‌شرقی شهر کرمانشاه که صحنه‌هایی از پادشاهی و آیین‌های درباری را به نمایش می‌گذارد.</span>
-<span class="en">A complex of Sasanian rock reliefs and stone iwans northeast of Kermanshah, depicting royal scenes and ceremonies.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">بیستون</span><span class="en">Bisotun</span></h3>
-<p>
-<span class="fa">محوطه‌ای تاریخی با کتیبه و نقش‌برجسته داریوش بزرگ و آثار دوره‌های مختلف. کتیبه بیستون از مهم‌ترین اسناد شناخته‌شده دوره هخامنشی است.</span>
-<span class="en">A historic site with the inscription and relief of Darius the Great. The Bisotun inscription is a major surviving record of the Achaemenid era.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">تکیه معاون‌الملک</span><span class="en">Moaven al-Molk Tekyeh</span></h3>
-<p>
-<span class="fa">بنایی تاریخی در شهر کرمانشاه که به کاشی‌کاری‌های رنگین و صحنه‌های تصویری آن شناخته می‌شود؛ نمونه‌ای برجسته از هنر تزئینی دوره قاجار.</span>
-<span class="en">A historic building known for colorful tilework and figurative scenes, representing Qajar-era decorative art.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">تکیه بیگلربیگی</span><span class="en">Biglarbegi Tekyeh</span></h3>
-<p>
-<span class="fa">از بناهای تاریخی شهر با تزئینات آینه‌کاری و معماری دوره قاجار که بخشی از حافظه آیینی و شهری کرمانشاه را بازتاب می‌دهد.</span>
-<span class="en">A historic Qajar-era building featuring mirrorwork and architecture that reflects Kermanshah's urban and ritual heritage.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">معبد آناهیتا در کنگاور</span><span class="en">Anahita Temple in Kangavar</span></h3>
-<p>
-<span class="fa">محوطه‌ای باستانی با بقایای معماری سنگی در کنگاور که از آثار مهم تاریخی شرق استان به شمار می‌رود.</span>
-<span class="en">An archaeological site with stone architectural remains in Kangavar, among the major historic sites in eastern Kermanshah Province.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">طبیعت؛ قوری‌قلعه، هشیلان و سرآب نیلوفر</span><span class="en">Nature: Quri Qaleh, Hashilan and Sarab-e Niloufar</span></h3>
-<p>
-<span class="fa">غار قوری‌قلعه، تالاب هشیلان و سرآب نیلوفر از جاذبه‌های طبیعی شناخته‌شده استان‌اند. چشمه‌ها، تالاب‌ها و چشم‌اندازهای کوهستانی در زندگی محلی نقش دارند.</span>
-<span class="en">Quri Qaleh Cave, Hashilan Wetland, and Sarab-e Niloufar are known natural attractions. Springs, wetlands, and mountain landscapes shape local life.</span>
-</p>
-</article></div><h3>
-<span class="fa">۷. موسیقی و آیین‌ها؛ صدای زاگرس</span>
-<span class="en">7. Music and Traditions: The Sound of the Zagros</span>
-</h3><div class="tiles"><article class="tile">
-<h3><span class="fa">تنبور</span><span class="en">Tanbur</span></h3>
-<p>
-<span class="fa">تنبور از سازهای مهم موسیقی عرفانی و آیینی در بخش‌هایی از غرب ایران است. منطقه گوران و برخی اجتماعات پیرامون آن با سنت‌های تنبورنوازی شناخته می‌شوند.</span>
-<span class="en">The tanbur is an important instrument in mystical and ritual music in western Iran. The Guran area is known for tanbur traditions.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">هوره و سیاه‌چمانه</span><span class="en">Hura and Siah Chamanah</span></h3>
-<p>
-<span class="fa">هوره و سیاه‌چمانه از شیوه‌های آوازی شناخته‌شده در برخی سنت‌های موسیقایی مناطق کردنشین‌اند. شکل اجرا و کاربرد هر نوا به جامعه محلی و موقعیت آیینی وابسته است.</span>
-<span class="en">Hura and siah chamanah are vocal traditions known in some Kurdish musical communities. Their use depends on local context.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">سازهای محلی</span><span class="en">Local Instruments</span></h3>
-<p>
-<span class="fa">در معرفی موسیقی منطقه، سازهایی مانند دوزله، شمشال، دهل، سرنا و دایره نیز مطرح می‌شوند. رواج هر ساز در نواحی مختلف یکسان نیست.</span>
-<span class="en">Instruments such as dozaleh, shomshal, dahol, sorna, and frame drum are mentioned in regional music accounts.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">آواز و روایت شفاهی</span><span class="en">Song and Oral Tradition</span></h3>
-<p>
-<span class="fa">نواهای محلی می‌توانند با داستان‌گویی، آیین‌ها، شادی، سوگواری و خاطره جمعی پیوند داشته باشند. برای ثبت هر سبک یا نام محلی، منابع تخصصی اهمیت دارند.</span>
-<span class="en">Local music may connect with storytelling, rituals, celebration, mourning, and collective memory.</span>
-</p>
-</article></div><p class="small">
-<span class="fa">یادداشت: مقاله سیویلیکا که فرستاده شد درباره رقص‌های کردی و استان کردستان است؛ بنابراین برای توصیف رقص در کرمانشاه به‌عنوان منبع مستقیم به آن استناد نکرده‌ایم.</span>
-<span class="en">Note: The Civilica paper concerns Kurdish dance in Kurdistan Province, so it is not treated as a direct source for Kermanshah.</span>
-</p></section>
-<section id="food"><h2>
-<span class="fa">۵. خوراک محلی؛ طعم‌های به‌یادماندنی کرمانشاه</span>
-<span class="en">5. Local Food: Memorable Flavors of Kermanshah</span>
-</h2><div class="tiles"><article class="tile">
-<h3><span class="fa">دنده‌کباب</span><span class="en">Dandeh Kebab</span></h3>
-<p>
-<span class="fa">از خوراک‌های مشهور کرمانشاه که با دنده بره و شیوه پخت ویژه شناخته می‌شود و در معرفی خوراک شهری استان جایگاه مهمی دارد.</span>
-<span class="en">A well-known Kermanshah dish prepared with lamb ribs and a distinctive cooking method.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">خورش خلال</span><span class="en">Khoresht-e Khelal</span></h3>
-<p>
-<span class="fa">خورشی مجلسی که با خلال بادام و زعفران شناخته می‌شود و در مهمانی‌ها و سفره‌های رسمی کرمانشاه حضور دارد.</span>
-<span class="en">A festive stew known for slivered almonds and saffron, served at gatherings in Kermanshah.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">آش عباسعلی</span><span class="en">Ash-e Abbasali</span></h3>
-<p>
-<span class="fa">آشی غلیظ و مقوی که از خوراک‌های شناخته‌شده شهر کرمانشاه است و در روایت‌های محلی با نذر و سنت‌های غذایی نیز پیوند دارد.</span>
-<span class="en">A hearty soup known in Kermanshah and associated in some local accounts with food traditions and vows.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">آش سورانه</span><span class="en">Ash-e Suraneh</span></h3>
-<p>
-<span class="fa">خوراکی محلی که با گیاه سورانه در فصل آن تهیه می‌شود. مواد اولیه و شیوه پخت می‌تواند از خانواده‌ای به خانواده دیگر تفاوت داشته باشد.</span>
-<span class="en">A local dish prepared with suraneh greens in season. Ingredients and methods can vary between families.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">سیب‌پلو و ونوشک‌پلو</span><span class="en">Sib-Polo and Venushak-Polo</span></h3>
-<p>
-<span class="fa">از غذاهای برنجی منطقه که با مواد و چاشنی‌های محلی تهیه می‌شوند. دستور پخت آن‌ها ممکن است در خانواده‌های مختلف کمی تفاوت داشته باشد.</span>
-<span class="en">Local rice dishes prepared with regional ingredients and seasonings. Recipes may vary between families.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">کوفته شیرین</span><span class="en">Sweet Koofteh</span></h3>
-<p>
-<span class="fa">کوفته شیرین از خوراک‌های متفاوت و شناخته‌شده کرمانشاه است. آش‌ها، خوراک‌های فصلی و غذاهای خانگی نیز بخشی از تنوع آشپزی منطقه‌اند.</span>
-<span class="en">Sweet koofteh is a distinctive Kermanshah dish. Soups, seasonal foods, and home-cooked meals are also part of the region's culinary variety.</span>
-</p>
-</article></div></section>
-<section id="products"><h2>
-<span class="fa">۶. شیرینی، سوغات و صنایع‌دستی</span>
-<span class="en">6. Sweets, Souvenirs and Handicrafts</span>
-</h2><div class="tiles"><article class="tile">
-<h3><span class="fa">نان برنجی</span><span class="en">Nan-e Berenji</span></h3>
-<p>
-<span class="fa">از معروف‌ترین شیرینی‌های کرمانشاه، تهیه‌شده با آرد برنج و عطر دلپذیر؛ معمولاً با نقش‌های قالبی روی سطح آن شناخته می‌شود.</span>
-<span class="en">One of Kermanshah's best-known sweets, made with rice flour and often marked with decorative impressions.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">کاک</span><span class="en">Kak</span></h3>
-<p>
-<span class="fa">شیرینی لایه‌ای و نازک که بافت ترد آن از ویژگی‌های اصلی‌اش است و در فهرست سوغات محبوب کرمانشاه قرار دارد.</span>
-<span class="en">A thin, layered pastry with a crisp texture, popular among Kermanshah souvenirs.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">نان خرمایی و بژی</span><span class="en">Date Bread and Bizhi</span></h3>
-<p>
-<span class="fa">نان خرمایی و بژی از شیرینی‌ها و نان‌های محلی معرفی‌شده در منابع گردشگری استان‌اند. دستورها ممکن است در نانوایی‌ها و خانواده‌ها متفاوت باشد.</span>
-<span class="en">Date bread and bizhi are local baked treats listed in tourism sources. Recipes may vary.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">روغن حیوانی کرمانشاهی</span><span class="en">Kermanshahi Animal Ghee</span></h3>
-<p>
-<span class="fa">روغن حیوانی از محصولات شناخته‌شده استان است که در آشپزی محلی و به‌عنوان سوغات عرضه می‌شود.</span>
-<span class="en">Animal ghee is a well-known regional product used in local cooking and sold as a souvenir.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">گیوه و کلاش دست‌ساز</span><span class="en">Handmade Giveh and Kalash</span></h3>
-<p>
-<span class="fa">کفش‌های دست‌ساز با مهارت‌های دوخت و بافت سنتی، از صنایع‌دستی مهم غرب ایران‌اند. طرح و روش ساخت می‌تواند با محل تولید تفاوت داشته باشد.</span>
-<span class="en">Handmade footwear created with traditional sewing and weaving skills is an important craft in western Iran.</span>
-</p>
-</article><article class="tile">
-<h3><span class="fa">جاجیم و بافته‌های محلی</span><span class="en">Jajim and Local Weavings</span></h3>
-<p>
-<span class="fa">بافته‌های سنتی و منسوجات محلی، در کنار دیگر محصولات دست‌ساز، می‌توانند در بخش سوغات معرفی شوند؛ برای معرفی هر محصول خاص، محل تولید باید مشخص شود.</span>
-<span class="en">Traditional weavings and local textiles can be introduced as souvenirs. Specific products should be linked to verified production locations.</span>
-</p>
-</article></div></section>
-<section id="sources"><h2>
-<span class="fa">۷. منابع و مطالعه بیشتر</span>
-<span class="en">7. Sources and Further Reading</span>
-</h2><p>
-<span class="fa">پیوندهای زیر برای مطالعه بیشتر و بررسی جزئیات فرهنگی، تاریخی و محلی گردآوری شده‌اند.</span>
-<span class="en">The following links are provided for further reading and checking cultural, historical, and local details.</span>
-</p><p class="small">
-<span class="fa">این منابع نقطه شروع پژوهش‌اند. برای نسبت دادن نوع پوشش یا رسم خاص به روستایی مشخص، منبع تخصصی یا تأیید محلی جداگانه لازم است.</span>
-<span class="en">These sources are starting points for research. Assigning a specific garment or custom to a particular village requires a specialized source or local confirmation.</span>
-</p><ul class="source-list">
-<li><a href="https://www.hamshahrionline.ir/news/722095/تصاویر-انعکاس-زیبایی-های-طبیعت-در-لباس-رنگین-زنان-کرمانشاهی" rel="noopener" target="_blank">همشهری آنلاین — پوشش رنگین زنان کرمانشاهی</a></li>
-<li><a href="https://lastsecond.ir/blog/6636-food-kermanshah" rel="noopener" target="_blank">لست‌سکند — غذاهای محلی کرمانشاه</a></li>
-<li><a href="https://snapp.ir/blog/famous-sweets-of-kermanshah/" rel="noopener" target="_blank">اسنپ — شیرینی‌های معروف کرمانشاه</a></li>
-<li><a href="https://www.alibaba.ir/mag/kermanshah/kermanshah-ci/kermanshah-souvenirs/" rel="noopener" target="_blank">مجله علی‌بابا — سوغات کرمانشاه</a></li>
-<li><a href="https://fa.wikipedia.org/wiki/فهرست_آثار_تاریخی_کرمانشاه" rel="noopener" target="_blank">ویکی‌پدیای فارسی — فهرست آثار تاریخی کرمانشاه</a></li>
-<li><a href="https://www.otaghak.com/blog/attractions-of-kermanshah/" rel="noopener" target="_blank">اتاقک — جاذبه‌های گردشگری کرمانشاه</a></li>
-<li><a href="https://www.irna.ir/news/4490594/نگاهی-به-نواها-و-سازهای-سنتی-کرمانشاه" rel="noopener" target="_blank">خبرگزاری ایرنا — نواها و سازهای سنتی کرمانشاه</a></li>
-<li><a href="https://fa.wikipedia.org/wiki/رده:روستاهای_شهرستان_کرمانشاه" rel="noopener" target="_blank">ویکی‌پدیای فارسی — روستاهای شهرستان کرمانشاه</a></li>
-<li><a href="https://civilica.com/doc/391569/" rel="noopener" target="_blank">سیویلیکا — پژوهش درباره رقص‌های کردی؛ مرتبط با استان کردستان</a></li>
-</ul></section>
-<div style="text-align:center"><a class="back" href="index.html"><span class="fa">بازگشت به صفحه اصلی</span><span class="en">Back to Home</span></a></div>
+<section id="art"><h2><span class="fa">۱. تصویر کرمانشاه؛ روایت یک سرزمین</span><span class="en">1. Kermanshah in Art: A Land’s Story</span></h2><div class="art-grid"><div><div class="province-image-placeholder">جایگاه پوستر اختصاصی استان<small>مسیر پیشنهادی تصویر: gallery-posters/kermanshah.webp</small></div><p class="caption"><span class="fa">اثر تصویری استان از مجموعه «ایران، هزار رنگ»</span><span class="en">Artwork for this province from “Iran, A Thousand Colors”</span></p></div><div><p><span class="fa">در روایت تصویری کرمانشاه، می‌توان پوشاک رنگین کردی و لکی، نقش‌مایه‌های دست‌بافته، چشم‌انداز زاگرس و یادگارهای تاریخی را کنار هم دید. این عناصر هرکدام بخشی از حافظه فرهنگی منطقه‌اند.</span><span class="en">در روایت تصویری کرمانشاه، می‌توان پوشاک رنگین کردی و لکی، نقش‌مایه‌های دست‌بافته، چشم‌انداز زاگرس و یادگارهای تاریخی را کنار هم دید. این عناصر هرکدام بخشی از حافظه فرهنگی منطقه‌اند.</span></p><div class="quote"><span class="fa">هر نقش، هر رنگ و هر روایت محلی، بخشی از حافظه زنده این سرزمین است.</span><span class="en">Every pattern, color and local story is part of this land’s living memory.</span></div><p class="small"><span class="fa">این جایگاه برای پوستر اختصاصی استان در نظر گرفته شده است؛ تصویر پس از آماده‌شدن اضافه می‌شود.</span><span class="en">This space is reserved for the province artwork and will be filled when the image is ready.</span></p></div></div><p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از روایت تصویری استان است و همه جلوه‌های فرهنگی آن را دربرنمی‌گیرد.</span><span class="en">This section is only a glimpse of the province’s visual story and does not represent every cultural expression.</span></p></section>
+<section id="clothing"><h2><span class="fa">۲. پوشش زنان کرمانشاه</span><span class="en">2. Women’s Dress in Kermanshah</span></h2><div class="art-grid"><div><div class="province-image-placeholder">جایگاه لیبل اختصاصی استان<small>مسیر پیشنهادی تصویر: province-labels/kermanshah-label.webp</small></div><p class="caption"><span class="fa">لیبل اختصاصی پوشش و فرهنگ استان</span><span class="en">Province clothing and culture label</span></p></div><div><p><span class="fa">پوشاک زنان در کرمانشاه یکدست و ثابت نیست. شکل لباس، پارچه، رنگ، آرایه‌ها و شیوه پوشش سر با توجه به منطقه، جامعه محلی، سن و مناسبت تفاوت دارد. معرفی زیر گزیده‌ای از نمونه‌هاست و برای ثبت نام‌های بومی و جزئیات دقیق، بررسی منابع تخصصی و گفت‌وگو با زنان هر منطقه ضروری است.</span><span class="en">Women’s clothing in Kermanshah is not uniform. Garment forms, fabrics, colors, ornaments and head coverings vary by locality, community, age and occasion. The examples below are selective; documenting local names and details requires specialist sources and conversations with women in each area.</span></p><div class="tiles"><article class="tile"><h3><span class="fa">پوشاک زنان کرد</span><span class="en">پوشاک زنان کرد</span></h3><p><span class="fa">پیراهن بلند یا کراس، شلوار جافی و نیم‌تنه‌هایی مانند سوخمه یا جلزقه در برخی نواحی دیده می‌شود. جنس پارچه، آرایه‌ها و شیوه بستن سربند بر حسب منطقه، سن و مناسبت تفاوت دارد.</span><span class="en">پیراهن بلند یا کراس، شلوار جافی و نیم‌تنه‌هایی مانند سوخمه یا جلزقه در برخی نواحی دیده می‌شود. جنس پارچه، آرایه‌ها و شیوه بستن سربند بر حسب منطقه، سن و مناسبت تفاوت دارد.</span></p></article><article class="tile"><h3><span class="fa">تنوع کلهر، گوران و هورامی</span><span class="en">تنوع کلهر، گوران و هورامی</span></h3><p><span class="fa">در گستره استان، پوشاک و شیوه‌های آراستن در میان جوامع کلهر، گوران، هورامی و دیگر گروه‌ها یکسان نیست. نام‌گذاری اجزا باید با منابع محلی و گویش هر ناحیه تطبیق داده شود.</span><span class="en">در گستره استان، پوشاک و شیوه‌های آراستن در میان جوامع کلهر، گوران، هورامی و دیگر گروه‌ها یکسان نیست. نام‌گذاری اجزا باید با منابع محلی و گویش هر ناحیه تطبیق داده شود.</span></p></article><article class="tile"><h3><span class="fa">پوشش سر و زیورها</span><span class="en">پوشش سر و زیورها</span></h3><p><span class="fa">سربندها، روسری‌ها و کلاه‌های آراسته در برخی نمونه‌های پوشاک محلی دیده می‌شوند. نوع پارچه و زیورآلات می‌تواند نشان‌دهنده تفاوت‌های محلی و موقعیتی باشد.</span><span class="en">سربندها، روسری‌ها و کلاه‌های آراسته در برخی نمونه‌های پوشاک محلی دیده می‌شوند. نوع پارچه و زیورآلات می‌تواند نشان‌دهنده تفاوت‌های محلی و موقعیتی باشد.</span></p></article></div></div></div><p class="section-note"><span class="fa">مطالب این بخش جزئی از پوشاک استان است؛ از تعمیم یک نمونه به همه شهرها و گروه‌های محلی خودداری شود.</span><span class="en">This is only part of the province’s clothing heritage; no single example should be generalized to all towns and communities.</span></p></section>
+<section id="villages"><h2><span class="fa">۳. روستاها و فرهنگ بومی کرمانشاه</span><span class="en">3. Villages and Local Culture of Kermanshah</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">اورامانات و نودشه</span><span class="en">اورامانات و نودشه</span></h3><p><span class="fa">بافت پلکانی روستاها، معماری سازگار با شیب کوهستان، باغداری و آیین‌های جمعی از ویژگی‌های فرهنگی این ناحیه است.</span><span class="en">بافت پلکانی روستاها، معماری سازگار با شیب کوهستان، باغداری و آیین‌های جمعی از ویژگی‌های فرهنگی این ناحیه است.</span></p></article><article class="tile"><h3><span class="fa">منطقه گوران و دالاهو</span><span class="en">منطقه گوران و دالاهو</span></h3><p><span class="fa">موسیقی، روایت‌های شفاهی، ساز تنبور و سنت‌های محلی در هویت فرهنگی بخش‌هایی از این منطقه جایگاه دارند.</span><span class="en">موسیقی، روایت‌های شفاهی، ساز تنبور و سنت‌های محلی در هویت فرهنگی بخش‌هایی از این منطقه جایگاه دارند.</span></p></article><article class="tile"><h3><span class="fa">دشت‌ها و نواحی قصرشیرین</span><span class="en">دشت‌ها و نواحی قصرشیرین</span></h3><p><span class="fa">اقلیم گرم‌تر غرب استان، شیوه معیشت، خوراک و معماری متفاوتی نسبت به نواحی مرتفع زاگرس پدید آورده است.</span><span class="en">اقلیم گرم‌تر غرب استان، شیوه معیشت، خوراک و معماری متفاوتی نسبت به نواحی مرتفع زاگرس پدید آورده است.</span></p></article></div><p class="section-note"><span class="fa">این معرفی گزیده‌ای از فرهنگ بومی استان است و برای تکمیل آن به روایت ساکنان و پژوهش محلی نیاز است.</span><span class="en">This is a selective introduction and should be expanded through local research and residents’ accounts.</span></p></section>
+<section id="history"><h2><span class="fa">۴. تاریخ، معماری و طبیعت</span><span class="en">4. History, Architecture and Nature</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">بیستون</span><span class="en">بیستون</span></h3><p><span class="fa">محوطه تاریخی بیستون با کتیبه داریوش و نقش‌برجسته‌هایش از شناخته‌شده‌ترین یادمان‌های تاریخی ایران و در فهرست میراث جهانی یونسکو است.</span><span class="en">محوطه تاریخی بیستون با کتیبه داریوش و نقش‌برجسته‌هایش از شناخته‌شده‌ترین یادمان‌های تاریخی ایران و در فهرست میراث جهانی یونسکو است.</span></p></article><article class="tile"><h3><span class="fa">طاق‌بستان</span><span class="en">طاق‌بستان</span></h3><p><span class="fa">مجموعه نقش‌برجسته‌های ساسانی طاق‌بستان، پیوند تاریخ، هنر سنگ‌تراشی و چشم‌انداز طبیعی را نشان می‌دهد.</span><span class="en">مجموعه نقش‌برجسته‌های ساسانی طاق‌بستان، پیوند تاریخ، هنر سنگ‌تراشی و چشم‌انداز طبیعی را نشان می‌دهد.</span></p></article><article class="tile"><h3><span class="fa">سراب نیلوفر و زاگرس</span><span class="en">سراب نیلوفر و زاگرس</span></h3><p><span class="fa">چشمه‌ها، سراب‌ها، کوهستان‌ها و دشت‌های استان چشم‌اندازهای طبیعی متنوعی پدید آورده‌اند؛ حفاظت از آب و زیست‌بوم در این ناحیه اهمیت دارد.</span><span class="en">چشمه‌ها، سراب‌ها، کوهستان‌ها و دشت‌های استان چشم‌اندازهای طبیعی متنوعی پدید آورده‌اند؛ حفاظت از آب و زیست‌بوم در این ناحیه اهمیت دارد.</span></p></article></div><p class="section-note"><span class="fa">آثار و چشم‌اندازهای معرفی‌شده تنها نمونه‌هایی از میراث استان هستند.</span><span class="en">The sites and landscapes mentioned are only examples of the province’s heritage.</span></p></section>
+<section id="food"><h2><span class="fa">۵. خوراک و طعم‌های محلی</span><span class="en">5. Local Food and Flavors</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">دنده‌کباب</span><span class="en">دنده‌کباب</span></h3><p><span class="fa">از غذاهای شناخته‌شده کرمانشاه که با شیوه‌های گوناگون مزه‌دارکردن و پخت گوشت تهیه می‌شود.</span><span class="en">از غذاهای شناخته‌شده کرمانشاه که با شیوه‌های گوناگون مزه‌دارکردن و پخت گوشت تهیه می‌شود.</span></p></article><article class="tile"><h3><span class="fa">خورش خلال</span><span class="en">خورش خلال</span></h3><p><span class="fa">خورشی مجلسی با خلال بادام، گوشت و زعفران که در روایت غذایی شهر کرمانشاه جایگاه ویژه‌ای دارد.</span><span class="en">خورشی مجلسی با خلال بادام، گوشت و زعفران که در روایت غذایی شهر کرمانشاه جایگاه ویژه‌ای دارد.</span></p></article><article class="tile"><h3><span class="fa">نان برنجی و کاک</span><span class="en">نان برنجی و کاک</span></h3><p><span class="fa">شیرینی‌های شناخته‌شده استان که در شکل و دستور تهیه، میان قنادان و خانواده‌ها تفاوت‌هایی دارند.</span><span class="en">شیرینی‌های شناخته‌شده استان که در شکل و دستور تهیه، میان قنادان و خانواده‌ها تفاوت‌هایی دارند.</span></p></article></div><p class="section-note"><span class="fa">دستورها و نام خوراک‌ها ممکن است در شهرها، روستاها و خانواده‌های مختلف تفاوت داشته باشد.</span><span class="en">Recipes and food names may vary between towns, villages and families.</span></p></section>
+<section id="products"><h2><span class="fa">۶. محصولات بومی و هنرهای دستی</span><span class="en">6. Local Products and Handicrafts</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">نان برنجی و روغن کرمانشاهی</span><span class="en">نان برنجی و روغن کرمانشاهی</span></h3><p><span class="fa">از فرآورده‌های خوراکی شناخته‌شده منطقه‌اند؛ شیوه تولید و کیفیت محصول میان تولیدکنندگان متفاوت است.</span><span class="en">از فرآورده‌های خوراکی شناخته‌شده منطقه‌اند؛ شیوه تولید و کیفیت محصول میان تولیدکنندگان متفاوت است.</span></p></article><article class="tile"><h3><span class="fa">گیوه و کلاش</span><span class="en">گیوه و کلاش</span></h3><p><span class="fa">مهارت دوخت و تولید پای‌افزارهای دست‌دوز در برخی نواحی زاگرس، از جمله اورامانات، سابقه و اهمیت فرهنگی دارد.</span><span class="en">مهارت دوخت و تولید پای‌افزارهای دست‌دوز در برخی نواحی زاگرس، از جمله اورامانات، سابقه و اهمیت فرهنگی دارد.</span></p></article><article class="tile"><h3><span class="fa">دست‌بافته‌ها</span><span class="en">دست‌بافته‌ها</span></h3><p><span class="fa">جاجیم، گلیم و دیگر بافته‌های محلی با نقش‌ها و رنگ‌بندی‌های متنوع در بخش‌هایی از استان تولید می‌شوند.</span><span class="en">جاجیم، گلیم و دیگر بافته‌های محلی با نقش‌ها و رنگ‌بندی‌های متنوع در بخش‌هایی از استان تولید می‌شوند.</span></p></article></div><p class="section-note"><span class="fa">این موارد نمونه‌هایی از ظرفیت‌های بومی استان‌اند و فهرست کامل تولیدات آن نیستند.</span><span class="en">These are examples of local strengths, not a complete inventory of the province’s production.</span></p></section>
+<section id="sources"><h2><span class="fa">۷. منابع و مطالعه بیشتر</span><span class="en">7. Sources and Further Reading</span></h2><p><span class="fa">منابع زیر نقطه شروعی برای بررسی بیشتر هستند. برای نسخه نهایی، بهتر است منابع مردم‌شناختی، پژوهش‌های دانشگاهی و مستندات محلی اختصاصی هر موضوع نیز افزوده شوند.</span><span class="en">The following sources are starting points. The final version should also include ethnographic sources, academic research and local documentation for each topic.</span></p><ul class="source-list"><li><a href="https://iranpedia.net/wiki/لباس_زنان_کرد_کرمانشاه" target="_blank" rel="noopener">ایران‌پدیا؛ پوشاک زنان کرد کرمانشاه</a></li><li><a href="https://whc.unesco.org/" target="_blank" rel="noopener">پایگاه میراث جهانی یونسکو</a></li><li><a href="https://vmic.ir/" target="_blank" rel="noopener">پایگاه میراث فرهنگی ناملموس ایران</a></li><li><a href="https://ich.unesco.org/" target="_blank" rel="noopener">UNESCO Intangible Cultural Heritage</a></li><li><a href="https://visitiran.ir/" target="_blank" rel="noopener">Visit Iran</a></li></ul><p class="small"><span class="fa">ذکر نام یک وب‌سایت به معنی تأیید تک‌تک جزئیات این صفحه از سوی آن وب‌سایت نیست. نسبت‌دادن یک نوع پوشش به روستا یا گروه مشخص، به منبع تخصصی یا تأیید محلی نیاز دارد.</span><span class="en">Listing a website does not mean it verifies every detail on this page. Linking a clothing style to a specific village or community requires specialist evidence or local confirmation.</span></p></section>
+<section id="continuing-research" class="closing-note"><h2><span class="fa">ادامه روایت این سرزمین</span><span class="en">The Story Continues</span></h2><p><span class="fa">مطالب ارائه‌شده در این صفحه بخشی از روایت فرهنگی و تصویری استان کرمانشاه است و همه ظرفیت‌ها و روایت‌های این سرزمین را دربرنمی‌گیرد. حتی در محدوده یک استان نیز میان شهرها و روستاها تفاوت‌های مهمی وجود دارد. تکمیل این روایت نیازمند پژوهش میدانی، مراجعه به منابع معتبر و گفت‌وگو با آگاهان و ساکنان هر منطقه است.</span><span class="en">This page presents only part of the cultural and visual story of Kermanshah. It does not cover every aspect of the region, and important differences exist between towns and villages. A fuller account requires field research, reliable sources and conversations with knowledgeable local residents.</span></p></section>
+<div class="map-return"><a href="index.html"><span aria-hidden="true">⌖</span><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a></div>
 </main>
 <footer>
 <div><span class="fa">هنرمند و خالق آثار: مریم ساعی</span><span class="en">Artist and creator: Maryam Saei</span></div>
 <div><span class="fa">طراحی وب‌سایت و پژوهش فرهنگی: مرجان ساعی</span><span class="en">Website design and cultural research: Marjan Saei</span></div>
+<div class="footer-contact"><a href="tel:09109572003"><span class="fa">تماس: ۰۹۱۰۹۵۷۲۰۰۳</span><span class="en">Phone: 09109572003</span></a><span><span class="fa">اینستاگرام: به‌زودی</span><span class="en">Instagram: Coming soon</span></span></div>
+<div class="license-reserve" aria-label="فضای رزرو شده برای مشخصات مجوز"></div>
+<div class="copyright-note"><span class="fa">تمامی حقوق مادی و معنوی آثار هنری، تصاویر و محتوای اختصاصی نمایشگاه «ایران، هزار رنگ» محفوظ است. هرگونه کپی‌برداری، بازنشر، انتشار، اقتباس یا استفاده بدون اجازه کتبی صاحبان حقوق اثر ممنوع است.</span><span class="en">All material and intellectual rights to the original artworks, images, and exhibition content of “Iran, A Thousand Colors” are reserved. Copying, republication, distribution, adaptation, or use without written permission from the rights holders is prohibited.</span></div>
 <div style="margin-top:8px">© Iran, a Thousand Colors</div>
 </footer>
+<dialog class="image-viewer" id="imageViewer"><button type="button" id="closeViewer" aria-label="Close">×</button><img id="viewerImage" alt="نمایش بزرگ تصویر"/></dialog>
 <script>
 const langSwitch = document.getElementById("langSwitch");
 langSwitch.addEventListener("click", () => {
@@ -449,6 +228,21 @@ langSwitch.addEventListener("click", () => {
   document.documentElement.dir = english ? "ltr" : "rtl";
   langSwitch.textContent = english ? "FA | EN" : "FA | EN";
 });
+
+// بزرگ‌نمایی تصویر پوستر و لیبل با کلیک؛ فایل اصلی دست‌نخورده می‌ماند.
+const imageViewer = document.getElementById("imageViewer");
+const viewerImage = document.getElementById("viewerImage");
+document.querySelectorAll(".zoomable").forEach((img) => {
+  img.addEventListener("click", () => {
+    viewerImage.src = img.currentSrc || img.src;
+    viewerImage.alt = img.alt;
+    imageViewer.showModal();
+  });
+});
+document.getElementById("closeViewer").addEventListener("click", () => imageViewer.close());
+imageViewer.addEventListener("click", (event) => { if (event.target === imageViewer) imageViewer.close(); });
+
+// شمارنده مشترک بازدید پس از اتصال سرویس شمارش سایت فعال می‌شود؛ عدد ساختگی نمایش داده نمی‌شود.
 
 const homeDropdown = document.getElementById("homeDropdown");
 const homeButton = homeDropdown.querySelector(".dropbtn");
@@ -470,7 +264,7 @@ if (window.matchMedia("(max-width:850px)").matches) {
   const menuButton = document.createElement("button");
   menuButton.type = "button";
   menuButton.className = "mobile-menu-button";
-  menuButton.setAttribute("aria-label", "Open menu");
+  menuButton.setAttribute("aria-label", "باز و بسته کردن منو");
   menuButton.innerHTML = "☰";
   menuButton.style.cssText = "order:2;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:9px;width:40px;height:38px;font-size:20px";
   document.querySelector(".header-main").insertBefore(menuButton, menu);
