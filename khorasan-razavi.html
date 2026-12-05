@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="خراسان رضوی؛ روایت تصویری پوشش زنان، فرهنگ بومی، تاریخ، طبیعت و خوراک محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
+<title>خراسان رضوی | ایران، هزار رنگ</title>
+<style>
+:root{--cream:#f8f1e3;--paper:#fffaf0;--olive:#596447;--dark:#292b25;--gold:#b08b48;--rust:#b94e27;--teal:#245b60;--line:#dfd2b9}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{overflow-x:hidden}
+body{margin:0;background:var(--cream);color:var(--dark);font-family:Tahoma,Arial,sans-serif;line-height:1.95}
+a{color:inherit;text-decoration:none}
+
+.site-header{
+  position:relative;top:0;z-index:1000;width:100%;
+  background:#f4ead8;border-bottom:1px solid #dfd2b9;
+  box-shadow:0 4px 16px rgba(57,46,36,.08);
+}
+.topline{display:none}
+.header-main{
+  max-width:1320px;min-height:72px;margin:auto;padding:10px 28px;
+  display:flex;align-items:center;justify-content:space-between;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:#153f3b;font-size:17px;white-space:nowrap;order:3}
+.brand-mark{
+  width:40px;height:40px;border:2px solid #c79a4a;border-radius:50%;
+  display:grid;place-items:center;color:#fff4df;background:#963c25;font-size:19px;
+}
+.main-menu{display:flex;align-items:center;justify-content:center;gap:clamp(14px,2vw,27px);flex:1;order:2}
+.main-menu>a,.dropbtn{
+  font:inherit;font-size:13px;font-weight:700;color:#153f3b;background:none;
+  border:0;padding:9px 2px;cursor:pointer;white-space:nowrap;
+}
+.main-menu>a:hover,.dropbtn:hover{color:#963c25}
+.dropdown{position:relative}
+.dropdown-content{
+  display:none;position:absolute;top:100%;right:0;min-width:220px;
+  background:#fff8eb;border:1px solid #c79a4a;border-radius:11px;padding:8px;
+  box-shadow:0 10px 25px rgba(57,46,36,.17)
+}
+.dropdown.open .dropdown-content{display:block}
+.dropdown-content a{display:block;padding:10px 12px;border-radius:7px;font-size:13px;color:#153f3b}
+.dropdown-content a:hover{background:#f0dfc1;color:#963c25}
+.lang-switch{
+  order:1;border:1px solid #b7aa8e;border-radius:0;background:#fff8eb;
+  color:#153f3b;padding:10px 16px;font-weight:700;cursor:pointer;white-space:nowrap;
+  min-width:72px
+}
+.province-nav{background:#153f3b;color:#fff4df;padding:8px 16px}
+.map-shortcut{display:inline-flex;align-items:center;gap:7px;background:#b08b48;color:#fffaf0!important;padding:7px 14px!important;border-radius:20px;font-weight:700}
+.header-tools{display:flex;align-items:center;gap:10px;order:1}
+.visit-counter{display:inline-flex;align-items:center;gap:6px;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:30px;padding:7px 11px;font-size:11px;white-space:nowrap}
+.visit-counter strong{font-size:13px}
+.mobile-menu-button{display:none}
+.art-grid{grid-template-columns:minmax(0, .72fr) minmax(0,1.28fr);gap:26px}
+.art-grid>div:first-child{text-align:center}
+.art-grid img,.art-image{width:100%;max-width:330px;max-height:430px;object-fit:contain;margin-inline:auto;cursor:zoom-in}
+#art .art-image{max-width:330px;max-height:290px}
+#clothing .art-image{max-width:250px;max-height:340px}
+#art .art-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.closing-note{background:linear-gradient(135deg,#f7efdf,#fffaf0);border:1px solid #d8c6a5;border-right:4px solid #b08b48}
+.closing-note p{font-size:14px;line-height:2.2}
+.section-note{margin:18px 0 0;padding:10px 13px;border-right:3px solid #b08b48;background:#f7efdf;border-radius:8px;color:#756b58;font-size:11px;line-height:2.1}
+body.english .section-note{border-right:0;border-left:3px solid #b08b48}
+.map-return{display:flex;justify-content:center;margin:12px auto 28px}
+.map-return a{display:inline-flex;align-items:center;gap:9px;background:#153f3b;color:#fff4df;padding:12px 24px;border-radius:28px;font-weight:700;box-shadow:0 5px 15px #153f3b22}
+.footer-contact{margin:14px auto 8px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.footer-contact a{color:#245b60;text-decoration:underline;text-underline-offset:3px}
+.license-reserve{width:min(340px,90%);height:48px;margin:15px auto 8px;border:1px dashed #b9a783;border-radius:8px;background:#f2e9d8}
+.copyright-note{max-width:900px;margin:12px auto;padding:12px 16px;border-top:1px solid #d1c2a6;font-size:11px;line-height:2.1}
+.image-viewer{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);max-height:92vh}
+.image-viewer::backdrop{background:#17130fe8}
+.image-viewer img{display:block;max-width:90vw;max-height:88vh;object-fit:contain;border-radius:8px}
+.image-viewer button{position:absolute;top:8px;left:8px;border:0;border-radius:50%;width:38px;height:38px;background:#fff;color:#222;font-size:23px;cursor:pointer}
+.province-nav-inner{
+  max-width:1200px;margin:auto;display:flex;align-items:center;
+  justify-content:center;gap:20px;flex-wrap:wrap
+}
+.province-nav a,.province-nav span{
+  font-size:12px;padding:3px 4px;border:0;border-radius:0;color:#f4d79d
+}
+.province-nav span{font-weight:800;color:#fff4df}
+.province-nav a:hover{color:#fff;text-decoration:underline}
+html[dir="ltr"] .header-main{direction:ltr}
+html[dir="ltr"] .dropdown-content{right:auto;left:0}
+html[dir="ltr"] .province-nav-inner{direction:ltr}
+
+.hero{max-width:1100px;margin:34px auto 24px;padding:44px 28px;text-align:center;background:linear-gradient(135deg,#fffaf0,#f0e3cb);border:1px solid var(--line);border-radius:22px;box-shadow:0 12px 35px #5c452015;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;width:170px;height:170px;border:1px solid #b08b4833;border-radius:50%}
+.hero:before{top:-105px;right:-65px}.hero:after{bottom:-120px;left:-60px}
+.eyebrow{color:var(--rust);font-size:12px;letter-spacing:.4px}
+h1{font-size:clamp(25px,4vw,39px);color:var(--teal);margin:8px 0}
+.slogan{font-size:18px;color:var(--olive);font-weight:bold;margin:8px 0}
+.hero p{max-width:780px;margin:10px auto 0;font-size:14px}
+.page-nav{max-width:1100px;margin:0 auto 28px;padding:12px 18px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.page-nav a{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:6px 12px;font-size:12px;color:var(--olive)}
+.page-nav a:hover{background:var(--olive);color:white}
+main{max-width:1100px;margin:auto;padding:0 20px 40px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px;margin:0 0 22px;box-shadow:0 7px 22px #4b38100b}
+h2{font-size:21px;color:var(--rust);margin:0 0 14px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+h3{font-size:16px;color:var(--teal);margin:12px 0 5px}
+p{margin:8px 0}.art-grid,.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.art-grid img,.art-image{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);background:#eee2cf}
+.caption{font-size:12px;color:#756b58;text-align:center;margin-top:7px}
+.tile{background:#f7efdf;border:1px solid var(--line);border-radius:13px;padding:15px}
+.quote{border-right:3px solid var(--gold);padding:9px 14px;color:var(--olive);background:#f7efdf;border-radius:8px;margin-top:15px}
+ul{padding-right:22px}.source-list li{margin:7px 0;font-size:13px}
+.source-list a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+footer{text-align:center;padding:25px 16px;background:#e9dec9;color:#5d584b;font-size:12px}
+.back{display:inline-block;background:var(--rust);color:white;padding:9px 18px;border-radius:22px;margin-top:8px}
+.en{display:none}body.english{direction:ltr}body.english .en{display:initial}body.english .fa{display:none}
+body.english .quote{border-right:0;border-left:3px solid var(--gold)}body.english ul{padding-right:0;padding-left:22px}
+body.english .dropdown-content{right:auto;left:0}
+@media(max-width:850px){
+ .mobile-menu-button{display:block;flex:0 0 auto}
+ .header-main{min-height:66px;padding:9px 14px;flex-wrap:wrap;gap:10px}
+ .brand{font-size:14px;order:2}
+ .brand-mark{width:35px;height:35px;font-size:17px}
+ .header-tools{order:1;margin-inline-start:auto;gap:6px}
+ .visit-counter{font-size:10px;padding:6px 8px}
+ .lang-switch{order:2;margin-inline-start:0;padding:8px 10px;min-width:65px}
+ .main-menu{display:none;order:4;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
+ .main-menu.mobile-open{display:flex}
+ .main-menu>a,.dropbtn{display:block;width:100%;padding:11px 12px;text-align:right;white-space:normal}
+ html[dir="ltr"] .main-menu>a,html[dir="ltr"] .dropbtn{text-align:left}
+ .dropdown-content{position:static;min-width:0;margin:0 10px 7px;box-shadow:none;background:#f0dfc1}
+ .dropdown.open .dropdown-content{display:block}
+ .hero{margin:18px 12px;padding:26px 17px}
+ .page-nav{padding:8px 12px}
+ main{padding:0 12px 28px}
+ section{padding:19px}
+ .art-grid,.tiles{grid-template-columns:1fr}
+ .art-grid img,.art-image{max-width:min(78vw,300px);max-height:360px}
+ #art .art-image{max-height:250px}
+ #clothing .art-image{max-height:300px}
+ .province-nav-inner{gap:8px;font-size:11px}
+ .province-nav a,.province-nav span{font-size:11px}
+ .map-return a{width:100%;justify-content:center}
+ .footer-contact{gap:8px 16px}
+}
+@media(min-width:851px){
+ .main-menu{display:flex!important}
+}
+.province-image-placeholder{width:100%;max-width:330px;min-height:250px;margin:0 auto 8px;padding:28px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px dashed #b9a783;border-radius:12px;background:linear-gradient(135deg,#f7efdf,#fffaf0);color:#756b58;font-size:14px}.province-image-placeholder small{display:block;margin-top:10px;font-size:10px;direction:ltr;color:#8a806e;overflow-wrap:anywhere}.tiles .tile{height:100%}@media(max-width:700px){.province-image-placeholder{min-height:190px}}
+</style>
+</head>
+<body>
+<div class="site-header">
+<div class="header-main">
+<a class="brand" href="index.html">
+<span class="brand-mark">ه</span>
+<span class="fa">ایران، هزار رنگ</span><span class="en">Iran, a Thousand Colors</span>
+</a>
+<nav aria-label="منوی اصلی" class="main-menu">
+<div class="dropdown" id="homeDropdown">
+<button aria-expanded="false" class="dropbtn" type="button">
+<span class="fa">صفحه اصلی</span><span class="en">Home</span>
+</button>
+<div class="dropdown-content">
+<a href="regions.html"><span class="fa">صفحه مناطق | استان‌ها</span><span class="en">Regions | Provinces</span></a>
+<a href="gallery-3d.html"><span class="fa">گالری سه‌بعدی</span><span class="en">3D Gallery</span></a>
+<a href="hezar-rang-cinematic-entry-final.html"><span class="fa">گالری حضوری</span><span class="en">Physical Exhibition</span></a>
+</div>
+</div>
+<a href="regions.html#about"><span class="fa">درباره نمایشگاه</span><span class="en">About the Exhibition</span></a>
+<a href="regions.html#team"><span class="fa">عوامل پروژه</span><span class="en">Project Team</span></a>
+<a href="regions.html#contact"><span class="fa">تماس با ما</span><span class="en">Contact Us</span></a>
+</nav>
+<div class="header-tools"><span aria-label="شمارنده بازدیدکنندگان" class="visit-counter"><span class="fa">بازدید</span><span class="en">Visits</span><strong id="visitCount">—</strong></span><button class="lang-switch" id="langSwitch" type="button">FA | EN</button></div>
+</div>
+<div class="province-nav"><div class="province-nav-inner">
+<a href="alborz.html"><span class="fa">← استان قبلی</span><span class="en">← Previous Province</span></a>
+<span><span class="fa">۳۲ | خراسان رضوی</span><span class="en">32 | Khorasan Razavi</span></span>
+<a href="qazvin.html"><span class="fa">استان بعدی →</span><span class="en">Next Province →</span></a>
+<a class="map-shortcut" href="index.html"><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a>
+</div></div>
+</div>
+<header class="hero">
+<div class="eyebrow">
+<span class="fa">ایران، هزار رنگ | روایت تصویری پوشش زنان ایران</span>
+<span class="en">Iran, A Thousand Colors | A visual story of women's dress in Iran</span>
+</div>
+<h1><span class="fa">خراسان رضوی؛ روایت فرهنگ، پوشش و زندگی</span><span class="en">Khorasan Razavi: Culture, Dress and Life</span></h1>
+<p class="subtitle"><span class="fa">سفری تصویری میان پوشش زنان، فرهنگ بومی، بناهای تاریخی، طبیعت و طعم‌های محلی خراسان رضوی</span><span class="en">A visual journey through women’s traditional dress, local culture, historic architecture, handicrafts and food of Khorasan Razavi.</span></p>
+<p><span class="fa">این صفحه نگاهی گزیده به پوشش زنان، فرهنگ بومی، تاریخ، طبیعت و خوراک محلی خراسان رضوی دارد. تنوع قومی و جغرافیایی این استان، از شمال کوهستانی تا نواحی شرقی و جنوبی، در شیوه‌های پوشش و زندگی مردم بازتاب یافته است.</span><span class="en">This page offers a selective look at women’s dress, local culture, history, nature and food in Khorasan Razavi. The province’s ethnic and geographic diversity is reflected in local ways of life and dress.</span></p>
+</header>
+<nav class="page-nav">
+<a href="#art"><span class="fa">اثر هنری</span><span class="en">Artwork</span></a>
+<a href="#clothing"><span class="fa">پوشش زنان</span><span class="en">Women's clothing</span></a>
+<a href="#villages"><span class="fa">روستاها</span><span class="en">Villages</span></a>
+<a href="#history"><span class="fa">تاریخ و طبیعت</span><span class="en">History &amp; nature</span></a>
+<a href="#food"><span class="fa">خوراکی‌ها</span><span class="en">Local food</span></a>
+<a href="#products"><span class="fa">محصولات بومی</span><span class="en">Local products</span></a>
+<a href="#sources"><span class="fa">منابع</span><span class="en">Sources</span></a>
+</nav>
+<main>
+<section id="art"><h2><span class="fa">۱. تصویر خراسان رضوی؛ روایت یک سرزمین</span><span class="en">1. Khorasan Razavi: A Land’s Story</span></h2><div class="art-grid"><div><div class="province-image-placeholder">جایگاه پوستر اختصاصی استان<small>مسیر پیشنهادی تصویر: gallery-posters/khorasan-razavi.webp</small></div><p class="caption"><span class="fa">اثر تصویری استان از مجموعه «ایران، هزار رنگ»</span><span class="en">Artwork for this province from “Iran, A Thousand Colors”</span></p></div><div><p><span class="fa">روایت خراسان رضوی، سرزمینی با تنوع فرهنگی و قومی است؛ از پوشش‌های رنگین زنان کرد در شمال و شمال‌شرق تا پوشاک زنان تربت‌جام و تایباد و سنت‌های پوشاک بلوچ در شرق و جنوب استان.</span><span class="en">Khorasan Razavi has a diverse cultural landscape, from the colorful dress traditions of Kurdish communities in the north to the clothing of Torbat-e Jam, Taybad and Baloch communities in the east and south.</span></p><p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از روایت تصویری استان است و همه جلوه‌های فرهنگی آن را دربرنمی‌گیرد.</span><span class="en">This section is only a glimpse of the province’s visual story.</span></p></div></div></section>
+<section id="clothing"><h2><span class="fa">۲. پوشش زنان خراسان رضوی</span><span class="en">2. Women’s Dress in Khorasan Razavi</span></h2><div class="art-grid"><div><div class="province-image-placeholder">جایگاه لیبل اختصاصی استان<small>مسیر پیشنهادی تصویر: province-labels/khorasan-razavi-label.webp</small></div><p class="caption"><span class="fa">لیبل اختصاصی پوشش و فرهنگ استان</span><span class="en">Province clothing and culture label</span></p></div><div><p><span class="fa">پوشاک زنان در خراسان رضوی یکدست نیست و باید آن را بر پایه ناحیه و جامعه محلی شناخت. در شمال استان، پوشش زنان کرد و ترکمن با رنگ‌ها، آرایه‌ها و زیورهای ویژه دیده می‌شود. در تربت‌جام و تایباد، پیراهن‌های چین‌دار، چارقد و لچک در گزارش‌های پوشاک محلی ثبت شده‌اند؛ در برخی نواحی شرقی و جنوبی نیز پوشاک زنان بلوچ با پارچه‌های گلدار و سوزن‌دوزی شناخته می‌شود.</span><span class="en">Women’s dress in Khorasan Razavi varies by region and community. Kurdish and Turkmen traditions in the north feature distinctive colors, ornaments and jewelry. Local accounts from Torbat-e Jam and Taybad describe pleated dresses, headscarves and lacek head coverings, while Baloch dress in parts of the east and south is known for floral fabrics and embroidery.</span></p></div></div><div class="tiles"><article class="tile"><h3><span class="fa">پوشاک زنان تربت‌جام و تایباد</span><span class="en">Torbat-e Jam and Taybad Dress</span></h3><p><span class="fa">در توصیف‌های محلی، چارقد سفید، لچک و پیراهن‌های چین‌دار از اجزای پوشش زنان این ناحیه معرفی شده‌اند. جزئیات دوخت و آرایه‌ها می‌تواند میان روستاها و نسل‌ها تفاوت داشته باشد.</span><span class="en">Local descriptions mention white chador-like headscarves, lacek coverings and pleated dresses. Details vary across villages and generations.</span></p></article><article class="tile"><h3><span class="fa">پوشاک زنان کرد در شمال استان</span><span class="en">Kurdish Women’s Dress in the North</span></h3><p><span class="fa">در نواحی کردنشین شمال خراسان رضوی، پوشاک زنان با پارچه‌های رنگین، آرایه‌های دوختی و زیورآلات شناخته می‌شود؛ پژوهش‌های دانشگاهی به نمونه‌های منطقه لایین نیز پرداخته‌اند.</span><span class="en">In Kurdish areas of northern Khorasan Razavi, women’s dress is associated with colorful fabrics, decorative stitching and jewelry. Academic studies have examined examples from the Layen area.</span></p></article><article class="tile"><h3><span class="fa">پوشاک زنان بلوچ</span><span class="en">Baloch Women’s Dress</span></h3><p><span class="fa">در بخش‌هایی از شرق و جنوب استان، زنان بلوچ از پوشاک سنتی با پارچه‌های گلدار و سوزن‌دوزی در یقه، آستین و بخش‌های تزئینی لباس استفاده می‌کنند.</span><span class="en">In parts of the east and south, Baloch women’s traditional clothing uses floral fabrics and embroidery around collars, sleeves and decorative panels.</span></p></article></div><p class="section-note"><span class="fa">این مطالب جزئی از پوشاک استان است؛ برای ثبت دقیق‌تر نام‌ها، الگوها و تفاوت‌های محلی، پژوهش میدانی و گفت‌وگو با زنان هر منطقه ضروری است.</span><span class="en">These are only some clothing traditions; field research and conversations with local women are needed to document regional details accurately.</span></p></section>
+<section id="villages"><h2><span class="fa">۳. روستاها و فرهنگ بومی</span><span class="en">3. Villages and Local Culture</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">لایین و کلات</span><span class="en">Layen and Kalat</span></h3><p><span class="fa">منطقه لایین و شهرستان کلات در شمال‌شرق استان، با تنوع فرهنگی و سنت‌های پارچه‌بافی و پوشاک محلی شناخته می‌شوند.</span><span class="en">Layen and Kalat in the northeast are known for cultural diversity and local textile and clothing traditions.</span></p></article><article class="tile"><h3><span class="fa">تربت‌جام و موسیقی دوتار</span><span class="en">Torbat-e Jam and Dotar Music</span></h3><p><span class="fa">تربت‌جام از کانون‌های مهم موسیقی مقامی خراسان است؛ دوتار و روایت‌های آوازی در آیین‌ها و گردهمایی‌های فرهنگی جایگاه دارند.</span><span class="en">Torbat-e Jam is an important center of Khorasani modal music, where the dotar and vocal storytelling have a place in cultural gatherings.</span></p></article><article class="tile"><h3><span class="fa">تنوع زبان‌ها و قومیت‌ها</span><span class="en">Languages and Communities</span></h3><p><span class="fa">فارسی، کردی، ترکی، ترکمنی و گویش‌ها و زبان‌های دیگر در گستره استان حضور دارند؛ این تنوع در موسیقی، پوشاک، خوراک و آیین‌های محلی بازتاب یافته است.</span><span class="en">Persian, Kurdish, Turkish, Turkmen and other languages and dialects are present across the province, shaping music, dress, food and local customs.</span></p></article></div><p class="section-note"><span class="fa">این معرفی گزیده‌ای از فرهنگ بومی استان است و برای تکمیل آن به روایت ساکنان و پژوهش محلی نیاز است.</span><span class="en">This is a selective introduction; local accounts and further research are needed for a fuller picture.</span></p></section>
+<section id="history"><h2><span class="fa">۴. تاریخ، معماری و طبیعت</span><span class="en">4. History, Architecture and Nature</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">حرم مطهر رضوی</span><span class="en">Imam Reza Shrine</span></h3><p><span class="fa">مجموعه حرم رضوی در مشهد، از مهم‌ترین کانون‌های تاریخی، معماری و زیارتی ایران است و در شکل‌گیری هویت شهری مشهد نقش داشته است.</span><span class="en">The shrine complex in Mashhad is a major religious, architectural and historical landmark that has shaped the city’s identity.</span></p></article><article class="tile"><h3><span class="fa">آرامگاه فردوسی در توس</span><span class="en">Ferdowsi’s Mausoleum in Tus</span></h3><p><span class="fa">آرامگاه فردوسی در توس یادآور جایگاه شاهنامه و زبان فارسی در حافظه فرهنگی ایران است.</span><span class="en">Ferdowsi’s mausoleum in Tus commemorates the Shahnameh and the place of Persian literature in Iran’s cultural memory.</span></p></article><article class="tile"><h3><span class="fa">طبیعت بینالود و دره‌های کلات</span><span class="en">Binalud and Kalat Landscapes</span></h3><p><span class="fa">رشته‌کوه بینالود، دره‌ها و چشم‌اندازهای کلات و مناطق کوهستانی شمال استان، تنوع طبیعی خراسان رضوی را نشان می‌دهند.</span><span class="en">The Binalud range, Kalat valleys and northern highlands illustrate the province’s varied landscapes.</span></p></article></div><p class="section-note"><span class="fa">آثار و چشم‌اندازهای معرفی‌شده تنها نمونه‌هایی از میراث تاریخی و طبیعی استان هستند.</span><span class="en">These sites and landscapes are only examples of the province’s heritage.</span></p></section>
+<section id="food"><h2><span class="fa">۵. خوراک و طعم‌های محلی</span><span class="en">5. Local Food and Flavors</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">شله مشهدی</span><span class="en">Mashhadi Sholeh</span></h3><p><span class="fa">شله مشهدی از خوراک‌های شناخته‌شده مشهد است که با حبوبات، گوشت، ادویه و پخت طولانی آماده می‌شود و در آیین‌های جمعی نیز جایگاه دارد.</span><span class="en">Mashhadi sholeh is a well-known local dish made with legumes, meat and spices, slowly cooked and often associated with communal gatherings.</span></p></article><article class="tile"><h3><span class="fa">دیگچه مشهدی</span><span class="en">Mashhadi Digcheh</span></h3><p><span class="fa">دیگچه نوعی دسر و غذای شیرین بر پایه برنج، شیر و گلاب است که در برخی مناسبت‌ها و نذری‌ها تهیه می‌شود.</span><span class="en">Digcheh is a sweet rice-based dish with milk and rosewater, prepared for some occasions and offerings.</span></p></article><article class="tile"><h3><span class="fa">آش لخشک و غذاهای محلی</span><span class="en">Lakhshak Soup and Local Dishes</span></h3><p><span class="fa">در نقاط مختلف استان، آش‌ها و غذاهای محلی با مواد اولیه و نام‌های متفاوت پخته می‌شوند؛ دستورها از شهری به شهر دیگر و حتی میان خانواده‌ها فرق دارد.</span><span class="en">Across the province, soups and local dishes vary in ingredients and names from town to town and family to family.</span></p></article></div><p class="section-note"><span class="fa">نام خوراک‌ها و دستور تهیه آن‌ها ممکن است در شهرها، روستاها و خانواده‌های مختلف تفاوت داشته باشد.</span><span class="en">Food names and recipes may differ between towns, villages and families.</span></p></section>
+<section id="products"><h2><span class="fa">۶. محصولات بومی و هنرهای دستی</span><span class="en">6. Local Products and Handicrafts</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">ابریشم‌بافی زاوین و کلات</span><span class="en">Silk Weaving in Zavin and Kalat</span></h3><p><span class="fa">کارگاه‌های سنتی زاوین و نواحی کلات در روایت‌های فرهنگی استان با بافت پارچه‌های ابریشمی و ظریف پیوند دارند.</span><span class="en">Traditional workshops in Zavin and Kalat are associated with fine silk textiles.</span></p></article><article class="tile"><h3><span class="fa">فیروزه‌تراشی نیشابور</span><span class="en">Neyshabur Turquoise</span></h3><p><span class="fa">فیروزه نیشابور از شناخته‌شده‌ترین سنگ‌های زینتی ایران است و هنر تراش و پرداخت آن بخشی از مهارت‌های وابسته به این منطقه به شمار می‌آید.</span><span class="en">Neyshabur turquoise is among Iran’s best-known ornamental stones, with cutting and polishing forming part of the region’s craft heritage.</span></p></article><article class="tile"><h3><span class="fa">قالی، گلیم و بافته‌های محلی</span><span class="en">Carpets, Kilims and Textiles</span></h3><p><span class="fa">قالی‌بافی، گلیم‌بافی و دیگر دست‌بافته‌ها در شهرها و روستاهای مختلف استان رواج داشته و نقش‌ها و رنگ‌ها از سنت‌های محلی اثر می‌گیرند.</span><span class="en">Carpet weaving, kilim making and other textiles are practiced in different towns and villages, with patterns and colors shaped by local traditions.</span></p></article></div><p class="section-note"><span class="fa">این موارد نمونه‌هایی از ظرفیت‌های بومی استان‌اند و فهرست کامل تولیدات آن نیستند.</span><span class="en">These are examples, not a complete list of the province’s local products.</span></p></section>
+<section id="sources"><h2><span class="fa">۷. منابع و مطالعه بیشتر</span><span class="en">7. Sources and Further Reading</span></h2>
+<p><span class="fa">منابع زیر برای بخش‌های پوشاک، فرهنگ بومی، خوراک و صنایع‌دستی انتخاب شده‌اند. منابع پوشاک، به‌ویژه درباره جوامع کرد شمال‌شرق استان و نواحی کلات، لایین و زاوین هستند و نباید به همه گروه‌ها و شهرستان‌های خراسان رضوی تعمیم داده شوند.</span><span class="en">The sources below support sections on clothing, local culture, food and crafts. Clothing studies focus particularly on Kurdish communities in the northeast of the province, including Kalat, Layin and Zavin, and should not be generalized to every community or district.</span></p>
+<ul>
+<li><a href="https://elmnet.ir/keyword/بانوان-کرد" target="_blank" rel="noopener">زینب گریوانی و رضا اکبری بنگر، «واکاوی لباس‌های بانوان کرد شمال خراسان در لایین»، مجله هنر و تمدن شرق، شماره ۴۷، بهار ۱۴۰۴.</a> <span class="fa">(پژوهش متمرکز بر پوشاک زنان کرد لایین در خراسان رضوی)</span></li>
+<li><a href="https://www.magiran.com/paper/2633318/بررسی-سیر-تغییرات-وتحولات-نقش-مایه-های-پوشاک-اقوام-کرد-شمال-شرقی-خراسان-رضوی" target="_blank" rel="noopener">فهیمه خیابانی‌فرد، «بررسی سیر تغییرات و تحولات نقش‌مایه‌های پوشاک اقوام کرد شمال‌شرقی خراسان رضوی»، مطالعات میان‌رشته‌ای هنر و علوم انسانی، شماره ۸، تیر ۱۴۰۲.</a> <span class="fa">(بررسی نقش‌مایه‌ها در کلات، لایین و زاوین)</span></li>
+<li><a href="https://www.magiran.com/author/reza-akbari-bengar" target="_blank" rel="noopener">زینب گریوانی، رضا اکبری بنگر و حمیده جعفری، «مطالعه تطبیقی پوشاک بانوان کوچ‌نشین و یکجانشین کرد شمال خراسان»، هنر و تمدن شرق، شماره ۴۱، پاییز ۱۴۰۲.</a></li>
+<li><a href="https://visitiran.ir/fa/province/استان-خراسان-رضوی" target="_blank" rel="noopener">پایگاه گردشگری ایران (Visit Iran)، معرفی استان خراسان رضوی.</a> <span class="fa">(خوراک محلی، سوغات و صنایع‌دستی استان)</span></li>
+<li><a href="https://www.tasnimnews.ir/fa/news/1404/04/25/3356153/ثبت-بیشترین-میراث-فرهنگی-عاشورایی-کشور-در-خراسان-رضوی" target="_blank" rel="noopener">خبرگزاری تسنیم، «ثبت بیشترین میراث فرهنگی عاشورایی کشور در خراسان رضوی»، ۲۵ تیر ۱۴۰۴.</a> <span class="fa">(گزارش تنوع میراث ناملموس، آیین‌ها، موسیقی، خوراک و پوشاک سنتی استان)</span></li>
+</ul>
+<p class="section-note"><span class="fa">این منابع، پشتوانه بخش‌های مشخص‌شده‌اند و لزوماً همه مطالب صفحه را تأیید نمی‌کنند. برای پوشش‌های ترکمن، بلوچ، فارسی‌زبان و دیگر جوامع استان، منابع تخصصی جداگانه و گفت‌وگو با پژوهشگران و ساکنان همان مناطق لازم است.</span><span class="en">These sources support only the specified sections and do not verify every statement on this page. Separate specialist sources and local interviews are needed for Turkmen, Baloch, Persian-speaking and other communities.</span></p></section>
+<section class="closing-note" id="continuing-research"><h2><span class="fa">مطالب ارائه‌شده بخشی از روایت فرهنگی و تصویری خراسان رضوی است و همه ظرفیت‌ها و روایت‌های این سرزمین را دربرنمی‌گیرد. تکمیل این روایت نیازمند پژوهش میدانی، مراجعه به منابع معتبر و گفت‌وگو با آگاهان و ساکنان هر منطقه است.</span><span class="en">This page presents only part of the cultural and visual story of Khorasan Razavi. A fuller account requires field research, reliable sources and conversations with local residents.</span></h2><p><span class="fa">این معرفی، نقطه شروعی برای شناخت تنوع استان است؛ نه جایگزین پژوهش تخصصی درباره هر شهرستان و جامعه محلی.</span><span class="en">This introduction is a starting point, not a substitute for specialist research into each district and community.</span></p></section>
+<div class="map-return"><a href="index.html"><span aria-hidden="true">⌖</span><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a></div>
+</main>
+<footer>
+<div><span class="fa">هنرمند و خالق آثار: مریم ساعی</span><span class="en">Artist and creator: Maryam Saei</span></div>
+<div><span class="fa">طراحی وب‌سایت و پژوهش فرهنگی: مرجان ساعی</span><span class="en">Website design and cultural research: Marjan Saei</span></div>
+<div class="footer-contact"><a href="tel:09109572003"><span class="fa">تماس: ۰۹۱۰۹۵۷۲۰۰۳</span><span class="en">Phone: 09109572003</span></a><span><span class="fa">اینستاگرام: به‌زودی</span><span class="en">Instagram: Coming soon</span></span></div>
+<div aria-label="فضای رزرو شده برای مشخصات مجوز" class="license-reserve"></div>
+<div class="copyright-note"><span class="fa">تمامی حقوق مادی و معنوی آثار هنری، تصاویر و محتوای اختصاصی نمایشگاه «ایران، هزار رنگ» محفوظ است. هرگونه کپی‌برداری، بازنشر، انتشار، اقتباس یا استفاده بدون اجازه کتبی صاحبان حقوق اثر ممنوع است.</span><span class="en">All material and intellectual rights to the original artworks, images, and exhibition content of “Iran, A Thousand Colors” are reserved. Copying, republication, distribution, adaptation, or use without written permission from the rights holders is prohibited.</span></div>
+<div style="margin-top:8px">© Iran, a Thousand Colors</div>
+</footer>
+<dialog class="image-viewer" id="imageViewer"><button aria-label="Close" id="closeViewer" type="button">×</button><img alt="نمایش بزرگ تصویر" id="viewerImage"/></dialog>
+<script>
+const langSwitch = document.getElementById("langSwitch");
+langSwitch.addEventListener("click", () => {
+  const english = !document.body.classList.contains("english");
+  document.body.classList.toggle("english", english);
+  document.documentElement.lang = english ? "en" : "fa";
+  document.documentElement.dir = english ? "ltr" : "rtl";
+  langSwitch.textContent = english ? "FA | EN" : "FA | EN";
+});
+
+// بزرگ‌نمایی تصویر پوستر و لیبل با کلیک؛ فایل اصلی دست‌نخورده می‌ماند.
+const imageViewer = document.getElementById("imageViewer");
+const viewerImage = document.getElementById("viewerImage");
+document.querySelectorAll(".zoomable").forEach((img) => {
+  img.addEventListener("click", () => {
+    viewerImage.src = img.currentSrc || img.src;
+    viewerImage.alt = img.alt;
+    imageViewer.showModal();
+  });
+});
+document.getElementById("closeViewer").addEventListener("click", () => imageViewer.close());
+imageViewer.addEventListener("click", (event) => { if (event.target === imageViewer) imageViewer.close(); });
+
+// شمارنده مشترک بازدید پس از اتصال سرویس شمارش سایت فعال می‌شود؛ عدد ساختگی نمایش داده نمی‌شود.
+
+const homeDropdown = document.getElementById("homeDropdown");
+const homeButton = homeDropdown.querySelector(".dropbtn");
+homeButton.addEventListener("click", (event) => {
+  event.preventDefault();
+  const opened = homeDropdown.classList.toggle("open");
+  homeButton.setAttribute("aria-expanded", String(opened));
+});
+
+document.addEventListener("click", (event) => {
+  if (!homeDropdown.contains(event.target)) {
+    homeDropdown.classList.remove("open");
+    homeButton.setAttribute("aria-expanded", "false");
+  }
+});
+
+if (window.matchMedia("(max-width:850px)").matches) {
+  const menu = document.querySelector(".main-menu");
+  const menuButton = document.createElement("button");
+  menuButton.type = "button";
+  menuButton.className = "mobile-menu-button";
+  menuButton.setAttribute("aria-label", "باز و بسته کردن منو");
+  menuButton.innerHTML = "☰";
+  menuButton.style.cssText = "order:2;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:9px;width:40px;height:38px;font-size:20px";
+  document.querySelector(".header-main").insertBefore(menuButton, menu);
+  menuButton.addEventListener("click", () => {
+    const opened = menu.classList.toggle("mobile-open");
+    menuButton.setAttribute("aria-expanded", String(opened));
+  });
+}
+</script>
+</body>
+</html>
