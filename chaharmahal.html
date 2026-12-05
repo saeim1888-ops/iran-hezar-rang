@@ -1,14 +1,17 @@
 <!DOCTYPE html>
+<!DOCTYPE html>
 
 <html dir="rtl" lang="fa">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="چهارمحال‌وبختیاری؛ روایت تصویری پوشش زنان روستایی و عشایری، روستاها، تاریخ، خوراک و فرهنگ زاگرس در نمایشگاه ایران، هزار رنگ." name="description"/>
+<meta content="چهارمحال‌وبختیاری؛ روایت تصویری پوشش زنان، فرهنگ بومی، روستاها، تاریخ، طبیعت و خوراکی‌های محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
 <title>چهارمحال‌وبختیاری | ایران، هزار رنگ</title>
+
 <style>
 :root{--cream:#f8f1e3;--paper:#fffaf0;--olive:#596447;--dark:#292b25;--gold:#b08b48;--rust:#b94e27;--teal:#245b60;--line:#dfd2b9}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{overflow-x:hidden}
 body{margin:0;background:var(--cream);color:var(--dark);font-family:Tahoma,Arial,sans-serif;line-height:1.95}
 a{color:inherit;text-decoration:none}
 
@@ -48,6 +51,31 @@ a{color:inherit;text-decoration:none}
   min-width:72px
 }
 .province-nav{background:#153f3b;color:#fff4df;padding:8px 16px}
+.map-shortcut{display:inline-flex;align-items:center;gap:7px;background:#b08b48;color:#fffaf0!important;padding:7px 14px!important;border-radius:20px;font-weight:700}
+.header-tools{display:flex;align-items:center;gap:10px;order:1}
+.visit-counter{display:inline-flex;align-items:center;gap:6px;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:30px;padding:7px 11px;font-size:11px;white-space:nowrap}
+.visit-counter strong{font-size:13px}
+.mobile-menu-button{display:none}
+.art-grid{grid-template-columns:minmax(0, .72fr) minmax(0,1.28fr);gap:26px}
+.art-grid>div:first-child{text-align:center}
+.art-grid img,.art-image{width:100%;max-width:330px;max-height:430px;object-fit:contain;margin-inline:auto;cursor:zoom-in}
+#art .art-image{max-width:330px;max-height:290px}
+#clothing .art-image{max-width:250px;max-height:340px}
+#art .art-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.closing-note{background:linear-gradient(135deg,#f7efdf,#fffaf0);border:1px solid #d8c6a5;border-right:4px solid #b08b48}
+.closing-note p{font-size:14px;line-height:2.2}
+.section-note{margin:18px 0 0;padding:10px 13px;border-right:3px solid #b08b48;background:#f7efdf;border-radius:8px;color:#756b58;font-size:11px;line-height:2.1}
+body.english .section-note{border-right:0;border-left:3px solid #b08b48}
+.map-return{display:flex;justify-content:center;margin:12px auto 28px}
+.map-return a{display:inline-flex;align-items:center;gap:9px;background:#153f3b;color:#fff4df;padding:12px 24px;border-radius:28px;font-weight:700;box-shadow:0 5px 15px #153f3b22}
+.footer-contact{margin:14px auto 8px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.footer-contact a{color:#245b60;text-decoration:underline;text-underline-offset:3px}
+.license-reserve{width:min(340px,90%);height:48px;margin:15px auto 8px;border:1px dashed #b9a783;border-radius:8px;background:#f2e9d8}
+.copyright-note{max-width:900px;margin:12px auto;padding:12px 16px;border-top:1px solid #d1c2a6;font-size:11px;line-height:2.1}
+.image-viewer{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);max-height:92vh}
+.image-viewer::backdrop{background:#17130fe8}
+.image-viewer img{display:block;max-width:90vw;max-height:88vh;object-fit:contain;border-radius:8px}
+.image-viewer button{position:absolute;top:8px;left:8px;border:0;border-radius:50%;width:38px;height:38px;background:#fff;color:#222;font-size:23px;cursor:pointer}
 .province-nav-inner{
   max-width:1200px;margin:auto;display:flex;align-items:center;
   justify-content:center;gap:20px;flex-wrap:wrap
@@ -88,33 +116,35 @@ footer{text-align:center;padding:25px 16px;background:#e9dec9;color:#5d584b;font
 body.english .quote{border-right:0;border-left:3px solid var(--gold)}body.english ul{padding-right:0;padding-left:22px}
 body.english .dropdown-content{right:auto;left:0}
 @media(max-width:850px){
+ .mobile-menu-button{display:block;flex:0 0 auto}
  .header-main{min-height:66px;padding:9px 14px;flex-wrap:wrap;gap:10px}
- .brand{font-size:14px;order:1}
+ .brand{font-size:14px;order:2}
  .brand-mark{width:35px;height:35px;font-size:17px}
- .lang-switch{order:3;margin-inline-start:0}
- .main-menu{display:none;order:3;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
+ .header-tools{order:1;margin-inline-start:auto;gap:6px}
+ .visit-counter{font-size:10px;padding:6px 8px}
+ .lang-switch{order:2;margin-inline-start:0;padding:8px 10px;min-width:65px}
+ .main-menu{display:none;order:4;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
  .main-menu.mobile-open{display:flex}
  .main-menu>a,.dropbtn{display:block;width:100%;padding:11px 12px;text-align:right;white-space:normal}
  html[dir="ltr"] .main-menu>a,html[dir="ltr"] .dropbtn{text-align:left}
  .dropdown-content{position:static;min-width:0;margin:0 10px 7px;box-shadow:none;background:#f0dfc1}
  .dropdown.open .dropdown-content{display:block}
- .hero{margin:18px 12px;padding:30px 17px}
+ .hero{margin:18px 12px;padding:26px 17px}
  .page-nav{padding:8px 12px}
  main{padding:0 12px 28px}
  section{padding:19px}
  .art-grid,.tiles{grid-template-columns:1fr}
- .province-nav-inner{gap:10px;font-size:11px}
+ .art-grid img,.art-image{max-width:min(78vw,300px);max-height:360px}
+ #art .art-image{max-height:250px}
+ #clothing .art-image{max-height:300px}
+ .province-nav-inner{gap:8px;font-size:11px}
+ .province-nav a,.province-nav span{font-size:11px}
+ .map-return a{width:100%;justify-content:center}
+ .footer-contact{gap:8px 16px}
 }
 @media(min-width:851px){
  .main-menu{display:flex!important}
 }
-</style>
-<style>
-.art-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
-.art-grid>div{min-width:0}
-.main-menu.mobile-open{display:flex}
-@media(max-width:760px){.art-grid{grid-template-columns:1fr}.main-menu.mobile-open{display:flex;flex-direction:column;align-items:stretch}.main-menu.mobile-open>a,.main-menu.mobile-open .dropbtn{text-align:right}}
-body.english .main-menu.mobile-open>a,body.english .main-menu.mobile-open .dropbtn{text-align:left}
 </style></head>
 <body>
 <div class="site-header">
@@ -138,13 +168,9 @@ body.english .main-menu.mobile-open>a,body.english .main-menu.mobile-open .dropb
 <a href="regions.html#team"><span class="fa">عوامل پروژه</span><span class="en">Project Team</span></a>
 <a href="regions.html#contact"><span class="fa">تماس با ما</span><span class="en">Contact Us</span></a>
 </nav>
-<button class="lang-switch" id="langSwitch" type="button">FA | EN</button>
+<div class="header-tools"><span aria-label="شمارنده بازدیدکنندگان" class="visit-counter"><span class="fa">بازدید</span><span class="en">Visits</span><strong id="visitCount">—</strong></span><button class="lang-switch" id="langSwitch" type="button">FA | EN</button></div>
 </div>
-<div class="province-nav"><div class="province-nav-inner">
-<a href="kohgiluyeh.html"><span class="fa"><span class="fa">۱۶ | چهارمحال و بختیاری</span><span class="en">16 | Chaharmahal and Bakhtiari</span></span><span class="en">← Kohgiluyeh and Boyer-Ahmad</span></a>
-<span><span class="fa">۰۵ | سمنان</span><span class="en">05 | Semnan</span></span>
-<a href="khuzestan.html"><span class="fa">خوزستان →</span><span class="en">Khuzestan →</span></a>
-</div></div>
+<div class="province-nav"><div class="province-nav-inner"><a href="kohgiluyeh-boyerahmad.html"><span class="fa">← استان قبلی</span><span class="en">← Previous Province</span></a><span><span class="fa">۱۷ | چهارمحال‌وبختیاری</span><span class="en">17 | Chaharmahal and Bakhtiari</span></span><a href="khuzestan.html"><span class="fa">استان بعدی →</span><span class="en">Next Province →</span></a><a class="map-shortcut" href="index.html"><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a></div></div>
 </div>
 <header class="hero"><div class="eyebrow">
 <span class="fa">ایران، هزار رنگ | روایت تصویری پوشش زنان ایران</span>
@@ -173,12 +199,7 @@ body.english .main-menu.mobile-open>a,body.english .main-menu.mobile-open .dropb
 <span class="fa">۱. تصویر چهارمحال‌وبختیاری؛ روایت یک سرزمین</span>
 <span class="en">1. Chaharmahal and Bakhtiari in Art: A Land's Story</span>
 </h2>
-
-
-
-
-
-<div class="art-grid"><div><img alt="اثر هنری چهارمحال‌وبختیاری با پوشش رنگارنگ زنانه، کوه‌های زاگرس و عناصر فرهنگ محلی" class="" src="chaharmahal.png" style="width:100%;height:auto;display:block;border:1px solid #d7c398;background:#fffaf0;padding:6px;"/><p class="caption">
+<div class="art-grid"><div><img alt="اثر هنری چهارمحال‌وبختیاری با پوشش رنگارنگ زنانه، کوه‌های زاگرس و عناصر فرهنگ محلی" class="art-image" decoding="async" loading="lazy" src="chaharmahal.png" style="width:100%;height:auto;display:block;border:1px solid #d7c398;background:#fffaf0;padding:6px;"/><p class="caption">
 <span class="fa">اثر تصویری چهارمحال‌وبختیاری از مجموعه «ایران، هزار رنگ»</span>
 <span class="en">The Chaharmahal and Bakhtiari artwork from “Iran, A Thousand Colors”</span>
 </p></div><div><p>
@@ -190,17 +211,11 @@ body.english .main-menu.mobile-open>a,body.english .main-menu.mobile-open .dropb
 </div><p class="small">
 <span class="fa">این تصویر، اثر هنری مجموعه است؛ متن‌های این صفحه برای معرفی فرهنگی و تاریخی استان ارائه شده‌اند.</span>
 <span class="en">This image is the artwork created for the collection. The text on this page provides cultural and historical context about the province.</span>
-</p></div></div></section><section id="clothing">
-
-
-
-
-
-
-<div class="art-grid"><div><img alt="لیبل تصویری معرفی پوشش زنان، آثار تاریخی و فرهنگ چهارمحال‌وبختیاری" class="" src="province-labels/chaharmahal-label.webp" style="width:100%;height:auto;display:block;border:1px solid #d7c398;background:#fffaf0;padding:4px;"/ loading="lazy decoding="async"<p class="caption">
+</p></div></div><p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از جلوه‌های فرهنگی و زندگی بومی چهارمحال‌وبختیاری را معرفی می‌کند؛ برای شناخت دقیق‌تر، پژوهش منطقه‌ای و روایت مردم همان ناحیه ضروری است.</span><span class="en">This section presents only part of the cultural life of Chaharmahal and Bakhtiari; deeper understanding requires local research and accounts from the communities themselves.</span></p></section><section id="clothing">
+<div class="art-grid"><div><img alt="لیبل تصویری معرفی پوشش زنان، آثار تاریخی و فرهنگ چهارمحال‌وبختیاری" async"<p="" class="caption art-image" decoding="async" loading="lazy" src="province-labels/chaharmahal-label.webp" style="width:100%;height:auto;display:block;border:1px solid #d7c398;background:#fffaf0;padding:4px;"/>
 <span class="fa">لیبل اختصاصی چهارمحال‌وبختیاری؛ راهنمای تصویری پوشش و فرهنگ محلی</span>
 <span class="en">Chaharmahal and Bakhtiari exhibition label: a visual guide to local dress and culture</span>
-</p></div><div><h2>
+</div><div><h2>
 <span class="fa">۲. پوشش زنان روستایی و عشایری؛ زیبایی در جزئیات</span>
 <span class="en">2. Rural and Nomadic Women's Dress: Beauty in the Details</span>
 </h2><p>
@@ -238,7 +253,7 @@ body.english .main-menu.mobile-open>a,body.english .main-menu.mobile-open .dropb
 </div><p class="small">
 <span class="fa">برای نسبت دادن یک نوع لباس یا نام محلی به روستایی مشخص، بهتر است از منبع مردم‌شناختی یا تأیید افراد آگاه محلی استفاده شود.</span>
 <span class="en">Ethnographic sources or confirmation from knowledgeable local residents are important when linking a garment or local name to a specific village.</span>
-</p></div></div></section><section id="villages">
+</p></div></div><p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از جلوه‌های فرهنگی و زندگی بومی چهارمحال‌وبختیاری را معرفی می‌کند؛ برای شناخت دقیق‌تر، پژوهش منطقه‌ای و روایت مردم همان ناحیه ضروری است.</span><span class="en">This section presents only part of the cultural life of Chaharmahal and Bakhtiari; deeper understanding requires local research and accounts from the communities themselves.</span></p></section><section id="villages">
 <h2>
 <span class="fa">۳. روستاهای چهارمحال‌وبختیاری؛ زندگی در دل زاگرس</span>
 <span class="en">3. Villages of Chaharmahal and Bakhtiari: Life in the Zagros</span>
@@ -281,7 +296,7 @@ body.english .main-menu.mobile-open>a,body.english .main-menu.mobile-open .dropb
 <span class="fa">معروف بودن یک روستا لزوماً به معنای داشتن پوشش ویژه و مستند مختص همان روستا نیست؛ معرفی پوشاک محلی نیازمند بررسی جداگانه است.</span>
 <span class="en">A village's popularity does not necessarily mean it has a distinct, documented clothing style of its own. Local dress requires separate research.</span>
 </p>
-</section><section id="history">
+<p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از جلوه‌های فرهنگی و زندگی بومی چهارمحال‌وبختیاری را معرفی می‌کند؛ برای شناخت دقیق‌تر، پژوهش منطقه‌ای و روایت مردم همان ناحیه ضروری است.</span><span class="en">This section presents only part of the cultural life of Chaharmahal and Bakhtiari; deeper understanding requires local research and accounts from the communities themselves.</span></p></section><section id="history">
 <h2>
 <span class="fa">۴. آثار تاریخی، معماری و طبیعت</span>
 <span class="en">4. Historic Sites, Architecture, and Nature</span>
@@ -306,7 +321,7 @@ body.english .main-menu.mobile-open>a,body.english .main-menu.mobile-open .dropb
 <span class="fa">کوه‌ها، دشت‌ها و مراتع استان تنها چشم‌انداز طبیعی نیستند؛ این محیط‌ها در مسیرهای کوچ، دامداری، تولید فرآورده‌های لبنی و شکل‌گیری سبک زندگی بسیاری از خانواده‌های روستایی و عشایری نقش دارند.</span>
 <span class="en">The province's mountains, plains, and pastures are more than scenery. They shape migration routes, animal husbandry, dairy production, and the lives of many rural and nomadic families.</span>
 </p>
-</section><section id="food">
+<p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از جلوه‌های فرهنگی و زندگی بومی چهارمحال‌وبختیاری را معرفی می‌کند؛ برای شناخت دقیق‌تر، پژوهش منطقه‌ای و روایت مردم همان ناحیه ضروری است.</span><span class="en">This section presents only part of the cultural life of Chaharmahal and Bakhtiari; deeper understanding requires local research and accounts from the communities themselves.</span></p></section><section id="food">
 <h2>
 <span class="fa">۵. خوراک و شیرینی؛ طعم‌های محلی زاگرس</span>
 <span class="en">5. Local Food and Sweets of the Zagros</span>
@@ -349,7 +364,7 @@ body.english .main-menu.mobile-open>a,body.english .main-menu.mobile-open .dropb
 <span class="fa">برای ثبت غذاهای خاص هر روستا، بهتر است از خانواده‌ها و آشپزان محلی درباره نام بومی و روش تهیه پرس‌وجو شود.</span>
 <span class="en">To document village-specific dishes, local families and cooks can help verify traditional names and recipes.</span>
 </p>
-</section><section id="products">
+<p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از جلوه‌های فرهنگی و زندگی بومی چهارمحال‌وبختیاری را معرفی می‌کند؛ برای شناخت دقیق‌تر، پژوهش منطقه‌ای و روایت مردم همان ناحیه ضروری است.</span><span class="en">This section presents only part of the cultural life of Chaharmahal and Bakhtiari; deeper understanding requires local research and accounts from the communities themselves.</span></p></section><section id="products">
 <h2>
 <span class="fa">۶. سوغات، صنایع‌دستی و محصولات محلی</span>
 <span class="en">6. Souvenirs, Handicrafts, and Local Products</span>
@@ -398,7 +413,7 @@ body.english .main-menu.mobile-open>a,body.english .main-menu.mobile-open .dropb
 </p>
 </article>
 </div>
-</section><section id="sources">
+<p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از جلوه‌های فرهنگی و زندگی بومی چهارمحال‌وبختیاری را معرفی می‌کند؛ برای شناخت دقیق‌تر، پژوهش منطقه‌ای و روایت مردم همان ناحیه ضروری است.</span><span class="en">This section presents only part of the cultural life of Chaharmahal and Bakhtiari; deeper understanding requires local research and accounts from the communities themselves.</span></p></section><section id="sources">
 <h2>
 <span class="fa">۷. منابع و مطالعه بیشتر</span>
 <span class="en">7. Sources and Further Reading</span>
@@ -445,43 +460,71 @@ body.english .main-menu.mobile-open>a,body.english .main-menu.mobile-open .dropb
 <span class="fa">این پیوندها نقطه شروع پژوهش‌اند و لزوماً تمام جزئیات این صفحه را تأیید نمی‌کنند. برای نسبت دادن نوع خاصی از لباس به یک روستا یا گروه محلی، منبع تخصصی یا تأیید افراد آگاه محلی ضروری است.</span>
 <span class="en">These links are starting points for research and do not necessarily verify every detail on this page. Assigning a specific garment to a village or community requires a specialized source or confirmation from knowledgeable local residents.</span>
 </p>
+<p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از جلوه‌های فرهنگی و زندگی بومی چهارمحال‌وبختیاری را معرفی می‌کند؛ برای شناخت دقیق‌تر، پژوهش منطقه‌ای و روایت مردم همان ناحیه ضروری است.</span><span class="en">This section presents only part of the cultural life of Chaharmahal and Bakhtiari; deeper understanding requires local research and accounts from the communities themselves.</span></p></section><section class="closing-note" id="continuing-research">
+<h2><span class="fa">ادامه روایت این سرزمین</span><span class="en">The Story Continues</span></h2>
+<p><span class="fa">مطالب ارائه‌شده در این صفحه، بخشی از روایت فرهنگی و تصویری استان چهارمحال‌وبختیاری است. برای شناخت دقیق‌تر هر منطقه، باید به پیشینه تاریخی، فرهنگ بومی، آداب‌ورسوم، پوشش زنان، هنرهای محلی و ویژگی‌های اجتماعی آن با دقت پرداخت؛ حتی در محدوده یک استان نیز ممکن است میان شهرها و روستاها تفاوت‌های مهمی وجود داشته باشد. این مجموعه تلاشی برای معرفی گوشه‌ای از رنگارنگی و غنای فرهنگی چهارمحال‌وبختیاری است و طبیعتاً همه ظرفیت‌ها و روایت‌های این سرزمین را در بر نمی‌گیرد. تکمیل این روایت نیازمند پژوهش میدانی، مراجعه به منابع معتبر و گفت‌وگو با آگاهان و ساکنان هر منطقه است.</span><span class="en">The material presented here is one part of Chaharmahal and Bakhtiari's cultural and visual story. A fuller understanding of each area requires careful attention to its history, local culture, customs, women's dress, traditional arts, and social life. Important differences may exist even between villages within the same province. This project offers a glimpse of Chaharmahal and Bakhtiari's cultural richness, not an exhaustive account. Continuing this work calls for field research, reliable sources, and conversations with knowledgeable residents of each area.</span></p>
 </section></main>
 <footer>
 <div><span class="fa">هنرمند و خالق آثار: مریم ساعی</span><span class="en">Artist and creator: Maryam Saei</span></div>
 <div><span class="fa">طراحی وب‌سایت و پژوهش فرهنگی: مرجان ساعی</span><span class="en">Website design and cultural research: Marjan Saei</span></div>
+<div class="footer-contact"><a href="tel:09109572003"><span class="fa">تماس: ۰۹۱۰۹۵۷۲۰۰۳</span><span class="en">Phone: 09109572003</span></a><span><span class="fa">اینستاگرام: به‌زودی</span><span class="en">Instagram: Coming soon</span></span></div>
+<div aria-label="فضای رزرو شده برای مشخصات مجوز" class="license-reserve"></div>
+<div class="copyright-note"><span class="fa">تمامی حقوق مادی و معنوی آثار هنری، تصاویر و محتوای اختصاصی نمایشگاه «ایران، هزار رنگ» محفوظ است. هرگونه کپی‌برداری، بازنشر، انتشار، اقتباس یا استفاده بدون اجازه کتبی صاحبان حقوق اثر ممنوع است.</span><span class="en">All material and intellectual rights to the original artworks, images, and exhibition content of “Iran, A Thousand Colors” are reserved. Copying, republication, distribution, adaptation, or use without written permission from the rights holders is prohibited.</span></div>
 <div style="margin-top:8px">© Iran, a Thousand Colors</div>
 </footer>
-
 <script>
-(() => {
-  const langButton = document.getElementById('langSwitch');
-  const dropdown = document.getElementById('homeDropdown');
-  const dropdownButton = dropdown && dropdown.querySelector('.dropbtn');
-  const mobileButton = document.querySelector('.mobile-menu-button');
-  const menu = document.querySelector('.main-menu');
-  function setLanguage(en) {
-    document.body.classList.toggle('english', en);
-    document.documentElement.lang = en ? 'en' : 'fa';
-    document.documentElement.dir = en ? 'ltr' : 'rtl';
-    if (langButton) langButton.textContent = en ? 'فارسی' : 'English';
+const langSwitch = document.getElementById("langSwitch");
+langSwitch.addEventListener("click", () => {
+  const english = !document.body.classList.contains("english");
+  document.body.classList.toggle("english", english);
+  document.documentElement.lang = english ? "en" : "fa";
+  document.documentElement.dir = english ? "ltr" : "rtl";
+  langSwitch.textContent = english ? "FA | EN" : "FA | EN";
+});
+
+// بزرگ‌نمایی تصویر پوستر و لیبل با کلیک؛ فایل اصلی دست‌نخورده می‌ماند.
+const imageViewer = document.getElementById("imageViewer");
+const viewerImage = document.getElementById("viewerImage");
+document.querySelectorAll(".zoomable").forEach((img) => {
+  img.addEventListener("click", () => {
+    viewerImage.src = img.currentSrc || img.src;
+    viewerImage.alt = img.alt;
+    imageViewer.showModal();
+  });
+});
+document.getElementById("closeViewer").addEventListener("click", () => imageViewer.close());
+imageViewer.addEventListener("click", (event) => { if (event.target === imageViewer) imageViewer.close(); });
+
+// شمارنده مشترک بازدید پس از اتصال سرویس شمارش سایت فعال می‌شود؛ عدد ساختگی نمایش داده نمی‌شود.
+
+const homeDropdown = document.getElementById("homeDropdown");
+const homeButton = homeDropdown.querySelector(".dropbtn");
+homeButton.addEventListener("click", (event) => {
+  event.preventDefault();
+  const opened = homeDropdown.classList.toggle("open");
+  homeButton.setAttribute("aria-expanded", String(opened));
+});
+
+document.addEventListener("click", (event) => {
+  if (!homeDropdown.contains(event.target)) {
+    homeDropdown.classList.remove("open");
+    homeButton.setAttribute("aria-expanded", "false");
   }
-  setLanguage(false);
-  langButton && langButton.addEventListener('click', () => {
-    setLanguage(!document.body.classList.contains('english'));
+});
+
+if (window.matchMedia("(max-width:850px)").matches) {
+  const menu = document.querySelector(".main-menu");
+  const menuButton = document.createElement("button");
+  menuButton.type = "button";
+  menuButton.className = "mobile-menu-button";
+  menuButton.setAttribute("aria-label", "باز و بسته کردن منو");
+  menuButton.innerHTML = "☰";
+  menuButton.style.cssText = "order:2;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:9px;width:40px;height:38px;font-size:20px";
+  document.querySelector(".header-main").insertBefore(menuButton, menu);
+  menuButton.addEventListener("click", () => {
+    const opened = menu.classList.toggle("mobile-open");
+    menuButton.setAttribute("aria-expanded", String(opened));
   });
-  dropdownButton && dropdownButton.addEventListener('click', () => {
-    const opened = dropdown.classList.toggle('open');
-    dropdownButton.setAttribute('aria-expanded', String(opened));
-  });
-  document.addEventListener('click', (event) => {
-    if (dropdown && !dropdown.contains(event.target)) {
-      dropdown.classList.remove('open');
-      dropdownButton && dropdownButton.setAttribute('aria-expanded', 'false');
-    }
-  });
-  mobileButton && mobileButton.addEventListener('click', () => {
-    menu && menu.classList.toggle('mobile-open');
-  });
-})();
+}
 </script></body>
 </html>
