@@ -4,28 +4,89 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="سمنان؛ روایت تصویری پوشش زنان، فرهنگ روستاها، تاریخ، طبیعت و خوراکی‌های محلی در نمایشگاه ایران، هزار رنگ." name="description"/>
+<meta content="استان کرمان پهنه‌ای گسترده با اقلیم‌ها و فرهنگ‌های متنوع است. از شهر کرمان و بم تا نواحی کوهستانی و روستاهای جنوبی، شیوه‌های پوشش، خوراک و هنرهای دستی تفاوت دارند و باید در بستر محلی خود معرفی شوند." name="description"/>
 <title>کرمان | ایران، هزار رنگ</title>
 <style>
 :root{--cream:#f8f1e3;--paper:#fffaf0;--olive:#596447;--dark:#292b25;--gold:#b08b48;--rust:#b94e27;--teal:#245b60;--line:#dfd2b9}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{overflow-x:hidden}
 body{margin:0;background:var(--cream);color:var(--dark);font-family:Tahoma,Arial,sans-serif;line-height:1.95}
 a{color:inherit;text-decoration:none}
-.site-header{position:sticky;top:0;z-index:20;background:rgba(255,250,240,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 4px 18px #49351a12}
-.topline{height:5px;background:linear-gradient(90deg,var(--teal),var(--gold),var(--rust))}
-.header-main{max-width:1200px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{display:flex;align-items:center;gap:11px;font-weight:bold;color:var(--teal);font-size:19px;white-space:nowrap}
-.brand-mark{width:38px;height:38px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--rust);font-size:20px}
-.main-menu{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap}
-.main-menu>a,.dropbtn{font:inherit;font-size:13px;color:var(--dark);background:none;border:0;padding:8px 3px;cursor:pointer}
-.main-menu>a:hover,.dropbtn:hover{color:var(--rust)}
-.dropdown{position:relative}.dropdown-content{display:none;position:absolute;top:100%;right:0;min-width:210px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:8px;box-shadow:0 12px 30px #30251520}
-.dropdown.open .dropdown-content{display:block}.dropdown-content a{display:block;padding:8px 12px;border-radius:8px;font-size:13px}.dropdown-content a:hover{background:#efe4d0;color:var(--rust)}
-.lang-switch{border:1px solid var(--gold);border-radius:22px;background:transparent;color:var(--teal);padding:7px 13px;font-weight:bold;cursor:pointer;white-space:nowrap}
-.province-nav{background:#245b60;color:#fff;padding:9px 16px}
-.province-nav-inner{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap}
-.province-nav a,.province-nav span{font-size:12px;padding:5px 10px;border:1px solid #ffffff45;border-radius:20px}
-.province-nav a:hover{background:#ffffff20}
+
+.site-header{
+  position:relative;top:0;z-index:1000;width:100%;
+  background:#f4ead8;border-bottom:1px solid #dfd2b9;
+  box-shadow:0 4px 16px rgba(57,46,36,.08);
+}
+.topline{display:none}
+.header-main{
+  max-width:1320px;min-height:72px;margin:auto;padding:10px 28px;
+  display:flex;align-items:center;justify-content:space-between;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:#153f3b;font-size:17px;white-space:nowrap;order:3}
+.brand-mark{
+  width:40px;height:40px;border:2px solid #c79a4a;border-radius:50%;
+  display:grid;place-items:center;color:#fff4df;background:#963c25;font-size:19px;
+}
+.main-menu{display:flex;align-items:center;justify-content:center;gap:clamp(14px,2vw,27px);flex:1;order:2}
+.main-menu>a,.dropbtn{
+  font:inherit;font-size:13px;font-weight:700;color:#153f3b;background:none;
+  border:0;padding:9px 2px;cursor:pointer;white-space:nowrap;
+}
+.main-menu>a:hover,.dropbtn:hover{color:#963c25}
+.dropdown{position:relative}
+.dropdown-content{
+  display:none;position:absolute;top:100%;right:0;min-width:220px;
+  background:#fff8eb;border:1px solid #c79a4a;border-radius:11px;padding:8px;
+  box-shadow:0 10px 25px rgba(57,46,36,.17)
+}
+.dropdown.open .dropdown-content{display:block}
+.dropdown-content a{display:block;padding:10px 12px;border-radius:7px;font-size:13px;color:#153f3b}
+.dropdown-content a:hover{background:#f0dfc1;color:#963c25}
+.lang-switch{
+  order:1;border:1px solid #b7aa8e;border-radius:0;background:#fff8eb;
+  color:#153f3b;padding:10px 16px;font-weight:700;cursor:pointer;white-space:nowrap;
+  min-width:72px
+}
+.province-nav{background:#153f3b;color:#fff4df;padding:8px 16px}
+.map-shortcut{display:inline-flex;align-items:center;gap:7px;background:#b08b48;color:#fffaf0!important;padding:7px 14px!important;border-radius:20px;font-weight:700}
+.header-tools{display:flex;align-items:center;gap:10px;order:1}
+.visit-counter{display:inline-flex;align-items:center;gap:6px;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:30px;padding:7px 11px;font-size:11px;white-space:nowrap}
+.visit-counter strong{font-size:13px}
+.mobile-menu-button{display:none}
+.art-grid{grid-template-columns:minmax(0, .72fr) minmax(0,1.28fr);gap:26px}
+.art-grid>div:first-child{text-align:center}
+.art-grid img,.art-image{width:100%;max-width:330px;max-height:430px;object-fit:contain;margin-inline:auto;cursor:zoom-in}
+#art .art-image{max-width:330px;max-height:290px}
+#clothing .art-image{max-width:250px;max-height:340px}
+#art .art-grid{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
+.closing-note{background:linear-gradient(135deg,#f7efdf,#fffaf0);border:1px solid #d8c6a5;border-right:4px solid #b08b48}
+.closing-note p{font-size:14px;line-height:2.2}
+.section-note{margin:18px 0 0;padding:10px 13px;border-right:3px solid #b08b48;background:#f7efdf;border-radius:8px;color:#756b58;font-size:11px;line-height:2.1}
+body.english .section-note{border-right:0;border-left:3px solid #b08b48}
+.map-return{display:flex;justify-content:center;margin:12px auto 28px}
+.map-return a{display:inline-flex;align-items:center;gap:9px;background:#153f3b;color:#fff4df;padding:12px 24px;border-radius:28px;font-weight:700;box-shadow:0 5px 15px #153f3b22}
+.footer-contact{margin:14px auto 8px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+.footer-contact a{color:#245b60;text-decoration:underline;text-underline-offset:3px}
+.license-reserve{width:min(340px,90%);height:48px;margin:15px auto 8px;border:1px dashed #b9a783;border-radius:8px;background:#f2e9d8}
+.copyright-note{max-width:900px;margin:12px auto;padding:12px 16px;border-top:1px solid #d1c2a6;font-size:11px;line-height:2.1}
+.image-viewer{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);max-height:92vh}
+.image-viewer::backdrop{background:#17130fe8}
+.image-viewer img{display:block;max-width:90vw;max-height:88vh;object-fit:contain;border-radius:8px}
+.image-viewer button{position:absolute;top:8px;left:8px;border:0;border-radius:50%;width:38px;height:38px;background:#fff;color:#222;font-size:23px;cursor:pointer}
+.province-nav-inner{
+  max-width:1200px;margin:auto;display:flex;align-items:center;
+  justify-content:center;gap:20px;flex-wrap:wrap
+}
+.province-nav a,.province-nav span{
+  font-size:12px;padding:3px 4px;border:0;border-radius:0;color:#f4d79d
+}
+.province-nav span{font-weight:800;color:#fff4df}
+.province-nav a:hover{color:#fff;text-decoration:underline}
+html[dir="ltr"] .header-main{direction:ltr}
+html[dir="ltr"] .dropdown-content{right:auto;left:0}
+html[dir="ltr"] .province-nav-inner{direction:ltr}
+
 .hero{max-width:1100px;margin:34px auto 24px;padding:44px 28px;text-align:center;background:linear-gradient(135deg,#fffaf0,#f0e3cb);border:1px solid var(--line);border-radius:22px;box-shadow:0 12px 35px #5c452015;position:relative;overflow:hidden}
 .hero:before,.hero:after{content:"";position:absolute;width:170px;height:170px;border:1px solid #b08b4833;border-radius:50%}
 .hero:before{top:-105px;right:-65px}.hero:after{bottom:-120px;left:-60px}
@@ -52,37 +113,81 @@ footer{text-align:center;padding:25px 16px;background:#e9dec9;color:#5d584b;font
 .en{display:none}body.english{direction:ltr}body.english .en{display:initial}body.english .fa{display:none}
 body.english .quote{border-right:0;border-left:3px solid var(--gold)}body.english ul{padding-right:0;padding-left:22px}
 body.english .dropdown-content{right:auto;left:0}
-@media(max-width:780px){.header-main{flex-wrap:wrap;justify-content:center}.main-menu{order:3;width:100%;gap:9px}.main-menu>a,.dropbtn{font-size:12px}.brand{font-size:17px}.hero{margin:18px 12px;padding:30px 17px}.page-nav{padding:8px 12px}main{padding:0 12px 28px}section{padding:19px}.art-grid,.tiles{grid-template-columns:1fr}}
+@media(max-width:850px){
+ .mobile-menu-button{display:block;flex:0 0 auto}
+ .header-main{min-height:66px;padding:9px 14px;flex-wrap:wrap;gap:10px}
+ .brand{font-size:14px;order:2}
+ .brand-mark{width:35px;height:35px;font-size:17px}
+ .header-tools{order:1;margin-inline-start:auto;gap:6px}
+ .visit-counter{font-size:10px;padding:6px 8px}
+ .lang-switch{order:2;margin-inline-start:0;padding:8px 10px;min-width:65px}
+ .main-menu{display:none;order:4;flex:1 0 100%;width:100%;flex-direction:column;align-items:stretch;gap:2px;padding:8px 0 4px;border-top:1px solid #dfd2b9}
+ .main-menu.mobile-open{display:flex}
+ .main-menu>a,.dropbtn{display:block;width:100%;padding:11px 12px;text-align:right;white-space:normal}
+ html[dir="ltr"] .main-menu>a,html[dir="ltr"] .dropbtn{text-align:left}
+ .dropdown-content{position:static;min-width:0;margin:0 10px 7px;box-shadow:none;background:#f0dfc1}
+ .dropdown.open .dropdown-content{display:block}
+ .hero{margin:18px 12px;padding:26px 17px}
+ .page-nav{padding:8px 12px}
+ main{padding:0 12px 28px}
+ section{padding:19px}
+ .art-grid,.tiles{grid-template-columns:1fr}
+ .art-grid img,.art-image{max-width:min(78vw,300px);max-height:360px}
+ #art .art-image{max-height:250px}
+ #clothing .art-image{max-height:300px}
+ .province-nav-inner{gap:8px;font-size:11px}
+ .province-nav a,.province-nav span{font-size:11px}
+ .map-return a{width:100%;justify-content:center}
+ .footer-contact{gap:8px 16px}
+}
+@media(min-width:851px){
+ .main-menu{display:flex!important}
+}
+.province-image-placeholder{width:100%;max-width:330px;min-height:250px;margin:0 auto 8px;padding:28px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px dashed #b9a783;border-radius:12px;background:linear-gradient(135deg,#f7efdf,#fffaf0);color:#756b58;font-size:14px}.province-image-placeholder small{display:block;margin-top:10px;font-size:10px;direction:ltr;color:#8a806e;overflow-wrap:anywhere}.tiles .tile{height:100%}@media(max-width:700px){.province-image-placeholder{min-height:190px}}
+
+/* Province artwork and label layout */
+.media-slot{width:100%;min-width:0}.province-poster{display:block;width:100%;max-width:420px;height:auto;max-height:560px;object-fit:contain;margin:0 auto;border-radius:12px}.province-label{display:block;width:100%;max-width:520px;height:auto;object-fit:contain;margin:0 auto;border-radius:10px}.poster-slot,.label-slot{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;min-width:0}.province-image-placeholder{min-height:260px;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;box-sizing:border-box;border:1px dashed #b9a98b;border-radius:12px;background:rgba(190,170,130,.08)}.province-image-placeholder small{display:block;margin-top:10px;direction:ltr;overflow-wrap:anywhere}.art-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.tile{min-width:0}.section-note{margin-top:18px}.source-list{padding-inline-start:22px}.source-list li{margin:8px 0}@media(max-width:700px){.art-grid{grid-template-columns:1fr;gap:16px}.province-poster{max-width:100%;max-height:460px}.province-label{max-width:100%}.tiles{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="site-header">
-<div class="topline"></div>
 <div class="header-main">
-<a class="brand" href="index.html"><span class="brand-mark">✺</span><span class="fa">ایران، هزار رنگ</span><span class="en">Iran, a Thousand Colors</span></a>
+<a class="brand" href="index.html">
+<span class="brand-mark">ه</span>
+<span class="fa">ایران، هزار رنگ</span><span class="en">Iran, a Thousand Colors</span>
+</a>
 <nav aria-label="منوی اصلی" class="main-menu">
 <div class="dropdown" id="homeDropdown">
-<button aria-expanded="false" class="dropbtn" type="button"><span class="fa">صفحه اصلی ▾</span><span class="en">Home ▾</span></button>
+<button aria-expanded="false" class="dropbtn" type="button">
+<span class="fa">صفحه اصلی</span><span class="en">Home</span>
+</button>
 <div class="dropdown-content">
-<a href="regions.html"><span class="fa">معرفی مناطق</span><span class="en">Explore regions</span></a>
+<a href="regions.html"><span class="fa">صفحه مناطق | استان‌ها</span><span class="en">Regions | Provinces</span></a>
 <a href="gallery-3d.html"><span class="fa">گالری سه‌بعدی</span><span class="en">3D Gallery</span></a>
-<a href="gallery.html"><span class="fa">گالری آنلاین</span><span class="en">Online Gallery</span></a>
-<a href="in-person-gallery.html"><span class="fa">تصاویر نمایشگاه حضوری</span><span class="en">In-person exhibition photos</span></a>
+<a href="hezar-rang-cinematic-entry-final.html"><span class="fa">گالری حضوری</span><span class="en">Physical Exhibition</span></a>
 </div>
 </div>
-<a href="about.html"><span class="fa">درباره نمایشگاه</span><span class="en">About</span></a>
-<a href="team.html"><span class="fa">عوامل پروژه</span><span class="en">Project team</span></a>
-<a href="contact.html"><span class="fa">تماس با ما</span><span class="en">Contact</span></a>
+<a href="regions.html#about"><span class="fa">درباره نمایشگاه</span><span class="en">About the Exhibition</span></a>
+<a href="regions.html#team"><span class="fa">عوامل پروژه</span><span class="en">Project Team</span></a>
+<a href="regions.html#contact"><span class="fa">تماس با ما</span><span class="en">Contact Us</span></a>
 </nav>
-<button class="lang-switch" id="langSwitch" type="button">EN</button>
+<div class="header-tools"><span aria-label="شمارنده بازدیدکنندگان" class="visit-counter"><span class="fa">بازدید</span><span class="en">Visits</span><strong id="visitCount">—</strong></span><button class="lang-switch" id="langSwitch" type="button">FA | EN</button></div>
 </div>
-<div class="province-nav"><div class="province-nav-inner"><a class="prev" href="hormozgan.html"><span class="fa">← هرمزگان</span><span class="en">← Hormozgan</span></a><span class="current"><span class="fa">۱۰ | کرمان</span><span class="en">10 | Kerman</span></span><a class="next" href="yazd.html"><span class="fa">یزد →</span><span class="en">Yazd →</span></a></div></div>
+<div class="province-nav"><div class="province-nav-inner">
+<a href="hormozgan.html"><span class="fa">← استان قبلی</span><span class="en">← Previous Province</span></a>
+<span><span class="fa">۲۳ | کرمانشاه</span><span class="en">23 | Kermanshah</span></span>
+<a href="yazd.html"><span class="fa">استان بعدی →</span><span class="en">Next Province →</span></a>
+<a class="map-shortcut" href="gallery-3d.html"><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a>
+</div></div>
 </div>
 <header class="hero">
-<div class="eyebrow"><span class="fa">گالری حضوری و آنلاین | ایران، هزار رنگ</span><span class="en">In-person and online exhibition | Iran, a Thousand Colors</span></div>
-<h1><span class="fa">کرمان؛ سرزمین ارگ‌ها، کویر و نقش‌های ماندگار</span><span class="en">Kerman: Land of Citadels, Deserts and Timeless Patterns</span></h1>
-<div class="slogan"><span class="fa">سمنان؛ روایتی از زندگی در مرز کویر، کوهستان و جنگل</span><span class="en">Semnan: Life Between Desert, Mountains, and Forests</span></div>
-<p><span class="fa">سفری تصویری میان پوشش زنان، هنرهای سنتی، باغ‌های تاریخی و چشم‌اندازهای کویری کرمان</span><span class="en">A visual journey through women's clothing, traditional arts, historic gardens and the desert landscapes of Kerman.</span></p>
+<div class="eyebrow">
+<span class="fa">ایران، هزار رنگ | روایت تصویری پوشش زنان ایران</span>
+<span class="en">Iran, A Thousand Colors | A visual story of women's dress in Iran</span>
+</div>
+<h1><span class="fa">کرمان؛ از کویر و باغ تا هنرهای دست‌باف</span><span class="en">Kerman: From Desert and Gardens to Woven Arts</span></h1>
+<p class="subtitle"><span class="fa">روایتی از پوشاک زنان، میراث شهرها و روستاها و هنرهای دستی استان کرمان</span><span class="en">Stories of women’s dress, urban and rural heritage, and handicrafts in Kerman</span></p>
+<p><span class="fa">استان کرمان پهنه‌ای گسترده با اقلیم‌ها و فرهنگ‌های متنوع است. از شهر کرمان و بم تا نواحی کوهستانی و روستاهای جنوبی، شیوه‌های پوشش، خوراک و هنرهای دستی تفاوت دارند و باید در بستر محلی خود معرفی شوند.</span><span class="en">Kerman is a vast province of varied climates and cultures. From Kerman city and Bam to mountain areas and southern villages, dress, food and crafts differ and should be presented in their local contexts.</span></p>
 </header>
 <nav class="page-nav">
 <a href="#art"><span class="fa">اثر هنری</span><span class="en">Artwork</span></a>
@@ -94,109 +199,79 @@ body.english .dropdown-content{right:auto;left:0}
 <a href="#sources"><span class="fa">منابع</span><span class="en">Sources</span></a>
 </nav>
 <main>
-<section id="art">
-<h2><span class="fa">اثر هنری کرمان</span><span class="en">Kerman Artwork</span></h2>
-<div class="art-grid">
-<div><img alt="اثر هنری استان کرمان" src="kerman.png"/><div class="caption"><span class="fa">روایت تصویری پوشش و هویت فرهنگی زنان سمنان</span><span class="en">A visual story of women's clothing and cultural identity in Semnan</span></div></div>
-<div><div><div class="caption"><span class="fa">روایت تصویری پوشش و هویت فرهنگی زنان کرمان</span><span class="en">A visual story of women's clothing and cultural identity in Kerman</span></div></div><div><p><span class="fa">اثر کرمان بخشی از مجموعه «ایران، هزار رنگ» است؛ مجموعه‌ای که پوشش زنان مناطق گوناگون ایران را در پیوند با جغرافیا، آیین‌ها و حافظه فرهنگی هر منطقه روایت می‌کند.</span><span class="en">The Kerman artwork is part of “Iran, a Thousand Colors,” portraying regional women’s clothing in connection with geography, traditions, and cultural memory.</span></p><div class="quote"><span class="fa">«از شکوه ارگ بم تا افسون کویر لوت؛ هر نقش، قصه‌ای از کرمان است.»</span><span class="en">“From Bam Citadel to the magic of Lut; every pattern tells a Kerman story.”</span></div></div><p class="fa">
-    کرمان در جنوب شرق ایران، سرزمینی پهناور با تنوع اقلیمی،
-    تاریخی و فرهنگی است. از کوهستان‌های سرد و باغ‌های پسته
-    تا دشت‌های کویری و نخلستان‌های جنوب استان، هر گوشه آن
-    روایتی متفاوت از زندگی و سازگاری انسان با طبیعت دارد.
-  </p><p class="fa">
-    معماری خشتی، بازارهای تاریخی، قالی‌های پرنقش،
-    پته‌دوزی ظریف و خوراک‌های محلی، بخشی از هویت
-    فرهنگی این منطقه را شکل می‌دهند.
-  </p><p class="en">
-    Kerman, in southeastern Iran, is a vast province with
-    remarkable climatic, historical and cultural diversity.
-    From mountain landscapes and pistachio orchards to deserts
-    and southern palm groves, each area tells a different story.
-  </p></div>
-</div>
-</section>
-<section id="clothing">
-<h2><span class="fa">پوشش زنان کرمان</span><span class="en">Women’s Clothing in Kerman</span></h2>
-<div class="tiles"><article class="tile"><h3><span class="fa">پوشش زنان کرمانی</span><span class="en">Kermani Women's Clothing</span></h3><p><span class="fa">پوشش سنتی زنان در نواحی مختلف کرمان شامل پیراهن‌های
-        بلند، شلوارهای محلی، روسری و چارقد است.
-        رنگ، نوع پارچه و تزئینات لباس در شهرها و روستاهای
-        مختلف تفاوت دارد.</span><span class="en">Traditional women's clothing includes long dresses,
-        local trousers, scarves and head coverings,
-        varying across towns and villages.</span></p></article><article class="tile"><h3><span class="fa">پوشش زنان جنوب کرمان</span><span class="en">Southern Kerman Clothing</span></h3><p><span class="fa">در مناطق جنوبی استان، پوشش زنان از اقلیم گرم،
-        فرهنگ بومی و ارتباطات فرهنگی منطقه تأثیر گرفته است.
-        پارچه‌های سبک و پوشش‌های بلند از ویژگی‌های
-        پوشاک روزمره این نواحی هستند.</span><span class="en">Women's clothing in southern Kerman reflects
-        the warm climate and local cultural traditions.</span></p></article><article class="tile"><h3><span class="fa">پوشاک روستایی و عشایری</span><span class="en">Rural and Nomadic Clothing</span></h3><p><span class="fa">پوشاک در جوامع روستایی و عشایری با سبک زندگی،
-        فعالیت‌های روزانه و شرایط محیطی ارتباط دارد.</span><span class="en">Rural and nomadic clothing reflects daily life,
-        work and environmental conditions.</span></p></article><article class="tile"><h3><span class="fa">زیورآلات و تزئینات محلی</span><span class="en">Local Jewelry and Accessories</span></h3><p><span class="fa">زیورآلات سنتی و تزئینات پارچه‌ای در کنار لباس،
-        بخشی از زیبایی‌شناسی پوشش محلی کرمان هستند.</span><span class="en">Traditional jewelry and textile decorations
-        complement regional clothing.</span></p></article></div></section>
-<section id="villages">
-<h2><span class="fa">روستاها و مناطق شاخص</span><span class="en">Notable Villages and Areas</span></h2>
-<div class="tiles"><article class="tile"><h3><span class="fa">میمند</span></h3><p><span class="fa">روستای تاریخی با خانه‌های دست‌کند در دل صخره‌ها
-        و معماری منحصربه‌فرد.</span><span class="en">A historic troglodyte village with rock-cut dwellings.</span></p></article><article class="tile"><h3><span class="fa">لاله‌زار</span></h3><p><span class="fa">منطقه‌ای کوهستانی در بردسیر با باغ‌ها و
-        چشم‌اندازهای طبیعی و کشاورزی.</span><span class="en">A mountainous area near Bardsir with orchards and scenic landscapes.</span></p></article><article class="tile"><h3><span class="fa">دلفارد</span></h3><p><span class="fa">منطقه‌ای سرسبز در جنوب کرمان با باغ‌ها،
-        آبشارها و طبیعت کوهستانی.</span><span class="en">A green valley in southern Kerman with orchards and waterfalls.</span></p></article><article class="tile"><h3><span class="fa">راین</span></h3><p><span class="fa">شهری تاریخی در دامنه کوه هزار،
-        شناخته‌شده به ارگ خشتی باشکوه.</span><span class="en">A historic town at the foot of Mount Hezar, known for its citadel.</span></p></article></div></section>
-<section id="history">
-<h2><span class="fa">تاریخ و طبیعت کرمان</span><span class="en">History and Nature of Kerman</span></h2>
-<div class="tiles"><article class="tile"><h3><span class="fa">ارگ بم</span></h3><p><span class="fa">بزرگ‌ترین سازه خشتی شناخته‌شده جهان و
-        میراث جهانی یونسکو.</span><span class="en">A remarkable UNESCO-listed adobe citadel.</span></p></article><article class="tile"><h3><span class="fa">ارگ راین</span></h3><p><span class="fa">بنایی تاریخی با معماری خشتی و برج‌وباروی
-        چشمگیر در شهر راین.</span><span class="en">A historic adobe fortress in Rayen.</span></p></article><article class="tile"><h3><span class="fa">باغ شاهزاده ماهان</span></h3><p><span class="fa">باغی ایرانی با حوض‌ها، فواره‌ها و
-        معماری هماهنگ با چشم‌انداز کوهستانی.</span><span class="en">A UNESCO-listed Persian garden in Mahan.</span></p></article><article class="tile"><h3><span class="fa">مجموعه گنجعلی‌خان</span></h3><p><span class="fa">مجموعه‌ای تاریخی در قلب بازار کرمان،
-        شامل میدان، حمام و بناهای ارزشمند.</span><span class="en">A historic complex in Kerman's traditional bazaar.</span></p></article><article class="tile"><h3><span class="fa">کلوت‌های شهداد</span></h3><p><span class="fa">سازندهای طبیعی شگفت‌انگیز در حاشیه کویر لوت،
-        با چشم‌اندازهای کم‌نظیر.</span><span class="en">Spectacular natural formations in the Lut Desert.</span></p></article><article class="tile"><h3><span class="fa">کوه هزار</span></h3><p><span class="fa">از بلندترین ارتفاعات جنوب ایران با
-        چشم‌اندازهای کوهستانی و طبیعی.</span><span class="en">One of southern Iran's highest mountain areas.</span></p></article><article class="tile"><h3><span class="fa">میمند</span></h3><p><span class="fa">چشم‌اندازی تاریخی از زندگی انسان در
-        سکونتگاه‌های دست‌کند صخره‌ای.</span><span class="en">An extraordinary example of rock-cut human settlement.</span></p></article><article class="tile"><h3><span class="fa">قلعه دختر و قلعه اردشیر</span></h3><p><span class="fa">بقایای دو بنای تاریخی مهم بر فراز ارتفاعات
-        شهر کرمان.</span><span class="en">The remains of two important historic fortresses in Kerman.</span></p></article></div></section>
-<section id="food">
-<h2><span class="fa">خوراکی‌ها و شیرینی‌های محلی</span><span class="en">Local Foods and Sweets</span></h2>
-<div class="tiles"><article class="tile"><h3><span class="fa">بزقرمه</span></h3><p><span class="fa">خوراک سنتی کرمانی با گوشت، نخود،
-        کشک و سیر.</span><span class="en">A traditional dish with meat, chickpeas and kashk.</span></p></article><article class="tile"><h3><span class="fa">آبگوشت زیره</span></h3><p><span class="fa">از غذاهای محلی با عطر ویژه زیره کرمان.</span><span class="en">A local stew flavored with Kerman cumin.</span></p></article><article class="tile"><h3><span class="fa">آش اوماج</span></h3><p><span class="fa">آش سنتی با خمیرهای کوچک و سبزی‌های محلی.</span><span class="en">A traditional soup with small dough pieces and herbs.</span></p></article><article class="tile"><h3><span class="fa">زیره‌پلو</span></h3><p><span class="fa">غذایی معطر با زیره مشهور منطقه.</span><span class="en">An aromatic rice dish with local cumin.</span></p></article><article class="tile"><h3><span class="fa">کلمپه</span></h3><p><span class="fa">شیرینی سنتی کرمان با خرما و ادویه‌های معطر.</span><span class="en">A traditional date-filled Kerman pastry.</span></p></article><article class="tile"><h3><span class="fa">کماچ سهن</span></h3><p><span class="fa">شیرینی محلی تهیه‌شده با جوانه گندم و ادویه.</span><span class="en">A local sweet made with wheat sprouts and spices.</span></p></article><article class="tile"><h3><span class="fa">قطاب کرمانی</span></h3><p><span class="fa">شیرینی سنتی با مغز و مواد شیرین.</span><span class="en">A traditional filled pastry.</span></p></article><article class="tile"><h3><span class="fa">قاووت</span></h3><p><span class="fa">ترکیبی آسیاب‌شده از دانه‌ها و گیاهان معطر.</span><span class="en">A traditional powdered mixture of seeds and herbs.</span></p></article></div></section>
-<section id="products">
-<h2><span class="fa">محصولات بومی و صنایع‌دستی</span><span class="en">Local Products and Handicrafts</span></h2>
-<div class="tiles"><article class="tile"><h3><span class="fa">پته‌دوزی کرمان</span></h3><p><span class="fa">هنر رودوزی ظریف با نخ‌های پشمی رنگی
-        بر پارچه‌های پشمی، با نقش‌های گیاهی و سنتی.</span><span class="en">Traditional wool embroidery with colorful botanical patterns.</span></p></article><article class="tile"><h3><span class="fa">قالی کرمان</span></h3><p><span class="fa">از مشهورترین هنرهای نساجی ایران با
-        نقش‌های ظریف و ترکیب رنگ‌های متنوع.</span><span class="en">One of Iran's most renowned carpet traditions.</span></p></article><article class="tile"><h3><span class="fa">گلیم و جاجیم</span></h3><p><span class="fa">بافته‌های سنتی با طرح‌های هندسی و رنگ‌های محلی.</span><span class="en">Traditional flatweaves with geometric designs.</span></p></article><article class="tile"><h3><span class="fa">حصیربافی</span></h3><p><span class="fa">هنر بافت الیاف گیاهی و برگ نخل
-        در برخی مناطق جنوبی استان.</span><span class="en">Plant-fiber and palm-leaf weaving in southern areas.</span></p></article><article class="tile"><h3><span class="fa">پسته رفسنجان</span></h3><p><span class="fa">از محصولات شناخته‌شده کشاورزی کرمان.</span><span class="en">A famous agricultural product of Rafsanjan.</span></p></article><article class="tile"><h3><span class="fa">زیره کرمان</span></h3><p><span class="fa">ادویه‌ای معطر و از سوغات مشهور استان.</span><span class="en">A fragrant spice and well-known local product.</span></p></article><article class="tile"><h3><span class="fa">خرمای بم</span></h3><p><span class="fa">محصول شناخته‌شده نخلستان‌های بم.</span><span class="en">A well-known product of Bam's palm groves.</span></p></article><article class="tile"><h3><span class="fa">پته و قالی</span></h3><p><span class="fa">از ارزشمندترین یادگارهای هنر دست هنرمندان کرمانی.</span><span class="en">Among the most treasured Kermani handicrafts.</span></p></article></div></section>
-<section id="sources">
-<h2><span class="fa">منابع و یادداشت پژوهش</span><span class="en">Sources and Research Note</span></h2>
-<ul class="source-list"><li><a href="https://www.visitiran.ir/" rel="noopener" target="_blank">
-    Visit Iran – درگاه گردشگری ایران
-  </a></li><li><a href="https://whc.unesco.org/" rel="noopener" target="_blank">
-    UNESCO World Heritage
-  </a></li><li><a href="https://www.ich.unesco.org/" rel="noopener" target="_blank">
-    UNESCO Intangible Cultural Heritage
-  </a></li><li><a href="https://www.ichto.ir/" rel="noopener" target="_blank">
-    وزارت میراث فرهنگی، گردشگری و صنایع‌دستی
-  </a></li></ul><p class="caption"><span class="fa">یادداشت: معرفی پوشاک و فرهنگ محلی کرمان باید با توجه به تنوع مناطق و روایت‌های بومی خوانده شود.</span><span class="en">Note: Kerman’s local clothing and culture should be understood in light of the province’s regional diversity and local accounts.</span></p></section>
-<div style="text-align:center"><a class="back" href="index.html"><span class="fa">بازگشت به صفحه اصلی</span><span class="en">Back to Home</span></a></div>
+<section id="art"><h2><span class="fa">۱. تصویر کرمان؛ روایت یک سرزمین</span><span class="en">1. Kerman: A Land’s Story</span></h2><div class="art-grid"><div class="media-slot poster-slot"><div class="province-image-placeholder">جایگاه پوستر اختصاصی استان کرمان<small>پس از آماده‌شدن اثر: gallery-posters/kerman.webp</small></div><p class="caption"><span class="fa">اثر تصویری استان از مجموعه «ایران، هزار رنگ»</span><span class="en">Province artwork from “Iran, A Thousand Colors”</span></p></div><div><p><span class="fa">استان کرمان پهنه‌ای گسترده با اقلیم‌ها و فرهنگ‌های متنوع است. از شهر کرمان و بم تا نواحی کوهستانی و روستاهای جنوبی، شیوه‌های پوشش، خوراک و هنرهای دستی تفاوت دارند و باید در بستر محلی خود معرفی شوند.</span><span class="en">Kerman is a vast province of varied climates and cultures. From Kerman city and Bam to mountain areas and southern villages, dress, food and crafts differ and should be presented in their local contexts.</span></p><div class="quote"><span class="fa">هر نقش و هر روایت محلی، بخشی از حافظه زنده این سرزمین است.</span><span class="en">Every pattern and local story is part of this land’s living memory.</span></div><p class="small"><span class="fa">پوستر این استان از مسیر مشخص‌شده بارگذاری می‌شود؛ در صورت نبود فایل، جایگاه آن خالی می‌ماند و تصویر استان دیگری جایگزین نمی‌شود.</span><span class="en">The province poster loads from its designated path. If unavailable, the space remains reserved; artwork from another province is never substituted.</span></p></div></div><p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از روایت تصویری استان است و همه جلوه‌های فرهنگی آن را دربرنمی‌گیرد.</span><span class="en">This section is only a glimpse of the province’s visual story and does not cover every cultural expression.</span></p></section>
+<section id="clothing"><h2><span class="fa">۲. پوشش زنان کرمان</span><span class="en">2. Women’s Dress in Kerman</span></h2><div class="art-grid"><div class="media-slot label-slot"><img alt="لیبل اطلاعات فرهنگی استان کرمان" class="province-label" decoding="async" loading="lazy" src="province-labels/kerman-label.webp"/><p class="caption"><span class="fa">لیبل اختصاصی پوشش و فرهنگ استان</span><span class="en">Province clothing and culture label</span></p></div><div><p><span class="fa">پوشاک زنان در این استان یکدست و ثابت نیست. شکل لباس، پارچه، رنگ، آرایه‌ها و شیوه پوشش سر با توجه به منطقه، جامعه محلی، سن و مناسبت تفاوت دارد. معرفی زیر گزیده‌ای از نمونه‌هاست و برای ثبت نام‌های بومی و جزئیات دقیق، بررسی منابع تخصصی و گفت‌وگو با زنان هر منطقه ضروری است.</span><span class="en">Women’s clothing in this province is not uniform. Garment forms, fabrics, colors, ornaments and head coverings vary by locality, community, age and occasion. These are selected examples; documenting local names and details requires specialist sources and conversations with women in each area.</span></p></div></div><div class="tiles"><article class="tile"><h3><span class="fa">پوشاک زنان در شهر کرمان</span><span class="en">Women’s Dress in Kerman City</span></h3><p><span class="fa">پوشاک زنان در شهر کرمان در گذر زمان از سنت‌های محلی و تحولات اجتماعی اثر پذیرفته است. برای بازسازی پوشش تاریخی باید به عکس‌ها، اسناد و پژوهش‌های پوشاک مراجعه کرد.</span><span class="en">Women’s dress in Kerman city has changed through local traditions and social developments. Historical reconstructions should rely on photographs, documents and dress research.</span></p></article><article class="tile"><h3><span class="fa">پوشاک نواحی روستایی و عشایری</span><span class="en">Rural and Nomadic Dress</span></h3><p><span class="fa">در نواحی روستایی و عشایری استان، پوشاک با شیوه معیشت، اقلیم و سنت‌های خانوادگی پیوند دارد و میان مناطق تفاوت‌های چشمگیر دیده می‌شود.</span><span class="en">In rural and nomadic areas, dress is connected to livelihoods, climate and family traditions, with significant differences between localities.</span></p></article><article class="tile"><h3><span class="fa">پارچه و آرایه‌های محلی</span><span class="en">Local Textiles and Ornaments</span></h3><p><span class="fa">پارچه‌ها، سربندها و زیورآلات در برخی جوامع محلی بخشی از پوشش و هویت منطقه‌ای‌اند؛ نام و کاربرد هر جزء نیازمند بررسی میدانی است.</span><span class="en">Fabrics, head coverings and jewelry are part of dress and regional identity in some communities; the names and uses of each item require field research.</span></p></article></div><p class="section-note"><span class="fa">این نمونه‌ها به مناطق و جوامع مشخص اشاره دارند و نباید به همه زنان استان تعمیم داده شوند.</span><span class="en">These examples refer to particular areas and communities and should not be generalized to all women in the province.</span></p></section>
+<section id="villages"><h2><span class="fa">۳. روستاها و فرهنگ بومی استان کرمان</span><span class="en">3. Villages and Local Culture of Kerman</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">میمند</span><span class="en">Meymand</span></h3><p><span class="fa">میمند با خانه‌های دست‌کند و شیوه زیست سازگار با اقلیم، از چشم‌اندازهای فرهنگی شاخص استان است.</span><span class="en">Meymand is a distinctive cultural landscape, known for its troglodyte dwellings and climate-adapted way of life.</span></p></article><article class="tile"><h3><span class="fa">بم و نخلستان‌ها</span><span class="en">Bam and Its Palm Groves</span></h3><p><span class="fa">بم با ارگ تاریخی و نخلستان‌های پیرامون، پیوند تاریخ، معماری و کشاورزی را نشان می‌دهد.</span><span class="en">Bam, with its historic citadel and surrounding palm groves, illustrates the links between history, architecture and agriculture.</span></p></article><article class="tile"><h3><span class="fa">روستاهای جنوب کرمان</span><span class="en">Villages of Southern Kerman</span></h3><p><span class="fa">روستاهای جنوب استان از نظر آب‌وهوا، محصولات کشاورزی و فرهنگ روزمره تنوع زیادی دارند.</span><span class="en">Villages in southern Kerman show considerable diversity in climate, agriculture and everyday culture.</span></p></article></div><p class="section-note"><span class="fa">این معرفی گزیده‌ای از فرهنگ بومی استان است و برای تکمیل آن به روایت ساکنان و پژوهش محلی نیاز است.</span><span class="en">This is a selective introduction and should be expanded through local research and residents’ voices.</span></p></section>
+<section id="history"><h2><span class="fa">۴. تاریخ، معماری و طبیعت استان کرمان</span><span class="en">4. History, Architecture and Nature of Kerman</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">ارگ بم</span><span class="en">Bam Citadel</span></h3><p><span class="fa">ارگ بم از مهم‌ترین مجموعه‌های خشتی جهان و بخشی از میراث جهانی ایران است.</span><span class="en">Bam Citadel is one of the world’s major earthen structures and part of Iran’s UNESCO World Heritage.</span></p></article><article class="tile"><h3><span class="fa">باغ شاهزاده ماهان</span><span class="en">Shazdeh Garden in Mahan</span></h3><p><span class="fa">باغ شاهزاده نمونه‌ای برجسته از باغ ایرانی و پیوند معماری، آب و طبیعت در اقلیم خشک است.</span><span class="en">Shazdeh Garden is a notable example of the Persian garden, linking architecture, water and nature in an arid climate.</span></p></article><article class="tile"><h3><span class="fa">میمند</span><span class="en">Meymand</span></h3><p><span class="fa">چشم‌انداز فرهنگی میمند نمونه‌ای از سازگاری دیرپای سکونت انسان با محیط طبیعی است.</span><span class="en">Meymand’s cultural landscape illustrates a long-standing adaptation of human settlement to the natural environment.</span></p></article></div><p class="section-note"><span class="fa">این معرفی گزیده‌ای از فرهنگ بومی استان است و برای تکمیل آن به روایت ساکنان و پژوهش محلی نیاز است.</span><span class="en">This is a selective introduction and should be expanded through local research and residents’ voices.</span></p></section>
+<section id="food"><h2><span class="fa">۵. خوراک و طعم‌های محلی استان کرمان</span><span class="en">5. Local Food and Flavors of Kerman</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">زیره کرمان</span><span class="en">Kerman Cumin</span></h3><p><span class="fa">زیره از محصولات شناخته‌شده کشاورزی کرمان است و در خوراک‌های محلی و تجارت منطقه جایگاه دارد.</span><span class="en">Cumin is a well-known Kerman agricultural product, used in local cuisine and regional trade.</span></p></article><article class="tile"><h3><span class="fa">بزقرمه</span><span class="en">Bozghormeh</span></h3><p><span class="fa">خوراکی محلی بر پایه گوشت و کشک که با دستورهای خانوادگی و منطقه‌ای تهیه می‌شود.</span><span class="en">A local dish made with meat and kashk, prepared with family and regional variations.</span></p></article><article class="tile"><h3><span class="fa">کلمپه</span><span class="en">Kolompeh</span></h3><p><span class="fa">شیرینی سنتی کرمان که معمولاً با خرما و مغزها تهیه می‌شود و نقش‌های تزیینی دارد.</span><span class="en">A traditional Kerman pastry, often filled with dates and nuts and decorated with patterned designs.</span></p></article></div><p class="section-note"><span class="fa">این معرفی گزیده‌ای از فرهنگ بومی استان است و برای تکمیل آن به روایت ساکنان و پژوهش محلی نیاز است.</span><span class="en">This is a selective introduction and should be expanded through local research and residents’ voices.</span></p></section>
+<section id="products"><h2><span class="fa">۶. محصولات بومی و هنرهای دستی استان کرمان</span><span class="en">6. Local Products and Handicrafts of Kerman</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">پته‌دوزی کرمان</span><span class="en">Kerman Pateh Embroidery</span></h3><p><span class="fa">پته‌دوزی از هنرهای شاخص کرمان است که با دوخت‌های ظریف و نقش‌های گیاهی و سنتی شناخته می‌شود.</span><span class="en">Pateh embroidery is a signature Kerman craft, known for fine stitching and floral and traditional motifs.</span></p></article><article class="tile"><h3><span class="fa">قالی کرمان</span><span class="en">Kerman Carpets</span></h3><p><span class="fa">قالی‌بافی کرمان با طرح‌ها و رنگ‌بندی‌های متنوع، جایگاه مهمی در هنر و اقتصاد منطقه دارد.</span><span class="en">Kerman carpet weaving, with varied designs and palettes, has an important place in the region’s art and economy.</span></p></article><article class="tile"><h3><span class="fa">مسگری و صنایع فلزی</span><span class="en">Copperwork and Metal Crafts</span></h3><p><span class="fa">ساخت ظروف و اشیای فلزی از مهارت‌های سنتی برخی شهرهای استان، به‌ویژه شهر کرمان، است.</span><span class="en">Making metal vessels and objects is a traditional skill in some towns, especially Kerman city.</span></p></article></div><p class="section-note"><span class="fa">این معرفی گزیده‌ای از فرهنگ بومی استان است و برای تکمیل آن به روایت ساکنان و پژوهش محلی نیاز است.</span><span class="en">This is a selective introduction and should be expanded through local research and residents’ voices.</span></p></section>
+<section id="sources"><h2><span class="fa">۷. منابع و مطالعه بیشتر</span><span class="en">7. Sources and Further Reading</span></h2><p><span class="fa">منابع زیر نقطه شروعی برای بررسی بیشتر هستند. برای نسخه نهایی، منابع مردم‌شناختی و پژوهش‌های دانشگاهی اختصاصی هر موضوع نیز باید افزوده شوند.</span><span class="en">The following sources are starting points. The final version should also include topic-specific ethnographic and academic research.</span></p><ul class="source-list"><li><a href="https://www.mcth.ir/" rel="noopener" target="_blank">پایگاه میراث فرهنگی، گردشگری و صنایع‌دستی کرمان / Kerman Cultural Heritage, Tourism and Handicrafts</a></li><li><a href="https://whc.unesco.org/en/list/1372/" rel="noopener" target="_blank">باغ ایرانی – میراث جهانی یونسکو / The Persian Garden – UNESCO World Heritage</a></li><li><a href="https://whc.unesco.org/en/list/1208/" rel="noopener" target="_blank">ارگ بم و چشم‌انداز فرهنگی آن – یونسکو / Bam and its Cultural Landscape – UNESCO</a></li></ul><p class="small"><span class="fa">ذکر نام یک پایگاه به معنی تأیید تک‌تک جزئیات این صفحه از سوی آن نیست. نسبت‌دادن یک نوع پوشش به روستا یا گروه مشخص، به منبع تخصصی یا تأیید محلی نیاز دارد.</span><span class="en">Listing a website does not mean it verifies every detail on this page. Linking a clothing style to a specific village or community requires specialist evidence or local confirmation.</span></p></section>
+<section class="closing-note" id="continuing-research"><h2><span class="fa">ادامه روایت این سرزمین</span><span class="en">The Story Continues</span></h2><p><span class="fa">مطالب ارائه‌شده در این صفحه بخشی از روایت فرهنگی و تصویری استان کرمان است و همه ظرفیت‌ها و روایت‌های این سرزمین را دربرنمی‌گیرد. حتی در محدوده یک استان نیز میان شهرها و روستاها تفاوت‌های مهمی وجود دارد. تکمیل این روایت نیازمند پژوهش میدانی، مراجعه به منابع معتبر و گفت‌وگو با آگاهان و ساکنان هر منطقه است.</span><span class="en">This page presents only part of the cultural and visual story of Kerman. It does not cover every aspect of the region, and important differences exist between towns and villages. A fuller account requires field research, reliable sources and conversations with knowledgeable local residents.</span></p></section>
+<div class="map-return"><a href="gallery-3d.html"><span aria-hidden="true">⌖</span><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a></div>
 </main>
 <footer>
 <div><span class="fa">هنرمند و خالق آثار: مریم ساعی</span><span class="en">Artist and creator: Maryam Saei</span></div>
 <div><span class="fa">طراحی وب‌سایت و پژوهش فرهنگی: مرجان ساعی</span><span class="en">Website design and cultural research: Marjan Saei</span></div>
+<div class="footer-contact"><a href="tel:09109572003"><span class="fa">تماس: ۰۹۱۰۹۵۷۲۰۰۳</span><span class="en">Phone: 09109572003</span></a><span><span class="fa">اینستاگرام: به‌زودی</span><span class="en">Instagram: Coming soon</span></span></div>
+<div aria-label="فضای رزرو شده برای مشخصات مجوز" class="license-reserve"></div>
+<div class="copyright-note"><span class="fa">تمامی حقوق مادی و معنوی آثار هنری، تصاویر و محتوای اختصاصی نمایشگاه «ایران، هزار رنگ» محفوظ است. هرگونه کپی‌برداری، بازنشر، انتشار، اقتباس یا استفاده بدون اجازه کتبی صاحبان حقوق اثر ممنوع است.</span><span class="en">All material and intellectual rights to the original artworks, images, and exhibition content of “Iran, A Thousand Colors” are reserved. Copying, republication, distribution, adaptation, or use without written permission from the rights holders is prohibited.</span></div>
 <div style="margin-top:8px">© Iran, a Thousand Colors</div>
 </footer>
+<dialog class="image-viewer" id="imageViewer"><button aria-label="Close" id="closeViewer" type="button">×</button><img alt="نمایش بزرگ تصویر" id="viewerImage"/></dialog>
 <script>
-const langSwitch=document.getElementById("langSwitch");
-langSwitch.addEventListener("click",()=>{
- const english=!document.body.classList.contains("english");
- document.body.classList.toggle("english",english);
- document.documentElement.lang=english?"en":"fa";
- document.documentElement.dir=english?"ltr":"rtl";
- langSwitch.textContent=english?"FA":"EN";
+const langSwitch = document.getElementById("langSwitch");
+langSwitch.addEventListener("click", () => {
+  const english = !document.body.classList.contains("english");
+  document.body.classList.toggle("english", english);
+  document.documentElement.lang = english ? "en" : "fa";
+  document.documentElement.dir = english ? "ltr" : "rtl";
+  langSwitch.textContent = english ? "FA | EN" : "FA | EN";
 });
-const homeDropdown=document.getElementById("homeDropdown");
-homeDropdown.querySelector(".dropbtn").addEventListener("click",()=>{
- const opened=homeDropdown.classList.toggle("open");
- homeDropdown.querySelector(".dropbtn").setAttribute("aria-expanded",String(opened));
+
+// بزرگ‌نمایی تصویر پوستر و لیبل با کلیک؛ فایل اصلی دست‌نخورده می‌ماند.
+const imageViewer = document.getElementById("imageViewer");
+const viewerImage = document.getElementById("viewerImage");
+document.querySelectorAll(".zoomable").forEach((img) => {
+  img.addEventListener("click", () => {
+    viewerImage.src = img.currentSrc || img.src;
+    viewerImage.alt = img.alt;
+    imageViewer.showModal();
+  });
 });
-document.addEventListener("click",e=>{
- if(!homeDropdown.contains(e.target)){
-  homeDropdown.classList.remove("open");
-  homeDropdown.querySelector(".dropbtn").setAttribute("aria-expanded","false");
- }
+document.getElementById("closeViewer").addEventListener("click", () => imageViewer.close());
+imageViewer.addEventListener("click", (event) => { if (event.target === imageViewer) imageViewer.close(); });
+
+// شمارنده مشترک بازدید پس از اتصال سرویس شمارش سایت فعال می‌شود؛ عدد ساختگی نمایش داده نمی‌شود.
+
+const homeDropdown = document.getElementById("homeDropdown");
+const homeButton = homeDropdown.querySelector(".dropbtn");
+homeButton.addEventListener("click", (event) => {
+  event.preventDefault();
+  const opened = homeDropdown.classList.toggle("open");
+  homeButton.setAttribute("aria-expanded", String(opened));
 });
+
+document.addEventListener("click", (event) => {
+  if (!homeDropdown.contains(event.target)) {
+    homeDropdown.classList.remove("open");
+    homeButton.setAttribute("aria-expanded", "false");
+  }
+});
+
+if (window.matchMedia("(max-width:850px)").matches) {
+  const menu = document.querySelector(".main-menu");
+  const menuButton = document.createElement("button");
+  menuButton.type = "button";
+  menuButton.className = "mobile-menu-button";
+  menuButton.setAttribute("aria-label", "باز و بسته کردن منو");
+  menuButton.innerHTML = "☰";
+  menuButton.style.cssText = "order:2;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:9px;width:40px;height:38px;font-size:20px";
+  document.querySelector(".header-main").insertBefore(menuButton, menu);
+  menuButton.addEventListener("click", () => {
+    const opened = menu.classList.toggle("mobile-open");
+    menuButton.setAttribute("aria-expanded", String(opened));
+  });
+}
 </script>
 </body>
 </html>
