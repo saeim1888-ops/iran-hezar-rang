@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html dir="rtl" lang="fa">
 <head>
 <meta charset="utf-8"/>
@@ -8,53 +7,31 @@
 <title>سیستان و بلوچستان | ایران، هزار رنگ</title>
 <style>
 :root{--cream:#f8f1e3;--paper:#fffaf0;--olive:#596447;--dark:#292b25;--gold:#b08b48;--rust:#b94e27;--teal:#245b60;--line:#dfd2b9}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:150px}
-body{overflow-x:hidden}
-body{margin:0;background:var(--cream);color:var(--dark);font-family:Tahoma,Arial,sans-serif;line-height:1.95}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:150px}
+body{overflow-x:hidden;margin:0;background:var(--cream);color:var(--dark);font-family:Tahoma,Arial,sans-serif;line-height:1.95}
 a{color:inherit;text-decoration:none}
-
-.site-header{
-  position:relative;top:0;z-index:1000;width:100%;
-  background:#f4ead8;border-bottom:1px solid #dfd2b9;
-  box-shadow:0 4px 16px rgba(57,46,36,.08);
-}
+.site-header{position:relative;top:0;z-index:1000;width:100%;background:#f4ead8;border-bottom:1px solid #dfd2b9;box-shadow:0 4px 16px rgba(57,46,36,.08)}
 .topline{display:none}
-.header-main{
-  max-width:1320px;min-height:72px;margin:auto;padding:10px 28px;
-  display:flex;align-items:center;justify-content:space-between;gap:22px;
-}
+.header-main{max-width:1320px;min-height:72px;margin:auto;padding:10px 28px;display:flex;align-items:center;justify-content:space-between;gap:22px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:#153f3b;font-size:17px;white-space:nowrap;order:3}
-.brand-mark{
-  width:40px;height:40px;border:2px solid #c79a4a;border-radius:50%;
-  display:grid;place-items:center;color:#fff4df;background:#963c25;font-size:19px;
-}
+.brand-mark{width:40px;height:40px;border:2px solid #c79a4a;border-radius:50%;display:grid;place-items:center;color:#fff4df;background:#963c25;font-size:19px}
 .main-menu{display:flex;align-items:center;justify-content:center;gap:clamp(14px,2vw,27px);flex:1;order:2}
-.main-menu>a,.dropbtn{
-  font:inherit;font-size:13px;font-weight:700;color:#153f3b;background:none;
-  border:0;padding:9px 2px;cursor:pointer;white-space:nowrap;
-}
+.main-menu>a,.dropbtn{font:inherit;font-size:13px;font-weight:700;color:#153f3b;background:none;border:0;padding:9px 2px;cursor:pointer;white-space:nowrap}
 .main-menu>a:hover,.dropbtn:hover{color:#963c25}
 .dropdown{position:relative}
-.dropdown-content{
-  display:none;position:absolute;top:100%;right:0;min-width:220px;
-  background:#fff8eb;border:1px solid #c79a4a;border-radius:11px;padding:8px;
-  box-shadow:0 10px 25px rgba(57,46,36,.17)
-}
+.dropdown-content{display:none;position:absolute;top:100%;right:0;min-width:220px;background:#fff8eb;border:1px solid #c79a4a;border-radius:11px;padding:8px;box-shadow:0 10px 25px rgba(57,46,36,.17)}
 .dropdown.open .dropdown-content{display:block}
 .dropdown-content a{display:block;padding:10px 12px;border-radius:7px;font-size:13px;color:#153f3b}
 .dropdown-content a:hover{background:#f0dfc1;color:#963c25}
-.lang-switch{
-  order:1;border:1px solid #b7aa8e;border-radius:0;background:#fff8eb;
-  color:#153f3b;padding:10px 16px;font-weight:700;cursor:pointer;white-space:nowrap;
-  min-width:72px
-}
+.lang-switch{order:1;border:1px solid #b7aa8e;border-radius:0;background:#fff8eb;color:#153f3b;padding:10px 16px;font-weight:700;cursor:pointer;white-space:nowrap;min-width:72px}
 .province-nav{background:#153f3b;color:#fff4df;padding:8px 16px}
 .map-shortcut{display:inline-flex;align-items:center;gap:7px;background:#b08b48;color:#fffaf0!important;padding:7px 14px!important;border-radius:20px;font-weight:700}
 .header-tools{display:flex;align-items:center;gap:10px;order:1}
 .visit-counter{display:inline-flex;align-items:center;gap:6px;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:30px;padding:7px 11px;font-size:11px;white-space:nowrap}
 .visit-counter strong{font-size:13px}
 .mobile-menu-button{display:none}
-.art-grid{grid-template-columns:minmax(0, .72fr) minmax(0,1.28fr);gap:26px}
+.art-grid{grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:26px}
 .art-grid>div:first-child{text-align:center}
 .art-grid img,.art-image{width:100%;max-width:330px;max-height:430px;object-fit:contain;margin-inline:auto;cursor:zoom-in}
 #art .art-image{max-width:330px;max-height:290px}
@@ -74,19 +51,13 @@ body.english .section-note{border-right:0;border-left:3px solid #b08b48}
 .image-viewer::backdrop{background:#17130fe8}
 .image-viewer img{display:block;max-width:90vw;max-height:88vh;object-fit:contain;border-radius:8px}
 .image-viewer button{position:absolute;top:8px;left:8px;border:0;border-radius:50%;width:38px;height:38px;background:#fff;color:#222;font-size:23px;cursor:pointer}
-.province-nav-inner{
-  max-width:1200px;margin:auto;display:flex;align-items:center;
-  justify-content:center;gap:20px;flex-wrap:wrap
-}
-.province-nav a,.province-nav span{
-  font-size:12px;padding:3px 4px;border:0;border-radius:0;color:#f4d79d
-}
+.province-nav-inner{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap}
+.province-nav a,.province-nav span{font-size:12px;padding:3px 4px;border:0;border-radius:0;color:#f4d79d}
 .province-nav span{font-weight:800;color:#fff4df}
 .province-nav a:hover{color:#fff;text-decoration:underline}
 html[dir="ltr"] .header-main{direction:ltr}
 html[dir="ltr"] .dropdown-content{right:auto;left:0}
 html[dir="ltr"] .province-nav-inner{direction:ltr}
-
 .hero{max-width:1100px;margin:34px auto 24px;padding:44px 28px;text-align:center;background:linear-gradient(135deg,#fffaf0,#f0e3cb);border:1px solid var(--line);border-radius:22px;box-shadow:0 12px 35px #5c452015;position:relative;overflow:hidden}
 .hero:before,.hero:after{content:"";position:absolute;width:170px;height:170px;border:1px solid #b08b4833;border-radius:50%}
 .hero:before{top:-105px;right:-65px}.hero:after{bottom:-120px;left:-60px}
@@ -101,7 +72,8 @@ main{max-width:1100px;margin:auto;padding:0 20px 40px}
 section{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:26px;margin:0 0 22px;box-shadow:0 7px 22px #4b38100b}
 h2{font-size:21px;color:var(--rust);margin:0 0 14px;padding-bottom:9px;border-bottom:1px solid var(--line)}
 h3{font-size:16px;color:var(--teal);margin:12px 0 5px}
-p{margin:8px 0}.art-grid,.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+p{margin:8px 0}
+.art-grid,.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
 .art-grid img,.art-image{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line);background:#eee2cf}
 .caption{font-size:12px;color:#756b58;text-align:center;margin-top:7px}
 .tile{background:#f7efdf;border:1px solid var(--line);border-radius:13px;padding:15px}
@@ -140,138 +112,10 @@ body.english .dropdown-content{right:auto;left:0}
  .map-return a{width:100%;justify-content:center}
  .footer-contact{gap:8px 16px}
 }
-@media(min-width:851px){
- .main-menu{display:flex!important}
-}
-.province-image-placeholder{width:100%;max-width:330px;min-height:250px;margin:0 auto 8px;padding:28px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px dashed #b9a783;border-radius:12px;background:linear-gradient(135deg,#f7efdf,#fffaf0);color:#756b58;font-size:14px}.province-image-placeholder small{display:block;margin-top:10px;font-size:10px;direction:ltr;color:#8a806e;overflow-wrap:anywhere}.tiles .tile{height:100%}@media(max-width:700px){.province-image-placeholder{min-height:190px}}
-
-/* Province artwork and label layout */
-.media-slot{width:100%;min-width:0}.province-poster{display:block;width:100%;max-width:420px;height:auto;max-height:560px;object-fit:contain;margin:0 auto;border-radius:12px}.province-label{display:block;width:100%;max-width:520px;height:auto;object-fit:contain;margin:0 auto;border-radius:10px}.poster-slot,.label-slot{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;min-width:0}.province-image-placeholder{min-height:260px;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;box-sizing:border-box;border:1px dashed #b9a98b;border-radius:12px;background:rgba(190,170,130,.08)}.province-image-placeholder small{display:block;margin-top:10px;direction:ltr;overflow-wrap:anywhere}.art-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.tile{min-width:0}.section-note{margin-top:18px}.source-list{padding-inline-start:22px}.source-list li{margin:8px 0}@media(max-width:700px){.art-grid{grid-template-columns:1fr;gap:16px}.province-poster{max-width:100%;max-height:460px}.province-label{max-width:100%}.tiles{grid-template-columns:1fr}}
+@media(min-width:851px){.main-menu{display:flex!important}}
+.province-image-placeholder{width:100%;max-width:330px;min-height:250px;margin:0 auto 8px;padding:28px 16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px dashed #b9a783;border-radius:12px;background:linear-gradient(135deg,#f7efdf,#fffaf0);color:#756b58;font-size:14px}
+.province-image-placeholder small{display:block;margin-top:10px;font-size:10px;direction:ltr;color:#8a806e;overflow-wrap:anywhere}
+.tiles .tile{height:100%}
+@media(max-width:700px){.province-image-placeholder{max-width:78vw;min-height:220px}}
 </style>
 </head>
-<body>
-<div class="site-header">
-<div class="header-main">
-<a class="brand" href="index.html">
-<span class="brand-mark">ه</span>
-<span class="fa">ایران، هزار رنگ</span><span class="en">Iran, a Thousand Colors</span>
-</a>
-<nav aria-label="منوی اصلی" class="main-menu">
-<div class="dropdown" id="homeDropdown">
-<button aria-expanded="false" class="dropbtn" type="button">
-<span class="fa">صفحه اصلی</span><span class="en">Home</span>
-</button>
-<div class="dropdown-content">
-<a href="regions.html"><span class="fa">صفحه مناطق | استان‌ها</span><span class="en">Regions | Provinces</span></a>
-<a href="gallery-3d.html"><span class="fa">گالری سه‌بعدی</span><span class="en">3D Gallery</span></a>
-<a href="hezar-rang-cinematic-entry-final.html"><span class="fa">گالری حضوری</span><span class="en">Physical Exhibition</span></a>
-</div>
-</div>
-<a href="regions.html#about"><span class="fa">درباره نمایشگاه</span><span class="en">About the Exhibition</span></a>
-<a href="regions.html#team"><span class="fa">عوامل پروژه</span><span class="en">Project Team</span></a>
-<a href="regions.html#contact"><span class="fa">تماس با ما</span><span class="en">Contact Us</span></a>
-</nav>
-<div class="header-tools"><span aria-label="شمارنده بازدیدکنندگان" class="visit-counter"><span class="fa">بازدید</span><span class="en">Visits</span><strong id="visitCount">—</strong></span><button class="lang-switch" id="langSwitch" type="button">FA | EN</button></div>
-</div>
-<div class="province-nav"><div class="province-nav-inner">
-<a href="khorasan-jonubi.html"><span class="fa">← استان قبلی</span><span class="en">← Previous Province</span></a>
-<span><span class="fa">۲۳ | کرمانشاه</span><span class="en">23 | Kermanshah</span></span>
-<a href="hormozgan.html"><span class="fa">استان بعدی →</span><span class="en">Next Province →</span></a>
-<a class="map-shortcut" href="gallery-3d.html"><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a>
-</div></div>
-</div>
-<header class="hero">
-<div class="eyebrow">
-<span class="fa">ایران، هزار رنگ | روایت تصویری پوشش زنان ایران</span>
-<span class="en">Iran, A Thousand Colors | A visual story of women's dress in Iran</span>
-</div>
-<h1><span class="fa">سیستان و بلوچستان؛ سرزمین نقش، سوزن‌دوزی و دریا</span><span class="en">Sistan and Baluchestan: Embroidery, Patterns and the Sea</span></h1>
-<p class="subtitle"><span class="fa">روایتی از تنوع پوشاک زنان، هنر سوزن‌دوزی و فرهنگ‌های محلی در گستره‌ای از کویر تا ساحل</span><span class="en">A look at women’s dress, embroidery and local cultures from desert landscapes to the coast</span></p>
-<p><span class="fa">سیستان و بلوچستان استانی پهناور با تنوع فرهنگی و جغرافیایی چشمگیر است. پوشاک و هنرهای دستی در نواحی سیستان، بلوچستان و سواحل مکران تفاوت‌های مهمی دارند؛ بنابراین هیچ نمونه‌ای را نمی‌توان به همه زنان استان تعمیم داد.</span><span class="en">Sistan and Baluchestan is a vast province with remarkable cultural and geographic diversity. Dress and handicrafts differ across Sistan, Baluchestan and the Makran coast; no single example represents all women in the province.</span></p>
-</header>
-<nav class="page-nav">
-<a href="#art"><span class="fa">اثر هنری</span><span class="en">Artwork</span></a>
-<a href="#clothing"><span class="fa">پوشش زنان</span><span class="en">Women's clothing</span></a>
-<a href="#villages"><span class="fa">روستاها</span><span class="en">Villages</span></a>
-<a href="#history"><span class="fa">تاریخ و طبیعت</span><span class="en">History &amp; nature</span></a>
-<a href="#food"><span class="fa">خوراکی‌ها</span><span class="en">Local food</span></a>
-<a href="#products"><span class="fa">محصولات بومی</span><span class="en">Local products</span></a>
-<a href="#sources"><span class="fa">منابع</span><span class="en">Sources</span></a>
-</nav>
-<main>
-<section id="art"><h2><span class="fa">۱. تصویر سیستان و بلوچستان؛ روایت یک سرزمین</span><span class="en">1. Sistan and Baluchestan: A Land’s Story</span></h2><div class="art-grid"><div class="media-slot poster-slot"><img alt="پوستر تصویری استان سیستان و بلوچستان" class="province-poster" decoding="async" loading="lazy" src="gallery-posters/sistan-baluchestan.webp"/><p class="caption"><span class="fa">اثر تصویری استان از مجموعه «ایران، هزار رنگ»</span><span class="en">Province artwork from “Iran, A Thousand Colors”</span></p></div><div><p><span class="fa">سیستان و بلوچستان استانی پهناور با تنوع فرهنگی و جغرافیایی چشمگیر است. پوشاک و هنرهای دستی در نواحی سیستان، بلوچستان و سواحل مکران تفاوت‌های مهمی دارند؛ بنابراین هیچ نمونه‌ای را نمی‌توان به همه زنان استان تعمیم داد.</span><span class="en">Sistan and Baluchestan is a vast province with remarkable cultural and geographic diversity. Dress and handicrafts differ across Sistan, Baluchestan and the Makran coast; no single example represents all women in the province.</span></p><div class="quote"><span class="fa">هر نقش و هر روایت محلی، بخشی از حافظه زنده این سرزمین است.</span><span class="en">Every pattern and local story is part of this land’s living memory.</span></div><p class="small"><span class="fa">پوستر این استان از مسیر مشخص‌شده بارگذاری می‌شود؛ در صورت نبود فایل، جایگاه آن خالی می‌ماند و تصویر استان دیگری جایگزین نمی‌شود.</span><span class="en">The province poster loads from its designated path. If unavailable, the space remains reserved; artwork from another province is never substituted.</span></p></div></div><p class="section-note"><span class="fa">این بخش تنها گوشه‌ای از روایت تصویری استان است و همه جلوه‌های فرهنگی آن را دربرنمی‌گیرد.</span><span class="en">This section is only a glimpse of the province’s visual story and does not cover every cultural expression.</span></p></section>
-<section id="clothing"><h2><span class="fa">۲. پوشش زنان سیستان و بلوچستان</span><span class="en">2. Women’s Dress in Sistan and Baluchestan</span></h2><div class="art-grid"><div class="media-slot label-slot"><img alt="لیبل اطلاعات فرهنگی استان سیستان و بلوچستان" class="province-label" decoding="async" loading="lazy" src="province-labels/sistan-baluchestan-label.webp"/><p class="caption"><span class="fa">لیبل اختصاصی پوشش و فرهنگ استان</span><span class="en">Province clothing and culture label</span></p></div><div><p><span class="fa">پوشاک زنان در این استان یکدست و ثابت نیست. شکل لباس، پارچه، رنگ، آرایه‌ها و شیوه پوشش سر با توجه به منطقه، جامعه محلی، سن و مناسبت تفاوت دارد. معرفی زیر گزیده‌ای از نمونه‌هاست و برای ثبت نام‌های بومی و جزئیات دقیق، بررسی منابع تخصصی و گفت‌وگو با زنان هر منطقه ضروری است.</span><span class="en">Women’s clothing in this province is not uniform. Garment forms, fabrics, colors, ornaments and head coverings vary by locality, community, age and occasion. These are selected examples; documenting local names and details requires specialist sources and conversations with women in each area.</span></p></div></div><div class="tiles"><article class="tile"><h3><span class="fa">سوزن‌دوزی بلوچی</span><span class="en">Balochi Embroidery</span></h3><p><span class="fa">سوزن‌دوزی با نقش‌های هندسی و ترکیب رنگ‌های متنوع، در بخش‌هایی از بلوچستان بر روی پیش‌سینه، آستین و دیگر بخش‌های لباس دیده می‌شود. شیوه‌ها و نقش‌ها میان مناطق و هنرمندان تفاوت دارند.</span><span class="en">Geometric patterns and varied colors appear in Balochi embroidery on bodices, sleeves and other parts of garments. Techniques and motifs vary by locality and maker.</span></p></article><article class="tile"><h3><span class="fa">پوشاک زنان سیستان</span><span class="en">Women’s Dress in Sistan</span></h3><p><span class="fa">پوشاک زنان در ناحیه سیستان با شرایط اقلیمی، سنت‌های محلی و تغییرات زندگی معاصر پیوند دارد. برای معرفی دقیق اجزای لباس باید به منابع محلی و تصویری هر منطقه رجوع کرد.</span><span class="en">Women’s dress in Sistan reflects climate, local traditions and contemporary change. Accurate descriptions of garment components require local and visual sources for each area.</span></p></article><article class="tile"><h3><span class="fa">پوشاک سواحل مکران</span><span class="en">Dress Along the Makran Coast</span></h3><p><span class="fa">در شهرها و روستاهای ساحلی، ارتباط با دریا، آب‌وهوا و رفت‌وآمد فرهنگی بر پوشش و آرایه‌های محلی اثر گذاشته است. نمونه‌ها در هر جامعه یکسان نیستند.</span><span class="en">In coastal towns and villages, maritime life, climate and cultural exchange influence local dress and ornament. Styles are not uniform across communities.</span></p></article></div><p class="section-note"><span class="fa">این نمونه‌ها به مناطق و جوامع مشخص اشاره دارند و نباید به همه زنان استان تعمیم داده شوند.</span><span class="en">These examples refer to particular areas and communities and should not be generalized to all women in the province.</span></p></section>
-<section id="villages"><h2><span class="fa">۳. روستاها و فرهنگ بومی استان سیستان و بلوچستان</span><span class="en">3. Villages and Local Culture of Sistan and Baluchestan</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">کلپورگان</span><span class="en">Kalpurgan</span></h3><p><span class="fa">روستای کلپورگان به سفالگری سنتی و انتقال مهارت‌های آن میان نسل‌ها شناخته می‌شود.</span><span class="en">Kalpurgan is known for traditional pottery and the intergenerational transmission of its craft.</span></p></article><article class="tile"><h3><span class="fa">روستاهای سراوان</span><span class="en">Villages around Saravan</span></h3><p><span class="fa">روستاهای این ناحیه برای مطالعه پیوند هنرهای دستی، زندگی روزمره و فرهنگ‌های محلی اهمیت دارند.</span><span class="en">Villages in this area offer insight into the links between handicrafts, everyday life and local cultures.</span></p></article><article class="tile"><h3><span class="fa">چابهار و سواحل مکران</span><span class="en">Chabahar and the Makran Coast</span></h3><p><span class="fa">زندگی ساحلی، صیادی و ارتباطات دریایی بخشی از زمینه فرهنگی و اقتصادی این منطقه را شکل می‌دهند.</span><span class="en">Coastal life, fishing and maritime connections shape the cultural and economic setting of this region.</span></p></article></div><p class="section-note"><span class="fa">این معرفی گزیده‌ای از فرهنگ بومی استان است و برای تکمیل آن به روایت ساکنان و پژوهش محلی نیاز است.</span><span class="en">This is a selective introduction and should be expanded through local research and residents’ voices.</span></p></section>
-<section id="history"><h2><span class="fa">۴. تاریخ، معماری و طبیعت استان سیستان و بلوچستان</span><span class="en">4. History, Architecture and Nature of Sistan and Baluchestan</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">شهر سوخته</span><span class="en">Shahr-e Sukhteh</span></h3><p><span class="fa">محوطه باستانی شهر سوخته از مهم‌ترین محوطه‌های پیشاتاریخی ایران و ثبت‌شده در فهرست میراث جهانی یونسکو است.</span><span class="en">Shahr-e Sukhteh is one of Iran’s major prehistoric archaeological sites and is listed as a UNESCO World Heritage property.</span></p></article><article class="tile"><h3><span class="fa">کوه خواجه</span><span class="en">Mount Khajeh</span></h3><p><span class="fa">کوه خواجه و آثار تاریخی پیرامون آن از چشم‌اندازهای شاخص تاریخی سیستان به شمار می‌روند.</span><span class="en">Mount Khajeh and its surrounding remains are among the notable historic landscapes of Sistan.</span></p></article><article class="tile"><h3><span class="fa">سواحل مکران</span><span class="en">Makran Coast</span></h3><p><span class="fa">سواحل مکران با چشم‌اندازهای دریایی و پیوندهای تاریخی با مسیرهای بازرگانی منطقه شناخته می‌شوند.</span><span class="en">The Makran coast is known for its seascapes and historical links to regional trade routes.</span></p></article></div><p class="section-note"><span class="fa">این معرفی گزیده‌ای از فرهنگ بومی استان است و برای تکمیل آن به روایت ساکنان و پژوهش محلی نیاز است.</span><span class="en">This is a selective introduction and should be expanded through local research and residents’ voices.</span></p></section>
-<section id="food"><h2><span class="fa">۵. خوراک و طعم‌های محلی استان سیستان و بلوچستان</span><span class="en">5. Local Food and Flavors of Sistan and Baluchestan</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">تنورچه</span><span class="en">Tannurcheh</span></h3><p><span class="fa">خوراک گوشتی محلی که با شیوه‌های گوناگون در بلوچستان تهیه می‌شود؛ دستور و روش پخت می‌تواند از منطقه‌ای به منطقه دیگر تفاوت داشته باشد.</span><span class="en">A local meat dish prepared in different ways across Balochistan; recipes and cooking methods vary by area.</span></p></article><article class="tile"><h3><span class="fa">کشک زابلی</span><span class="en">Zaboli Kashk</span></h3><p><span class="fa">از فرآورده‌ها و طعم‌های محلی سیستان که در خوراک‌های منطقه کاربرد دارد.</span><span class="en">A local Sistani dairy product used in regional dishes.</span></p></article><article class="tile"><h3><span class="fa">نان‌های محلی</span><span class="en">Local Breads</span></h3><p><span class="fa">نان‌های تنوری و محلی با روش‌های پخت متنوع بخشی از فرهنگ خوراک در شهرها و روستاهای استان‌اند.</span><span class="en">Oven-baked and other local breads, made in varied ways, are part of food culture across the province.</span></p></article></div><p class="section-note"><span class="fa">این معرفی گزیده‌ای از فرهنگ بومی استان است و برای تکمیل آن به روایت ساکنان و پژوهش محلی نیاز است.</span><span class="en">This is a selective introduction and should be expanded through local research and residents’ voices.</span></p></section>
-<section id="products"><h2><span class="fa">۶. محصولات بومی و هنرهای دستی استان سیستان و بلوچستان</span><span class="en">6. Local Products and Handicrafts of Sistan and Baluchestan</span></h2><div class="tiles"><article class="tile"><h3><span class="fa">سوزن‌دوزی بلوچی</span><span class="en">Balochi Embroidery</span></h3><p><span class="fa">هنر سوزن‌دوزی از شناخته‌شده‌ترین هنرهای دستی بلوچستان است و در پوشاک و محصولات پارچه‌ای کاربرد دارد.</span><span class="en">Balochi embroidery is among the region’s best-known crafts and is used in clothing and textile products.</span></p></article><article class="tile"><h3><span class="fa">سفال کلپورگان</span><span class="en">Kalpurgan Pottery</span></h3><p><span class="fa">سفالگری سنتی کلپورگان با شیوه‌های دست‌ساز و دانش بومی شناخته می‌شود.</span><span class="en">Kalpurgan’s traditional pottery is known for hand-building techniques and local knowledge.</span></p></article><article class="tile"><h3><span class="fa">حصیربافی</span><span class="en">Mat Weaving</span></h3><p><span class="fa">در برخی نواحی، استفاده از برگ و الیاف گیاهی برای بافت محصولات کاربردی رواج دارد.</span><span class="en">In some areas, plant leaves and fibers are woven into useful everyday products.</span></p></article></div><p class="section-note"><span class="fa">این معرفی گزیده‌ای از فرهنگ بومی استان است و برای تکمیل آن به روایت ساکنان و پژوهش محلی نیاز است.</span><span class="en">This is a selective introduction and should be expanded through local research and residents’ voices.</span></p></section>
-<section id="sources"><h2><span class="fa">۷. منابع و مطالعه بیشتر</span><span class="en">7. Sources and Further Reading</span></h2><p><span class="fa">منابع زیر نقطه شروعی برای بررسی بیشتر هستند. برای نسخه نهایی، منابع مردم‌شناختی و پژوهش‌های دانشگاهی اختصاصی هر موضوع نیز باید افزوده شوند.</span><span class="en">The following sources are starting points. The final version should also include topic-specific ethnographic and academic research.</span></p><ul class="source-list"><li><a href="https://www.mcth.ir/" rel="noopener" target="_blank">پایگاه میراث فرهنگی، گردشگری و صنایع‌دستی / Cultural Heritage, Tourism and Handicrafts</a></li><li><a href="https://whc.unesco.org/en/list/1456/" rel="noopener" target="_blank">پرونده شهر سوخته در فهرست میراث جهانی یونسکو / Shahr-i Sokhta – UNESCO World Heritage</a></li><li><a href="https://ich.unesco.org/" rel="noopener" target="_blank">پایگاه میراث ناملموس یونسکو / UNESCO Intangible Cultural Heritage</a></li></ul><p class="small"><span class="fa">ذکر نام یک پایگاه به معنی تأیید تک‌تک جزئیات این صفحه از سوی آن نیست. نسبت‌دادن یک نوع پوشش به روستا یا گروه مشخص، به منبع تخصصی یا تأیید محلی نیاز دارد.</span><span class="en">Listing a website does not mean it verifies every detail on this page. Linking a clothing style to a specific village or community requires specialist evidence or local confirmation.</span></p></section>
-<section class="closing-note" id="continuing-research"><h2><span class="fa">ادامه روایت این سرزمین</span><span class="en">The Story Continues</span></h2><p><span class="fa">مطالب ارائه‌شده در این صفحه بخشی از روایت فرهنگی و تصویری استان سیستان و بلوچستان است و همه ظرفیت‌ها و روایت‌های این سرزمین را دربرنمی‌گیرد. حتی در محدوده یک استان نیز میان شهرها و روستاها تفاوت‌های مهمی وجود دارد. تکمیل این روایت نیازمند پژوهش میدانی، مراجعه به منابع معتبر و گفت‌وگو با آگاهان و ساکنان هر منطقه است.</span><span class="en">This page presents only part of the cultural and visual story of Sistan and Baluchestan. It does not cover every aspect of the region, and important differences exist between towns and villages. A fuller account requires field research, reliable sources and conversations with knowledgeable local residents.</span></p></section>
-<div class="map-return"><a href="gallery-3d.html"><span aria-hidden="true">⌖</span><span class="fa">رفتن به صفحه نقشه سفر</span><span class="en">Go to Travel Map</span></a></div>
-</main>
-<footer>
-<div><span class="fa">هنرمند و خالق آثار: مریم ساعی</span><span class="en">Artist and creator: Maryam Saei</span></div>
-<div><span class="fa">طراحی وب‌سایت و پژوهش فرهنگی: مرجان ساعی</span><span class="en">Website design and cultural research: Marjan Saei</span></div>
-<div class="footer-contact"><a href="tel:09109572003"><span class="fa">تماس: ۰۹۱۰۹۵۷۲۰۰۳</span><span class="en">Phone: 09109572003</span></a><span><span class="fa">اینستاگرام: به‌زودی</span><span class="en">Instagram: Coming soon</span></span></div>
-<div aria-label="فضای رزرو شده برای مشخصات مجوز" class="license-reserve"></div>
-<div class="copyright-note"><span class="fa">تمامی حقوق مادی و معنوی آثار هنری، تصاویر و محتوای اختصاصی نمایشگاه «ایران، هزار رنگ» محفوظ است. هرگونه کپی‌برداری، بازنشر، انتشار، اقتباس یا استفاده بدون اجازه کتبی صاحبان حقوق اثر ممنوع است.</span><span class="en">All material and intellectual rights to the original artworks, images, and exhibition content of “Iran, A Thousand Colors” are reserved. Copying, republication, distribution, adaptation, or use without written permission from the rights holders is prohibited.</span></div>
-<div style="margin-top:8px">© Iran, a Thousand Colors</div>
-</footer>
-<dialog class="image-viewer" id="imageViewer"><button aria-label="Close" id="closeViewer" type="button">×</button><img alt="نمایش بزرگ تصویر" id="viewerImage"/></dialog>
-<script>
-const langSwitch = document.getElementById("langSwitch");
-langSwitch.addEventListener("click", () => {
-  const english = !document.body.classList.contains("english");
-  document.body.classList.toggle("english", english);
-  document.documentElement.lang = english ? "en" : "fa";
-  document.documentElement.dir = english ? "ltr" : "rtl";
-  langSwitch.textContent = english ? "FA | EN" : "FA | EN";
-});
-
-// بزرگ‌نمایی تصویر پوستر و لیبل با کلیک؛ فایل اصلی دست‌نخورده می‌ماند.
-const imageViewer = document.getElementById("imageViewer");
-const viewerImage = document.getElementById("viewerImage");
-document.querySelectorAll(".zoomable").forEach((img) => {
-  img.addEventListener("click", () => {
-    viewerImage.src = img.currentSrc || img.src;
-    viewerImage.alt = img.alt;
-    imageViewer.showModal();
-  });
-});
-document.getElementById("closeViewer").addEventListener("click", () => imageViewer.close());
-imageViewer.addEventListener("click", (event) => { if (event.target === imageViewer) imageViewer.close(); });
-
-// شمارنده مشترک بازدید پس از اتصال سرویس شمارش سایت فعال می‌شود؛ عدد ساختگی نمایش داده نمی‌شود.
-
-const homeDropdown = document.getElementById("homeDropdown");
-const homeButton = homeDropdown.querySelector(".dropbtn");
-homeButton.addEventListener("click", (event) => {
-  event.preventDefault();
-  const opened = homeDropdown.classList.toggle("open");
-  homeButton.setAttribute("aria-expanded", String(opened));
-});
-
-document.addEventListener("click", (event) => {
-  if (!homeDropdown.contains(event.target)) {
-    homeDropdown.classList.remove("open");
-    homeButton.setAttribute("aria-expanded", "false");
-  }
-});
-
-if (window.matchMedia("(max-width:850px)").matches) {
-  const menu = document.querySelector(".main-menu");
-  const menuButton = document.createElement("button");
-  menuButton.type = "button";
-  menuButton.className = "mobile-menu-button";
-  menuButton.setAttribute("aria-label", "باز و بسته کردن منو");
-  menuButton.innerHTML = "☰";
-  menuButton.style.cssText = "order:2;border:1px solid #c79a4a;background:#fff8eb;color:#153f3b;border-radius:9px;width:40px;height:38px;font-size:20px";
-  document.querySelector(".header-main").insertBefore(menuButton, menu);
-  menuButton.addEventListener("click", () => {
-    const opened = menu.classList.toggle("mobile-open");
-    menuButton.setAttribute("aria-expanded", String(opened));
-  });
-}
-</script>
-</body>
-</html>
