@@ -54,6 +54,9 @@ h1{font-size:clamp(30px,5vw,54px);line-height:1.5;margin:14px 0 22px;color:#7040
 }
 
 @media(max-width:700px){
+ #approach{height:145vh}
+ .scene-camera{will-change:auto}
+ .eye{animation:none!important;box-shadow:0 2px 5px #100b08a0,inset 0 0 4px #72583b70}
  .scene-pin{min-height:480px}
  .scene-camera img{object-fit:cover;object-position:center}
  .eye{border-width:1.5px;box-shadow:0 2px 7px #100b08a8,inset 0 0 6px #72583b80}
@@ -301,17 +304,25 @@ function moveCamera(){
    window.scrollTo({top:0,behavior:'instant'});
  }
 }
-window.addEventListener('scroll',moveCamera,{passive:true});
-window.addEventListener('resize',moveCamera);
+let moveQueued=false;
+function queueCameraMove(){
+ if(moveQueued)return;
+ moveQueued=true;
+ requestAnimationFrame(()=>{moveQueued=false;moveCamera();});
+}
+window.addEventListener('scroll',queueCameraMove,{passive:true});
+window.addEventListener('resize',queueCameraMove,{passive:true});
 moveCamera();
-document.addEventListener('pointermove',e=>{
- document.querySelectorAll('.iris').forEach(iris=>{
-  const r=iris.parentElement.getBoundingClientRect();
-  const dx=(e.clientX-r.left-r.width/2)/Math.max(1,r.width);
-  const dy=(e.clientY-r.top-r.height/2)/Math.max(1,r.height);
-  iris.style.translate=`${Math.max(-6,Math.min(6,dx*10))}px ${Math.max(-6,Math.min(6,dy*10))}px`;
- });
-});
+if(window.matchMedia('(hover: hover) and (pointer: fine)').matches){
+ document.addEventListener('pointermove',e=>{
+  document.querySelectorAll('.iris').forEach(iris=>{
+   const r=iris.parentElement.getBoundingClientRect();
+   const dx=(e.clientX-r.left-r.width/2)/Math.max(1,r.width);
+   const dy=(e.clientY-r.top-r.height/2)/Math.max(1,r.height);
+   iris.style.translate=`${Math.max(-6,Math.min(6,dx*10))}px ${Math.max(-6,Math.min(6,dy*10))}px`;
+  });
+ },{passive:true});
+}
 </script>
 <section class="physical-gallery" dir="rtl" id="physical-gallery" lang="fa">
 <header class="site-header">
@@ -331,7 +342,7 @@ document.addEventListener('pointermove',e=>{
 </nav>
 </header>
 <div class="physical-inner">
-<figure class="entry-poster-after-curtain"><img src="iran-hezar-rang-gallery/poster.webp" alt="پوستر اصلی نمایشگاه ایران، هزار رنگ" width="667" height="1000" loading="eager" fetchpriority="high" decoding="async"></figure>
+<figure class="entry-poster-after-curtain"><img src="iran-hezar-rang-gallery/poster.webp" alt="پوستر اصلی نمایشگاه ایران، هزار رنگ" width="667" height="1000" loading="lazy" fetchpriority="low" decoding="async"></figure>
 <p class="physical-kicker" data-en="Iran, A Thousand Colors" data-fa="ایران، هزار رنگ">ایران، هزار رنگ</p>
 <h2 data-en="The In-Person Exhibition" data-fa="گالری حضوری نمایشگاه">تصاویر نمایشگاه حضوری</h2>
 <p class="physical-intro" data-en="A collection of moments, visitors, artworks and memories from the Iran, A Thousand Colors exhibition." data-fa="در این گالری، لحظه‌های حضور بازدیدکنندگان، یادگاری‌ها و دیدارها، نسل آینده، چهره‌های همراه پروژه و بازتاب آن در رسانه‌ها را در پنج بخش مرور کنید.">در این گالری، لحظه‌های حضور بازدیدکنندگان، یادگاری‌ها و دیدارها، نسل آینده، چهره‌های همراه پروژه و بازتاب آن در رسانه‌ها را در پنج بخش مرور کنید.</p>
