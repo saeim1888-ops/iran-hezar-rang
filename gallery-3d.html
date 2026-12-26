@@ -321,7 +321,7 @@ const camera=new THREE.PerspectiveCamera( sixty(),innerWidth/innerHeight,.1,250)
 function sixty(){return 62} // camera field of view
 const isMobileDevice=matchMedia('(max-width:760px)').matches;
 const renderer=new THREE.WebGLRenderer({antialias:!isMobileDevice,powerPreference:'high-performance'});
-renderer.setPixelRatio(Math.min(devicePixelRatio,1));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=false;$('scene').appendChild(renderer.domElement);
+renderer.setPixelRatio(Math.min(devicePixelRatio,isMobileDevice?1:1.25));renderer.setSize(innerWidth,innerHeight);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=false;$('scene').appendChild(renderer.domElement);
 scene.add(new THREE.HemisphereLight(0xfff8e9,0x938a78,2.1));
 const key=new THREE.DirectionalLight(0xfff1d6,1.8);key.position.set(-8,13,22);scene.add(key);
 const warm=new THREE.PointLight(0xffe2ad,24,65);warm.position.set(0,7,4);scene.add(warm);
@@ -457,7 +457,7 @@ function loadPosterTexture(i){
     // Resize the decoded image before sending it to the GPU.
     // Phones use a smaller texture to reduce memory and rendering cost.
     const image=loadedTexture.image;
-    const maxSide=isMobileDevice?900:1024;
+    const maxSide=isMobileDevice?1200:1536;
     const iw=image?.naturalWidth||image?.width||0;
     const ih=image?.naturalHeight||image?.height||0;
     if(iw&&ih&&Math.max(iw,ih)>maxSide){
@@ -550,7 +550,10 @@ const provinceStories={
 25:'آذربایجان شرقی با تبریز تاریخی، بازار بزرگ و هنر قالی‌بافی شناخته می‌شود. پوشش زنان آذری با رنگ‌های زنده، جلیقه‌ها و سربندهای محلی، در کنار نوای عاشیقی بخشی از هویت منطقه است.',
 26:'اردبیل با دامنه‌های سبلان، بقعه شیخ صفی‌الدین و دشت‌های سرسبز شناخته می‌شود. لباس زنان آذری با رنگ‌های شاد، دامن‌های چین‌دار و سربندهای سنتی جلوه‌ای دلنشین دارد.',
 27:'زنجان با گنبد سلطانیه، غار کتله‌خور و هنر ملیله‌کاری شناخته می‌شود. پوشش زنان روستایی استان با رنگ‌ها و نقش‌های محلی، بخشی از میراث فرهنگی منطقه است.',
-28:'تهران، پایتخت ایران، محل پیوند تاریخ، معماری، زندگی شهری و تنوع فرهنگی است. پوشش زنان تهران نیز بازتابی از دگرگونی‌های اجتماعی و فرهنگی ایران معاصر است.'
+28:'تهران، پایتخت ایران، محل پیوند تاریخ، معماری، زندگی شهری و تنوع فرهنگی است. پوشش زنان تهران نیز بازتابی از دگرگونی‌های اجتماعی و فرهنگی ایران معاصر است.',
+29:'البرز در دامنه‌های جنوبی رشته‌کوه البرز قرار دارد و از تنوع فرهنگی، روستاهای کوهستانی و میراث زندگی بومی برخوردار است. روایت پوشش زنان این منطقه با توجه به پیشینه روستاها و مهاجرت‌های فرهنگی استان تکمیل می‌شود.',
+30:'قم علاوه بر جایگاه تاریخی و مذهبی، دارای روستاها و نواحی با پیشینه فرهنگی و صنایع‌دستی محلی است. روایت پوشش زنان این منطقه با تمرکز بر سنت‌های بومی و مستندات محلی معرفی خواهد شد.',
+31:'خراسان رضوی با شهرها و روستاهای تاریخی، تنوع قومی و هنرهای دستی شناخته می‌شود. پوشش زنان در نواحی مختلف استان، از سنت‌های خراسانی و رنگ‌ها و نقش‌های بومی تأثیر گرفته است.'
 };
 function showFocusArtwork(i){
  const img=$('focusArtwork'),fallback=$('focusArtworkFallback'),file=cities[i]?.[2]||'';
@@ -560,10 +563,21 @@ function showFocusArtwork(i){
   fallback.innerHTML='<strong style="display:block;font-size:30px;color:#31564b;margin-bottom:14px">'+cities[i][0]+'</strong><span style="display:block;font-size:27px;color:#9a7540;font-weight:700">به‌زودی</span><small style="display:block;margin-top:12px;color:#78664b">روایت این استان در حال آماده‌سازی است</small>';
   fallback.hidden=false;return;
  }
- const candidates=['./'+file,'posters/'+file,'assets/'+file,`https://raw.githubusercontent.com/saeim1888-ops/iran-hezar-rang/main/${file}`];
+ // ابتدا فایل همان دامنه بارگذاری شود؛ آدرس قدیمی GitHub فقط آخرین راه جایگزین است.
+ const candidates=['./'+file,'./iran-hezar-rang-gallery/'+file,'./posters/'+file,
+   `https://saeim1888-ops.github.io/iran-hezar-rang/${file}`];
  let n=0;
- const tryNext=()=>{if(n>=candidates.length){img.hidden=true;fallback.hidden=false;return;}img.onerror=()=>{n++;tryNext();};img.onload=()=>{img.hidden=false;fallback.hidden=true;};img.src=candidates[n++];};
- img.alt=(lang==='fa'?'اثر هنری استان ':'Artwork of ')+cities[i][lang==='fa'?0:1];tryNext();
+ img.loading='eager';
+ img.decoding='async';
+ img.fetchPriority='high';
+ const tryNext=()=>{
+  if(n>=candidates.length){img.hidden=true;fallback.hidden=false;return;}
+  img.onerror=()=>{n++;tryNext();};
+  img.onload=()=>{img.hidden=false;fallback.hidden=true;};
+  img.src=candidates[n++];
+ };
+ img.alt=(lang==='fa'?'اثر هنری استان ':'Artwork of ')+cities[i][lang==='fa'?0:1];
+ tryNext();
 }
 function focusSelectedPoster(){const shortPanel=document.getElementById('focusShortInfoPanel');if(shortPanel)shortPanel.hidden=true;const shortBtn=document.getElementById('focusShortInfoBtn');if(shortBtn)shortBtn.setAttribute('aria-expanded','false');$('posterFocusOverlay')?.classList.remove('mobile-desc-open');if($('focusInfoPanel'))$('focusInfoPanel').classList.remove('mobile-open');if($('mobileInfoToggle')){$('mobileInfoToggle').hidden=false;$('mobileInfoToggle').textContent=lang==='fa'?'اطلاعات استان':'Region information';}preloadNearbyPosters(selected);const p=posterPositions[selected];if(!p)return;mode='focus';if($('mobileFocusCity'))$('mobileFocusCity').textContent=cities[selected][lang==='fa'?0:1];wheelVelocity=0;if(matchMedia('(max-width:760px)').matches){
   // موبایل: دوربین روبه‌روی تابلو و به‌اندازه‌ای دور قرار می‌گیرد که عرض کامل اثر دیده شود.
@@ -576,7 +590,14 @@ function focusSelectedPoster(){const shortPanel=document.getElementById('focusSh
   lookX=p.side*7.32;lookY=3.45;lookZ=p.z;
   camera.fov=44;
  }
- camera.updateProjectionMatrix();moving=true;requestSceneRender();show('');$('hint').hidden=true;$('focusCity').textContent=cities[selected][lang==='fa'?0:1];$('focusOver').textContent=lang==='fa'?'تابلوی انتخاب‌شده':'Selected artwork';if(!cities[selected][2]){showFocusArtwork(selected);$('focusDesc').textContent=lang==='fa'?'روایت تصویری این استان در حال آماده‌سازی است. به‌زودی با ما همراه باشید.':'The visual story of this province is being prepared. Coming soon.';}else{$('focusDesc').textContent=(lang==='fa'?(approvedSlogans[selected]?approvedSlogans[selected]+'\n\n':'')+(provinceStories[selected]||('این استان بخشی از تنوع فرهنگی و طبیعی ایران است و پوشش زنان آن، پیوندی با آداب و زندگی بومی منطقه دارد.'))+'\n\nبرای دیدن روایت کامل و جاذبه‌های منطقه، دکمهٔ «مشاهدهٔ توضیحات شهر» را بزنید.':'Explore '+cities[selected][1]+'. '+(provinceStories[selected]||'Discover the local culture, women’s clothing and traditions of this region.')+' Select “View city story” for the full regional guide.');}$('detailBtn').textContent=lang==='fa'?'مشاهدهٔ توضیحات شهر':'View city story';$('detailBtn').hidden=!cities[selected][5];$('focusPrev').textContent=lang==='fa'?'تابلوی قبلی':'Previous artwork';$('focusNext').textContent=lang==='fa'?'تابلوی بعدی':'Next artwork';$('focusMapBtn').textContent=lang==='fa'?'بازگشت به نقشهٔ سفر':'Back to travel map';$('focusHallBtn').textContent=lang==='fa'?'بازگشت به انتخاب مسیر':'Back to route selection';$('focusResumeBtn').textContent=lang==='fa'?'بازگشت به مسیر پیاده‌روی':'Return to gallery walk';if(window.refreshGalleryShortDescription)window.refreshGalleryShortDescription();setTimeout(()=>{if(mode==='focus')show('posterFocusOverlay')},1900)}
+ camera.updateProjectionMatrix();moving=true;requestSceneRender();show('');$('hint').hidden=true;$('focusCity').textContent=cities[selected][lang==='fa'?0:1];$('focusOver').textContent=lang==='fa'?'تابلوی انتخاب‌شده':'Selected artwork';if(!cities[selected][2])showFocusArtwork(selected);$('focusDesc').textContent=lang==='fa'?(approvedSlogans[selected]?approvedSlogans[selected]+'\n\n':'')+(provinceStories[selected]||'روایت فرهنگی این استان در حال تکمیل و مستندسازی است.')+'\n\nبرای دیدن روایت کامل و جاذبه‌های منطقه، دکمهٔ «مشاهدهٔ توضیحات شهر» را بزنید.':'Explore '+cities[selected][1]+'. '+(provinceStories[selected]||'The cultural story of this province is being documented.')+' Select “View city story” for the full regional guide.';document.dispatchEvent(new Event('iranhezarrang:provincechange'));$('detailBtn').textContent=lang==='fa'?'مشاهدهٔ توضیحات شهر':'View city story';$('detailBtn').hidden=!cities[selected][5];$('focusPrev').textContent=lang==='fa'?'تابلوی قبلی':'Previous artwork';$('focusNext').textContent=lang==='fa'?'تابلوی بعدی':'Next artwork';$('focusMapBtn').textContent=lang==='fa'?'بازگشت به نقشهٔ سفر':'Back to travel map';$('focusHallBtn').textContent=lang==='fa'?'بازگشت به انتخاب مسیر':'Back to route selection';$('focusResumeBtn').textContent=lang==='fa'?'بازگشت به مسیر پیاده‌روی':'Return to gallery walk';setTimeout(()=>{if(mode==='focus')show('posterFocusOverlay')},1900)}
+// پل دسترسی برای پنجرهٔ توضیحات کوتاه که بیرون از این module ساخته می‌شود.
+window.__iranHezarRangShortDescription=()=>{
+ const story=provinceStories[selected]||'';
+ const slogan=approvedSlogans[selected]||'';
+ return [slogan,story].filter(Boolean).join(' — ') ||
+  (lang==='fa'?'روایت فرهنگی این استان در حال تکمیل و مستندسازی است.':'The cultural story of this province is being documented.');
+};
 const approvedSlogans={
 0:'نقش دیروز، رنگ امروز',1:'باران که می‌بارد، رنگ‌ها می‌رویند',2:'از جنگل تا دریا، ترانه‌ای رنگین',3:'هم‌نشینی قوم‌ها، شکوه نقش‌ها',4:'از کویر تا جنگل، روایت رنگ‌ها',5:'رنگ اقوام، نوای دوتار',6:'نقش‌های ماندگار، رنگ‌های کویر',7:'سوزن‌دوزی بلوچ، روایت صبر و شکوه',8:'رنگ دریا، نقش آفتاب',9:'از ارگ تا کویر، شکوه هنر',10:'بادگیرها و رنگ‌های ماندگار',11:'نقش جهان، نقش زندگی',12:'از ایل قشقایی تا باغ‌های شیراز',13:'آفتاب جنوب، رنگ دریا',14:'در پناه زاگرس، به رنگ زندگی',15:'شکوه کوچ، رنگ‌های زاگرس',16:'از رودهای کهن تا نخلستان‌های جنوب',17:'بلوط‌زاران زاگرس، نقش‌های ماندگار',18:'گلونی، رنگ سربلند زاگرس',19:'نقش دست‌ها، میراث خاک',20:'عطر گلاب، شکوه نقش و نگار',21:'از هگمتانه تا لالجین، رنگ تاریخ',22:'نغمه تنبور، شکوه نقش کردی',23:'اورامانات، آواز رنگ‌ها',24:'رنگ کوهستان، روایت دریاچه',25:'رنگِ کوهستان، نوای عاشیقی',26:'دامنه سبلان، ترانه رنگ‌ها',27:'درخشش نقره، شکوه نقش‌های ماندگار',28:'تهران، تلاقی تاریخ و زندگی امروز'
 };
@@ -1445,18 +1466,17 @@ else{window.setTimeout(updateVisitorCount,2500);}
    if(!focusDesc || !shortText) return;
    let value=(focusDesc.textContent||'').trim();
    value=value.split(/\n\s*\nبرای دیدن روایت کامل|\n\s*\nبرای دیدن روایت کامل و جاذبه‌های منطقه|\n\s*\nبرای آشنایی با پوشش/)[0].trim();
-   value=value.replace(/\n\s*\nبرای دیدن روایت کامل[^]*$/,'').trim();
-   value=value.replace(/\s+/g,' ');
-   if(!value || value.length<12){
-     const provinceName=(document.getElementById('focusCity')?.textContent||'این استان').trim();
-     value=provinceName+'؛ روایت تصویری این استان در حال آماده‌سازی است. برای آشنایی با فرهنگ و پوشش بومی منطقه، صفحهٔ توضیحات استان را ببینید.';
+   if(!value || value.length<12 || value.includes('برای خواندن روایت این سرزمین')){
+     value=typeof window.__iranHezarRangShortDescription==='function'
+       ? window.__iranHezarRangShortDescription() : value;
    }
-   if(value.length>320) value=value.slice(0,317).trim()+'…';
+   value=value.replace(/\s+/g,' ');
+   if(value.length>260) value=value.slice(0,257).trim()+'…';
    shortText.textContent=value;
  };
- window.refreshGalleryShortDescription=syncShortText;
  syncShortText();
  if(focusDesc) new MutationObserver(syncShortText).observe(focusDesc,{childList:true,subtree:true,characterData:true});
+ document.addEventListener('iranhezarrang:provincechange',syncShortText);
 
  const closeShortInfo=()=>{
    infoPanel.hidden=true;
